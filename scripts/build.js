@@ -45,6 +45,133 @@ function formatQuestionHtml(text) {
   }).join('');
 }
 
+const AR_HARAKA_RE = /[\u064C\u064D\u064E\u064F\u0650\u0651\u0652]/g;
+const AR_ONLY_CHAR_RE = /[\u0643\u064A\u0629]/; // ك ي ة
+const UR_HARD_CHAR_RE = /[\u0679\u067E\u0686\u0688\u0691\u0698\u06AF\u06BA\u06BE\u06C1\u06D2]/; // ٹ پ چ ڈ ڑ ژ گ ں ھ ہ ے
+
+function isArabicWordToken(tok) {
+  // Strip surrounding punctuation for analysis
+  const core = tok.replace(/^["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+|["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+$/g, '');
+  if (!core || !/[\u0600-\u06FF]/.test(core)) return false;
+  if (UR_HARD_CHAR_RE.test(core)) return false;
+  const harakas = core.match(AR_HARAKA_RE) || [];
+  // Two or more harakat => unambiguously Arabic (even if Urdu ی/ک used)
+  if (harakas.length >= 2) return true;
+  // Contains Arabic-only letters ك ي ة => Arabic
+  if (AR_ONLY_CHAR_RE.test(core)) return true;
+  // Ignore lone single haraka words (in Urdu prose: اِس, اُس, اِن, اُن, دُور, ردّ, اندرونِ, etc.)
+  return false;
+}
+
+const AR_CONNECTOR_SET = new Set([
+  'في', 'من', 'على', 'عن', 'إلى', 'الى', 'لا', 'ما', 'أو', 'او', 'أن', 'ان',
+  'إن', 'الله', 'لله', 'صلى', 'عليه', 'وسلم', 'رضي', 'عنه', 'تعالى', 'يا', 'بن',
+  'إلا', 'الا', 'هذا', 'هذه', 'الذي', 'التي', 'كان', 'قال', 'رسول', 'النبي',
+  'و', 'ف', 'ب', 'ل', 'ﷺ', '…', '...'
+]);
+
+function stripHarakat(s) {
+  return s.replace(/[\u064B-\u065F\u0670]/g, '');
+}
+
+function isConnectorToken(tok) {
+  const core = tok.replace(/^["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+|["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+$/g, '');
+  if (!core) return true;
+  if (AR_CONNECTOR_SET.has(core)) return true;
+  return AR_CONNECTOR_SET.has(stripHarakat(core));
+}
+
+function wrapArabicInTextNode(text) {
+  if (!/[\u0600-\u06FF]/.test(text)) return text;
+  // Split into alternating whitespace and non-whitespace tokens
+  const tokens = text.split(/(\s+)/);
+  // Mark which non-whitespace tokens are strong Arabic
+  const flags = tokens.map((tok, i) => {
+    if (i % 2 === 1) return null; // whitespace
+    return isArabicWordToken(tok) ? 'ar' : 'other';
+  });
+  // Allow connector tokens (like الله, صلى, في, من, لا, ما, و, …) to bridge adjacent Arabic tokens
+  const nonWsIdx = [];
+  for (let i = 0; i < tokens.length; i += 2) nonWsIdx.push(i);
+  for (let k = 0; k < nonWsIdx.length; k++) {
+    const idx = nonWsIdx[k];
+    if (flags[idx] !== 'other') continue;
+    if (!isConnectorToken(tokens[idx])) continue;
+    const prevIsAr = k > 0 && flags[nonWsIdx[k - 1]] === 'ar';
+    let nextIsAr = false;
+    for (let m = k + 1; m < nonWsIdx.length; m++) {
+      const mIdx = nonWsIdx[m];
+      if (flags[mIdx] === 'ar') { nextIsAr = true; break; }
+      if (!isConnectorToken(tokens[mIdx])) break;
+    }
+    if (prevIsAr && nextIsAr) flags[idx] = 'ar';
+  }
+  // Extend leading vocalized "مَا" / "لَا" immediately before an Arabic span (e.g. "مَا يُؤْكَلُ", "مَا جَاءَ")
+  for (let k = 0; k < nonWsIdx.length - 1; k++) {
+    const idx = nonWsIdx[k];
+    if (flags[idx] === 'other' && flags[nonWsIdx[k + 1]] === 'ar') {
+      const core = tokens[idx].replace(/^["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+|["'“”‘’«»()\[\]{}،؛.:!?؟…\-–—]+$/g, '');
+      if (/^(مَا|لَا|يَا|إِنْ|أَنْ|مِنْ|عَنْ|فِي|وَمَا|وَلَا)$/.test(core)) {
+        flags[idx] = 'ar';
+      }
+    }
+  }
+  // Emit runs of 'ar' wrapped in <span class="inline-ar" dir="rtl" lang="ar">
+  let out = '';
+  let i = 0;
+  while (i < tokens.length) {
+    if (flags[i] === 'ar') {
+      // Extend run through whitespace + subsequent 'ar' tokens
+      let end = i;
+      let j = i + 2;
+      while (j < tokens.length && flags[j] === 'ar') {
+        end = j;
+        j += 2;
+      }
+      // Keep trailing punctuation (like colon ":") outside the Arabic span for neatness
+      const chunk = tokens.slice(i, end + 1).join('');
+      const trailMatch = chunk.match(/([:؛،.؟!]+)$/);
+      if (trailMatch) {
+        out += `<span class="inline-ar" dir="rtl" lang="ar">${chunk.slice(0, -trailMatch[1].length)}</span>${trailMatch[1]}`;
+      } else {
+        out += `<span class="inline-ar" dir="rtl" lang="ar">${chunk}</span>`;
+      }
+      i = end + 1;
+    } else {
+      out += tokens[i];
+      i++;
+    }
+  }
+  return out;
+}
+
+function formatMixedUrduHtml(html) {
+  if (!html) return '';
+  // Split into HTML tags vs text nodes; skip wrapping inside existing Arabic/comm-ref elements
+  const parts = String(html).split(/(<[^>]+>)/g);
+  const stack = [];
+  let skipDepth = 0;
+  return parts.map(part => {
+    if (!part) return '';
+    if (part.startsWith('<')) {
+      const isClose = /^<\s*\//.test(part);
+      const isSelfClose = /\/\s*>$/.test(part) || /^<\s*(br|hr|img|input|meta|link)\b/i.test(part);
+      if (isClose) {
+        if (stack.length > 0) {
+          const popped = stack.pop();
+          if (popped.skip) skipDepth = Math.max(0, skipDepth - 1);
+        }
+      } else if (!isSelfClose) {
+        const shouldSkip = /\b(inline-ar|arabic-text|comm-ref)\b/.test(part) || /\blang=["']ar["']/.test(part);
+        stack.push({ skip: shouldSkip });
+        if (shouldSkip) skipDepth++;
+      }
+      return part;
+    }
+    return skipDepth > 0 ? part : wrapArabicInTextNode(part);
+  }).join('');
+}
+
 // ---------------------------------------------------------------------------
 // Load chapters/books (add new chapters here)
 // ---------------------------------------------------------------------------
@@ -78,7 +205,7 @@ function renderHadithCard(h) {
     ? `<div class="sub-box bab-comm-box">
          <div class="sub-box-label">تشریح الباب (Chapter Heading Note) — ReadHadith</div>
          ${h.bab_commentary_ar ? `<div class="arabic-text" dir="rtl" lang="ar">${h.bab_commentary_ar}</div>` : ''}
-         ${h.bab_commentary_ur ? `<div class="urdu-text" dir="rtl" lang="ur">${h.bab_commentary_ur}</div>` : ''}
+         ${h.bab_commentary_ur ? `<div class="urdu-text" dir="rtl" lang="ur">${formatMixedUrduHtml(h.bab_commentary_ur)}</div>` : ''}
        </div>`
     : '';
 
@@ -87,7 +214,7 @@ function renderHadithCard(h) {
   if (commStatus === 'present' && h.commentary_ur) {
     commHtml = `<details class="sub-box comm-box">
       <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) ${h.commentary_ref ? `<span class="comm-ref">— ${esc(h.commentary_ref)}</span>` : ''}</span></summary>
-      <div class="urdu-text commentary-body" dir="rtl" lang="ur">${h.commentary_ur}</div>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur">${formatMixedUrduHtml(h.commentary_ur)}</div>
     </details>`;
   } else if (commStatus === 'partial') {
     commHtml = `<div class="sub-box comm-note">
