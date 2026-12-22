@@ -298,18 +298,26 @@ const fullHtml = `<!DOCTYPE html>
 <body>
   <div class="sticky-header-wrap" id="sticky-header-wrap">
     <div class="topbar">
-      <div class="topbar-left">
+      <div class="topbar-mobile-row">
         <span class="topbar-brand">Sahih al-Bukhari</span>
-        <a href="#toc" onclick="closePanels()">TOC</a>
-        ${kitabNavButtons}
-        <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
+        <div class="mobile-controls">
+          <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
+          <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
+        </div>
       </div>
-      <div class="topbar-actions">
-        <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
-        <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
-        <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
-        <button class="btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
-        <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+      <div class="topbar-collapsible" id="topbar-collapsible">
+        <div class="topbar-left">
+          <a href="#toc" onclick="closePanels();closeMobileMenu()">TOC</a>
+          ${kitabNavButtons}
+          <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
+          <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
+          <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
+          <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
+          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+        </div>
       </div>
     </div>
     <nav class="q-drawer" id="q-drawer" aria-label="Questions by Kitab">
@@ -344,7 +352,24 @@ const fullHtml = `<!DOCTYPE html>
 
   <script>
     let activePanelId = null;
-    function closePanels() {
+    function closeMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (m) m.classList.remove('open');
+      if (b) { b.classList.remove('active'); b.setAttribute('aria-expanded', 'false'); b.textContent = '☰ Menu'; }
+    }
+    function toggleMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (!m || !b) return;
+      const open = !m.classList.contains('open');
+      m.classList.toggle('open', open);
+      b.classList.toggle('active', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? '✕ Close' : '☰ Menu';
+      if (!open) closePanels();
+    }
+    function closePanels(keepMobile) {
       const drawer = document.getElementById('q-drawer');
       drawer.classList.remove('open');
       document.querySelectorAll('.kitab-panel').forEach(p => p.classList.remove('open'));
@@ -354,13 +379,14 @@ const fullHtml = `<!DOCTYPE html>
         b.textContent = b.textContent.replace('▴', '▾');
       });
       activePanelId = null;
+      if (!keepMobile) closeMobileMenu();
     }
     function togglePanel(panelId) {
       if (activePanelId === panelId) {
-        closePanels();
+        closePanels(true);
         return;
       }
-      closePanels();
+      closePanels(true);
       const drawer = document.getElementById('q-drawer');
       const panel = document.getElementById(panelId);
       const btn = document.querySelector('[data-panel="' + panelId + '"]');
@@ -375,24 +401,25 @@ const fullHtml = `<!DOCTYPE html>
     }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanels(); });
     document.addEventListener('click', e => {
-      if (!activePanelId) return;
       const wrap = document.getElementById('sticky-header-wrap');
       if (wrap && !wrap.contains(e.target)) closePanels();
     });
+    function applyThemeButtons(dark) {
+      const btn = document.getElementById('btn-theme');
+      const mBtn = document.getElementById('btn-theme-mobile');
+      if (btn) { btn.textContent = dark ? '☀️ Light' : '🌙 Dark'; btn.classList.toggle('active', dark); }
+      if (mBtn) { mBtn.textContent = dark ? '☀️' : '🌙'; mBtn.classList.toggle('active', dark); }
+    }
     function toggleTheme() {
       const dark = document.body.classList.toggle('dark-mode');
-      const btn = document.getElementById('btn-theme');
-      btn.textContent = dark ? '☀️ Light' : '🌙 Dark';
-      btn.classList.toggle('active', dark);
+      applyThemeButtons(dark);
       try { localStorage.setItem('bukhari-theme', dark ? 'dark' : 'light'); } catch (e) {}
     }
     (function initTheme() {
       try {
-        const saved = localStorage.getItem('bukhari-theme');
-        if (saved === 'dark') {
+        if (localStorage.getItem('bukhari-theme') === 'dark') {
           document.body.classList.add('dark-mode');
-          const btn = document.getElementById('btn-theme');
-          if (btn) { btn.textContent = '☀️ Light'; btn.classList.add('active'); }
+          applyThemeButtons(true);
         }
       } catch (e) {}
     })();

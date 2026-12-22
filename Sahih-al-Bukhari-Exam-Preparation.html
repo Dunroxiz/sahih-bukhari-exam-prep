@@ -137,12 +137,52 @@
     .topbar {
       background: var(--emerald-900);
       color: var(--white);
-      padding: 9px 18px;
+      padding: 8px 16px;
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+    }
+
+    .topbar-mobile-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .mobile-controls {
+      display: none;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-mobile-menu {
+      background: rgba(253, 230, 138, 0.16);
+      border: 1px solid rgba(253, 230, 138, 0.5);
+      color: #fde68a;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .btn-mobile-menu.active {
+      background: #fde68a;
+      color: var(--emerald-900);
+    }
+
+    .topbar-collapsible {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+      flex-wrap: wrap;
     }
 
     .q-drawer {
@@ -1352,6 +1392,65 @@
       a { color: #0f3d2e !important; text-decoration: none; }
     }
 
+    @media (max-width: 960px) {
+      .topbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 7px 12px;
+        gap: 0;
+      }
+      .topbar-mobile-row {
+        width: 100%;
+      }
+      .mobile-controls {
+        display: flex;
+      }
+      .topbar-actions .desktop-theme-btn {
+        display: none;
+      }
+      .topbar-collapsible {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding-top: 9px;
+        margin-top: 7px;
+        border-top: 1px solid rgba(255,255,255,0.14);
+      }
+      .topbar-collapsible.open {
+        display: flex;
+      }
+      .topbar-left {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .topbar-left .btn-kitab, .topbar-left a {
+        padding: 4px 8px;
+        font-size: 0.8rem;
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.14);
+        border-radius: 5px;
+      }
+      .topbar-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding-bottom: 2px;
+      }
+      .topbar-actions .btn {
+        padding: 4px 9px;
+        font-size: 0.78rem;
+      }
+      .q-drawer {
+        max-height: 55vh;
+        padding: 10px 12px 14px;
+      }
+      .question-block, .book-divider, .revision-section, .toc-panel {
+        scroll-margin-top: 56px;
+      }
+    }
+
     @media (max-width: 680px) {
       .cover { padding: 26px 20px; }
       .cover h1 { font-size: 1.75rem; }
@@ -1364,24 +1463,32 @@
 <body>
   <div class="sticky-header-wrap" id="sticky-header-wrap">
     <div class="topbar">
-      <div class="topbar-left">
+      <div class="topbar-mobile-row">
         <span class="topbar-brand">Sahih al-Bukhari</span>
-        <a href="#toc" onclick="closePanels()">TOC</a>
-        <button class="btn-kitab" data-panel="panel-kitab-al-adahi" onclick="togglePanel('panel-kitab-al-adahi')" aria-expanded="false">Adahi (4) ▾</button>
+        <div class="mobile-controls">
+          <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
+          <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
+        </div>
+      </div>
+      <div class="topbar-collapsible" id="topbar-collapsible">
+        <div class="topbar-left">
+          <a href="#toc" onclick="closePanels();closeMobileMenu()">TOC</a>
+          <button class="btn-kitab" data-panel="panel-kitab-al-adahi" onclick="togglePanel('panel-kitab-al-adahi')" aria-expanded="false">Adahi (4) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-ashriba" onclick="togglePanel('panel-kitab-al-ashriba')" aria-expanded="false">Ashriba (8) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-marda" onclick="togglePanel('panel-kitab-al-marda')" aria-expanded="false">Marda (4) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-tibb" onclick="togglePanel('panel-kitab-al-tibb')" aria-expanded="false">Tibb (4) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-libas" onclick="togglePanel('panel-kitab-al-libas')" aria-expanded="false">Libas (9) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-adab" onclick="togglePanel('panel-kitab-al-adab')" aria-expanded="false">Adab (18) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-istidhan" onclick="togglePanel('panel-kitab-al-istidhan')" aria-expanded="false">Isti'dhan (5) ▾</button>
-        <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
-      </div>
-      <div class="topbar-actions">
-        <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
-        <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
-        <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
-        <button class="btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
-        <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+          <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
+          <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
+          <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
+          <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
+          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+        </div>
       </div>
     </div>
     <nav class="q-drawer" id="q-drawer" aria-label="Questions by Kitab">
@@ -7281,7 +7388,24 @@
 
   <script>
     let activePanelId = null;
-    function closePanels() {
+    function closeMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (m) m.classList.remove('open');
+      if (b) { b.classList.remove('active'); b.setAttribute('aria-expanded', 'false'); b.textContent = '☰ Menu'; }
+    }
+    function toggleMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (!m || !b) return;
+      const open = !m.classList.contains('open');
+      m.classList.toggle('open', open);
+      b.classList.toggle('active', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? '✕ Close' : '☰ Menu';
+      if (!open) closePanels();
+    }
+    function closePanels(keepMobile) {
       const drawer = document.getElementById('q-drawer');
       drawer.classList.remove('open');
       document.querySelectorAll('.kitab-panel').forEach(p => p.classList.remove('open'));
@@ -7291,13 +7415,14 @@
         b.textContent = b.textContent.replace('▴', '▾');
       });
       activePanelId = null;
+      if (!keepMobile) closeMobileMenu();
     }
     function togglePanel(panelId) {
       if (activePanelId === panelId) {
-        closePanels();
+        closePanels(true);
         return;
       }
-      closePanels();
+      closePanels(true);
       const drawer = document.getElementById('q-drawer');
       const panel = document.getElementById(panelId);
       const btn = document.querySelector('[data-panel="' + panelId + '"]');
@@ -7312,24 +7437,25 @@
     }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanels(); });
     document.addEventListener('click', e => {
-      if (!activePanelId) return;
       const wrap = document.getElementById('sticky-header-wrap');
       if (wrap && !wrap.contains(e.target)) closePanels();
     });
+    function applyThemeButtons(dark) {
+      const btn = document.getElementById('btn-theme');
+      const mBtn = document.getElementById('btn-theme-mobile');
+      if (btn) { btn.textContent = dark ? '☀️ Light' : '🌙 Dark'; btn.classList.toggle('active', dark); }
+      if (mBtn) { mBtn.textContent = dark ? '☀️' : '🌙'; mBtn.classList.toggle('active', dark); }
+    }
     function toggleTheme() {
       const dark = document.body.classList.toggle('dark-mode');
-      const btn = document.getElementById('btn-theme');
-      btn.textContent = dark ? '☀️ Light' : '🌙 Dark';
-      btn.classList.toggle('active', dark);
+      applyThemeButtons(dark);
       try { localStorage.setItem('bukhari-theme', dark ? 'dark' : 'light'); } catch (e) {}
     }
     (function initTheme() {
       try {
-        const saved = localStorage.getItem('bukhari-theme');
-        if (saved === 'dark') {
+        if (localStorage.getItem('bukhari-theme') === 'dark') {
           document.body.classList.add('dark-mode');
-          const btn = document.getElementById('btn-theme');
-          if (btn) { btn.textContent = '☀️ Light'; btn.classList.add('active'); }
+          applyThemeButtons(true);
         }
       } catch (e) {}
     })();
