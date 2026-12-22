@@ -6,6 +6,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'src', 'data');
 const STYLES_FILE = path.join(ROOT, 'src', 'styles.css');
 const OUT_FILE = path.join(ROOT, 'Sahih-al-Bukhari-Exam-Preparation.html');
+const INDEX_FILE = path.join(ROOT, 'index.html');
 
 function loadPyModule(filename, varName) {
   let src = fs.readFileSync(path.join(DATA_DIR, filename), 'utf8');
@@ -413,5 +414,6 @@ const fullHtml = `<!DOCTYPE html>
 </html>`;
 
 fs.writeFileSync(OUT_FILE, fullHtml, 'utf8');
+fs.writeFileSync(INDEX_FILE, fullHtml, 'utf8');
 const readhadithLinks = (fullHtml.match(/https:\/\/readhadith\.app\/hadith\/bukhari-\d+/g) || []);
-console.log(`SUCCESS: Built ${OUT_FILE} (${fullHtml.length.toLocaleString()} chars, ${totalQ} questions, ${BOOKS.length} books, ${new Set(readhadithLinks).size} unique ReadHadith URLs)`);
+console.log(`SUCCESS: Built ${OUT_FILE} and ${INDEX_FILE} (${fullHtml.length.toLocaleString()} chars, ${totalQ} questions, ${BOOKS.length} books, ${new Set(readhadithLinks).size} unique ReadHadith URLs)`);
