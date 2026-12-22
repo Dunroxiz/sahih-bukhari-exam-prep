@@ -1636,4 +1636,72 @@
       .q-section { padding: 14px 16px; }
       .urdu-exam-box { padding: 14px 16px; }
       .source-link { margin-left: 0; }
+      .revision-section { padding: 16px 14px; }
+      #rev-terms .study-table,
+      #rev-terms .study-table tbody {
+        display: block;
+        width: 100%;
+      }
+      #rev-terms .study-table thead { display: none; }
+      #rev-terms .study-table tr {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        background: var(--parchment);
+        border: 1px solid var(--slate-200);
+        border-radius: 8px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+      #rev-terms .study-table tbody tr:nth-child(even) { background: #ffffff; }
+      #rev-terms .study-table tr:last-child { margin-bottom: 0; }
+      #rev-terms .study-table td {
+        display: block;
+        border: none;
+        padding: 1px 0;
+        width: 100%;
+      }
+      #rev-terms .study-table td:nth-child(1) {
+        font-size: 1.32rem;
+        line-height: 1.75;
+        text-align: right;
+        padding-bottom: 2px;
+        border-bottom: 1px dashed var(--slate-200);
+      }
+      #rev-terms .study-table td:nth-child(2) {
+        font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+        font-size: 1.26rem;
+        line-height: 1.9;
+        text-align: right;
+      }
+      #rev-terms .study-table td:nth-child(3) {
+        font-size: 0.9rem;
+        line-height: 1.48;
+        color: var(--slate-700);
+      }
+      #rev-terms .study-table td:nth-child(4) {
+        display: inline-block;
+        width: auto;
+        align-self: flex-start;
+        margin-top: 4px;
+        font-size: 0.74rem;
+        font-weight: 600;
+        color: var(--gold-700);
+        background: var(--gold-50);
+        border: 1px solid #fde68a;
+        border-radius: 99px;
+        padding: 1px 9px;
+      }
+      body.dark-mode #rev-terms .study-table tr {
+        background: #14221d;
+        border-color: #243b33;
+      }
+      body.dark-mode #rev-terms .study-table tbody tr:nth-child(even) { background: #101c18; }
+      body.dark-mode #rev-terms .study-table td:nth-child(1) { border-bottom-color: #243b33; }
+      body.dark-mode #rev-terms .study-table td:nth-child(3) { color: #dce6e1; }
+      body.dark-mode #rev-terms .study-table td:nth-child(4) {
+        background: #33270d;
+        border-color: #92671a;
+        color: #fde68a;
+      }
     }
