@@ -1,0 +1,12 @@
+{
+  "name": "sahih-bukhari-exam-prep",
+  "version": "1.0.0",
+  "description": "Reusable Sahih al-Bukhari Hadith Examination Preparation study guide generator (sourced from readhadith.app)",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
