@@ -219,12 +219,9 @@ function renderToc() {
     <div class="toc-grid">${items}</div>
     <div class="toc-rev-bar">
       <strong>Final Examination Revision Section:</strong>
-      <a href="#rev-a">A. Terminology</a>
-      <a href="#rev-b">B. Hadith Index</a>
-      <a href="#rev-c">C. Incidents &amp; Stories</a>
-      <a href="#rev-d">D. Rulings</a>
-      <a href="#rev-e">E. Wisdoms</a>
-      <a href="#rev-f">F. Last-Minute Sheet</a>
+      <a href="#rev-quick">1. Last-Minute Revision Sheet</a>
+      <a href="#rev-terms">2. Terminology</a>
+      <a href="#rev-index">3. Hadith Index</a>
     </div>
   </nav>`;
 }
@@ -265,12 +262,9 @@ const revisionPanel = `<div class="kitab-panel" id="panel-revision">
         <span class="kitab-panel-title-ur" dir="rtl" lang="ur">آخری امتحانی دہرائی</span>
       </div>
       <div class="kitab-rev-grid">
-        <a class="kitab-rev-link" href="#rev-a" onclick="closePanels()">A. Important Terminology</a>
-        <a class="kitab-rev-link" href="#rev-b" onclick="closePanels()">B. Hadith Reference Index</a>
-        <a class="kitab-rev-link" href="#rev-c" onclick="closePanels()">C. Key Incidents &amp; Stories</a>
-        <a class="kitab-rev-link" href="#rev-d" onclick="closePanels()">D. Rulings, Conditions &amp; Exceptions</a>
-        <a class="kitab-rev-link" href="#rev-e" onclick="closePanels()">E. Core Wisdoms</a>
-        <a class="kitab-rev-link" href="#rev-f" onclick="closePanels()">F. Last-Minute Revision Sheet</a>
+        <a class="kitab-rev-link" href="#rev-quick" onclick="closePanels()">1. Last-Minute Revision Sheet</a>
+        <a class="kitab-rev-link" href="#rev-terms" onclick="closePanels()">2. Important Terminology</a>
+        <a class="kitab-rev-link" href="#rev-index" onclick="closePanels()">3. Hadith Reference Index (Collapsible)</a>
       </div>
     </div>`;
 
