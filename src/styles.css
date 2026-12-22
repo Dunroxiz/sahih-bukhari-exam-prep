@@ -1130,6 +1130,97 @@
     .rev-card ul { margin: 0; padding-left: 18px; }
     .rev-card li { margin-bottom: 4px; }
 
+    /* Last-Minute Revision List Form */
+    .rev-book-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 18px 0 8px;
+      padding: 6px 12px;
+      background: var(--emerald-50);
+      border-right: 4px solid var(--emerald-800);
+      border-radius: 6px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      font-size: 1rem;
+    }
+    .rev-book-heading span[dir="rtl"] {
+      font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+      font-size: 1.3rem;
+      font-weight: 400;
+    }
+    .rev-quick-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .rev-quick-list li {
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--slate-100);
+      background: var(--parchment);
+      font-size: 0.92rem;
+    }
+    .rev-quick-list li:last-child { border-bottom: none; }
+    .rev-quick-list li:nth-child(even) { background: #ffffff; }
+    .rev-q-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 8px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      text-decoration: none;
+      margin-bottom: 2px;
+    }
+    .rev-q-line:hover { text-decoration: underline; }
+    .rev-q-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--emerald-800);
+      color: var(--white);
+      border-radius: 4px;
+      padding: 1px 6px;
+      flex-shrink: 0;
+    }
+    .rev-q-ref {
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--gold-100);
+      color: var(--gold-700);
+      border: 1px solid #fcd34d;
+      border-radius: 99px;
+      padding: 0 7px;
+      flex-shrink: 0;
+    }
+    .rev-a-line {
+      color: var(--slate-700);
+      padding-left: 4px;
+      line-height: 1.55;
+    }
+    body.dark-mode .rev-book-heading {
+      background: #172b24;
+      border-right-color: #10b981;
+      color: #fde68a;
+    }
+    body.dark-mode .rev-quick-list { border-color: #243b33; }
+    body.dark-mode .rev-quick-list li {
+      background: #14221d;
+      border-bottom-color: #20342d;
+    }
+    body.dark-mode .rev-quick-list li:nth-child(even) { background: #101c18; }
+    body.dark-mode .rev-q-line { color: #a7f3d0; }
+    body.dark-mode .rev-a-line { color: #dce6e1; }
+    body.dark-mode .rev-q-ref {
+      background: #33270d;
+      border-color: #92671a;
+      color: #fde68a;
+    }
+
     /* Collapsible Revision Index */
     .rev-collapse summary.rev-collapse-summary {
       list-style: none;

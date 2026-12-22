@@ -7,110 +7,95 @@ REVISION_HTML = """
 </div>
 
 <section class="revision-section" id="rev-quick">
-  <h3>1. Last-Minute Revision Sheet (Quick Exam-Hall Recall)</h3>
-  <div class="rev-grid">
-    <div class="rev-card">
-      <h4>کتاب الاضاحی — Kitab al-Adahi (4 Qs)</h4>
-      <ul>
-        <li><strong>Q1 (#5545):</strong> <em>Adahi</em> = plural of <em>uḍḥiyah</em> (from <em>ḍuḥā</em>, forenoon). Wisdom: honors Ibrahim, Ismaʿil &amp; Hajar (as) + readiness to sacrifice + marks completion of Hajj. Timing: <strong>after Eid prayer</strong>; before = ordinary meat. Exception: <strong>Abu Burda ibn Niyar’s</strong> <em>jadhaʿah</em> (strictly for him alone).</li>
-        <li><strong>Q2 (#5551):</strong> 3 functional types of mosques in Fiqh: (1) <strong>Masjid-e-Panjgānah</strong> (5 daily prayers), (2) <strong>Masjid-e-Jāmiʿ</strong> (Friday congregational), (3) <strong>ʿĪdgāh / Muṣallā</strong> (open ground for Eid &amp; sometimes janāzah; Bab 6).</li>
-        <li><strong>Q3 (#5548):</strong> Proxy sacrifice = <strong>permissible</strong>. Prophet ﷺ sacrificed a cow <em>ʿan azwājihi</em> (on behalf of his wives). ʿAʾishah (ra) menstruated at <strong>Sarif</strong> → all Hajj rites <em>except</em> Tawaf; beef brought at <strong>Mina</strong>.</li>
-        <li><strong>Q4 (#5570):</strong> <strong>No 3-day limit</strong> on Qurbani meat (<em>laysat bi-ʿazīmah</em>). Temp. ban was for starving poor visitors; lifted later. Sunnah split: <strong>1/3 self, 2/3 poor/relatives</strong> (share generously in famine areas).</li>
-      </ul>
-    </div>
+  <h3>1. Last-Minute Revision Sheet (Quick Exam-Hall List — All 60 Questions)</h3>
 
-    <div class="rev-card">
-      <h4>کتاب الاشربہ — Kitab al-Ashriba (8 Qs)</h4>
-      <ul>
-        <li><strong>Q1 (#5577):</strong> 6 signs of the Hour (<em>ashrāṭ al-sāʿah</em> = decline of Islam): ignorance prevails, knowledge drops, open zina, alcohol drunk, men decrease, women increase (<strong>50 women : 1 caretaker</strong>).</li>
-        <li><strong>Q2 (#5578):</strong> Adulterer/drinker/thief/open plunderer is NOT expelled from Islam — loses <strong><em>kamāl al-īmān</em></strong> (perfection of faith) <em>at the moment</em> (<em>ḥīna</em>) of sin, not <em>aṣl al-īmān</em>.</li>
-        <li><strong>Q3 (#5585):</strong> <em>Kullu sharābin askara fa-huwa ḥarām</em> — <strong>intoxication</strong> is the criterion (not name/ingredient). <em>Bitʿ</em> = honey wine. Non-intoxicating <em>fuqqāʿ</em> is allowed (Imam Malik).</li>
-        <li><strong>Q4 (#5593):</strong> 4 vessels (<em>ḥantam, dubbāʾ, naqīr, muzaffat</em>) banned temporarily to break <strong>ʿAbd al-Qays’s</strong> alcohol habit (<em>sadd al-dharāʾiʿ</em>); unpitched jars allowed first, later ban <strong>abrogated</strong>.</li>
-        <li><strong>Q5 (#5616):</strong> Drinking standing = <strong>permissible</strong> (Hazrat ʿAlī ra in Kufa); sitting remains preferable. <strong>Sunnah:</strong> <em>qawliyyah, fiʿliyyah, taqrīriyyah</em> — living practice vs. transmitted <em>Hadith</em> report.</li>
-        <li><strong>Q6 (#5620):</strong> Boy on the <strong>right</strong> refused to yield his blessed cup to elders (Abu Bakr ra on left) — Prophet ﷺ respected the child’s right (<em>fatallahu fī yadihi</em>).</li>
-        <li><strong>Q7 (#5631):</strong> Prophet ﷺ breathed <strong>3 times</strong> while drinking (moving cup away). Anas = 2 or 3. Dignity + health + <em>Bismillāh</em> / <em>Al-ḥamdulillāh</em>.</li>
-        <li><strong>Q8 (#5638):</strong> Anas’s wide wooden (<em>nuḍār</em>) cup repaired with <strong>silver</strong>; Abu Ṭalḥah forbade changing the iron ring. Relics ok out of love; <strong>zero <em>shirk</em></strong> (all blessing is from Allah alone).</li>
-      </ul>
-    </div>
+  <div class="rev-book-heading"><span>Kitab al-Adahi (4 Qs)</span><span dir="rtl" lang="ur">کتاب الاضاحی</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#adahi-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5545</span>Meaning &amp; wisdom of Adahi, and timing of sacrifice on Eid?</a><div class="rev-a-line"><em>Adahi</em> = pl. of <em>uḍḥiyah</em> (from <em>ḍuḥā</em>, forenoon). Honors Ibrahim, Ismaʿil &amp; Hajar (as), readiness to sacrifice, completion of Hajj. Timing: <strong>after Eid prayer</strong> (before = ordinary meat). Exception: Abu Burda’s <em>jadhaʿah</em> (for him alone).</div></li>
+    <li><a class="rev-q-line" href="#adahi-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5551</span>What are the three types of mosques in Islam?</a><div class="rev-a-line"><strong>(1) Masjid-e-Panjgānah</strong> (5 daily prayers), <strong>(2) Masjid-e-Jāmiʿ</strong> (Friday congregational), <strong>(3) ʿĪdgāh / Muṣallā</strong> (open ground for Eid &amp; sometimes janāzah; Bab 6).</div></li>
+    <li><a class="rev-q-line" href="#adahi-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5548</span>Is it permissible to sacrifice on behalf of someone else? Evidence?</a><div class="rev-a-line"><strong>Yes.</strong> Prophet ﷺ sacrificed a cow <em>ʿan azwājihi</em> (on behalf of his wives). ʿAʾishah (ra) menstruated at <strong>Sarif</strong> → all Hajj rites except Tawaf; beef brought at <strong>Mina</strong>.</div></li>
+    <li><a class="rev-q-line" href="#adahi-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5570</span>How long can Qurbani meat be eaten, and what is the wisdom?</a><div class="rev-a-line"><strong>No 3-day limit</strong> (<em>laysat bi-ʿazīmah</em>). Temp. ban was for starving poor visitors; lifted later. Sunnah: <strong>1/3 self, 2/3 poor/relatives</strong> (share generously in famine areas).</div></li>
+  </ul>
 
-    <div class="rev-card">
-      <h4>کتاب المرضیٰ — Kitab al-Marda (4 Qs)</h4>
-      <ul>
-        <li><strong>Q1 (#5640):</strong> Every calamity—down to a <strong>thorn prick</strong>—expiates sins. Verse 4:124. Believer bends humbly like a <strong>tender plant</strong> (<em>khāmah</em>); hypocrite stands stiff like a <strong>cedar/pine</strong> (<em>arzah</em>).</li>
-        <li><strong>Q2 (#5653):</strong> <em>Ḥadīth Qudsī</em>: <em>ḥabībatayh</em> = <strong>two eyes</strong>; reward = <strong>Paradise</strong> (conditioned on <strong>patience</strong>). Body is Allah’s <em>amānah</em> — never neglect medical treatment.</li>
-        <li><strong>Q3 (#5662, #5675):</strong> Two duʿāʾs for the sick: (1) <em>Lā baʾsa ṭahūrun in shāʾa Allāh</em>; (2) <em>Adhhib al-baʾs Rabb al-nās, ishfi wa anta al-Shāfī, lā shifāʾa illā shifāʾuka, shifāʾan lā yughādiru saqamā</em>. Never curse fever; give <em>ṣadaqah</em>.</li>
-        <li><strong>Q4 (#5671):</strong> Wishing for death due to worldly pain (<em>ḍurr</em>) = <strong>forbidden</strong>. Instead pray: <em>Allāhumma aḥyinī mā kānat al-ḥayātu khayran lī, wa tawaffanī idhā kānat al-wafātu khayran lī</em>.</li>
-      </ul>
-    </div>
+  <div class="rev-book-heading"><span>Kitab al-Ashriba (8 Qs)</span><span dir="rtl" lang="ur">کتاب الاشربہ</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#ashriba-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5577</span>Name three signs of the Hour (Ashrāṭ al-Sāʿah).</a><div class="rev-a-line">Hadith lists 6 (<em>sāʿah</em> = decline of Islam): ignorance prevails, knowledge drops, open zina, alcohol drunk, men decrease, women increase (<strong>50 : 1 caretaker</strong>).</div></li>
+    <li><a class="rev-q-line" href="#ashriba-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5578</span>Is a drinker or adulterer a believer?</a><div class="rev-a-line">Not expelled from Islam — loses <strong><em>kamāl al-īmān</em></strong> (perfection of faith) <em>at the moment</em> (<em>ḥīna</em>) of sin, not <em>aṣl al-īmān</em> (unless declaring it lawful).</div></li>
+    <li><a class="rev-q-line" href="#ashriba-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5585</span>Is every intoxicating drink ḥarām? Hadith?</a><div class="rev-a-line"><strong>Yes:</strong> <em>Kullu sharābin askara fa-huwa ḥarām</em>. Criterion = <strong>intoxication</strong> (<em>bitʿ</em> = honey wine). Non-intoxicating <em>fuqqāʿ</em> is permissible (Imam Malik).</div></li>
+    <li><a class="rev-q-line" href="#ashriba-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5593</span>Why did the Prophet ﷺ prohibit certain vessels?</a><div class="rev-a-line">4 vessels (<em>ḥantam, dubbāʾ, naqīr, muzaffat</em>) banned temporarily to break <strong>ʿAbd al-Qays’s</strong> alcohol habit (<em>sadd al-dharāʾiʿ</em>); unpitched jars allowed first, later ban <strong>abrogated</strong>.</div></li>
+    <li><a class="rev-q-line" href="#ashriba-5"><span class="rev-q-tag">Q5</span><span class="rev-q-ref">5616</span>Is drinking while standing allowed? Define Sunnah.</a><div class="rev-a-line"><strong>Permissible</strong> (Hazrat ʿAlī ra in Kufa); sitting remains preferable. <strong>Sunnah:</strong> <em>qawliyyah, fiʿliyyah, taqrīriyyah</em> — living practice vs. transmitted <em>Hadith</em> report.</div></li>
+    <li><a class="rev-q-line" href="#ashriba-6"><span class="rev-q-tag">Q6</span><span class="rev-q-ref">5620</span>Incident of “I will not prefer anyone over my share from you”?</a><div class="rev-a-line">Boy on the <strong>right</strong> refused to yield his blessed cup to elders (Abu Bakr ra on left) — Prophet ﷺ respected the child’s right (<em>fatallahu fī yadihi</em>).</div></li>
+    <li><a class="rev-q-line" href="#ashriba-7"><span class="rev-q-tag">Q7</span><span class="rev-q-ref">5631</span>How many times did the Prophet ﷺ breathe while drinking?</a><div class="rev-a-line"><strong>3 times</strong> (cup moved away). Anas = 2 or 3. Dignity + health + <em>Bismillāh</em> / <em>Al-ḥamdulillāh</em>.</div></li>
+    <li><a class="rev-q-line" href="#ashriba-8"><span class="rev-q-tag">Q8</span><span class="rev-q-ref">5638</span>“I gave the Prophet ﷺ to drink in this cup…” &amp; reality of relics?</a><div class="rev-a-line">Anas’s wide wooden (<em>nuḍār</em>) cup repaired with <strong>silver</strong>; Abu Ṭalḥah forbade changing the iron ring. Keeping genuine relics out of love is ok; <strong>zero <em>shirk</em></strong> (blessing is from Allah alone).</div></li>
+  </ul>
 
-    <div class="rev-card">
-      <h4>کتاب الطب — Kitab al-Tibb (9 Qs)</h4>
-      <ul>
-        <li><strong>Q1 (#5723):</strong> <em>“Fever is from heat of Hell”</em> = metaphor; worldly pain purifies from Hereafter’s Fire. Medical rule: <strong>cool with water</strong>.</li>
-        <li><strong>Q2 (#5734):</strong> Plague: <strong>punishment</strong> in origin for rebels, turned into <strong>mercy &amp; martyr’s reward</strong> for believers who meet 3 conditions: (1) stay in town (quarantine), (2) patience, (3) trust in divine decree.</li>
-        <li><strong>Q3 (#5740):</strong> <em>Al-ʿayn ḥaqq</em> (evil eye is real — envious focused attention); remedy = <strong>Fātiḥah, Falaq, Nās + ghusl</strong>. Also forbids <strong>tattooing</strong> (<em>al-washm</em>).</li>
-        <li><strong>Q4 (#5736, #5748):</strong> <em>Ruqyah</em> = Qur’anic/prophetic healing recitation (free of <em>shirk</em>). Sahabi healed stung chief with <strong>Surah al-Fātiḥah</strong>. Bedtime ruqyah: <strong>Ikhlāṣ + Falaq + Nās</strong> → blow lightly in palms → wipe face &amp; reachable body.</li>
-        <li><strong>Q5 (#5747):</strong> <em>Ruʾyā</em> (good) = from Allah; <em>ḥulum</em> (bad) = from Satan. After nightmare: <strong>blow lightly 3× + seek refuge in Allah</strong> → won’t harm you.</li>
-        <li><strong>Q6 (#5753):</strong> Refuting bad omens: hadith <strong>starts</strong> with <em>Lā ʿadwā wa lā ṭiyarah</em>! Omens = <em>shirk</em>. “Three things” means hypothetical or practical incompatibility (spouse/house/mount), NOT supernatural bad luck.</li>
-        <li><strong>Q7 (#5678, #5680):</strong> <em>Ṭibb-e-Nabawī</em> = universal charter, not rigid prescriptions. <strong>#5678:</strong> every disease has a cure (opens research). <strong>#5680:</strong> 3 universal treatment types: internal (honey), extraction (cupping), external (cauterization).</li>
-        <li><strong>Q8 (#5767):</strong> <em>“Some eloquence is magic”</em> — captivating power of speech (positively: Qur’an’s miracle; caution: don’t confuse rhetoric with truth).</li>
-        <li><strong>Q9 (#5782):</strong> Fly in vessel → <strong>dip completely, then discard</strong> (one wing disease, other wing cure / antibacterial enzymes).</li>
-      </ul>
-    </div>
+  <div class="rev-book-heading"><span>Kitab al-Marda (4 Qs)</span><span dir="rtl" lang="ur">کتاب المرضیٰ</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#marda-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5640</span>Explain “No calamity befalls a Muslim… even a thorn.”</a><div class="rev-a-line">Every pain expiates sins (Surah 4:124). Believer bends humbly like a <strong>tender plant</strong> (<em>khāmah</em>); hypocrite stands stiff like a <strong>cedar/pine</strong> (<em>arzah</em>).</div></li>
+    <li><a class="rev-q-line" href="#marda-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5653</span>What are “two beloved things” and their recompense?</a><div class="rev-a-line"><em>Ḥadīth Qudsī</em>: <strong>two eyes</strong>; reward = <strong>Paradise</strong> (with <strong>patience</strong>). Body is Allah’s <em>amānah</em> — never neglect medical treatment.</div></li>
+    <li><a class="rev-q-line" href="#marda-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5662, 5675</span>Supplication when visiting the sick (write any one).</a><div class="rev-a-line">(1) <em>Lā baʾsa ṭahūrun in shāʾa Allāh</em>; (2) <em>Adhhib al-baʾs Rabb al-nās, ishfi wa anta al-Shāfī, lā shifāʾa illā shifāʾuka, shifāʾan lā yughādiru saqamā</em>. Never curse fever; give <em>ṣadaqah</em>.</div></li>
+    <li><a class="rev-q-line" href="#marda-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5671</span>May a believer wish for death in hardship? What duʿāʾ instead?</a><div class="rev-a-line"><strong>Forbidden</strong> for worldly pain (<em>ḍurr</em>). Pray: <em>Allāhumma aḥyinī mā kānat al-ḥayātu khayran lī, wa tawaffanī idhā kānat al-wafātu khayran lī</em>.</div></li>
+  </ul>
 
-    <div class="rev-card">
-      <h4>کتاب اللباس — Kitab al-Libas (11 Qs)</h4>
-      <ul>
-        <li><strong>Q1 (#5783):</strong> Sin is trailing garments <strong>with pride</strong> (<em>khuyalāʾ</em>), not length alone. Avoid <strong><em>isrāf</em></strong> &amp; <strong><em>makhīlah</em></strong>. 3 Qur’anic purposes: cover nakedness, adornment (7:27), protection from heat/cold/war (16:82).</li>
-        <li><strong>Q2 (#5796):</strong> Surah <strong>9:84</strong> revealed about <strong>ʿAbdullāh ibn Ubayy</strong> (chief hypocrite). Devout son asked for Prophet’s shirt, janāzah &amp; istighfār; ʿUmar (ra) intervened → janāzah for hypocrites banned permanently.</li>
-        <li><strong>Q3 (#5801):</strong> Prophet ﷺ wore a gifted <strong>silk <em>qabāʾ</em></strong> (<em>farrūj ḥarīr</em>), prayed in it, then pulled it off forcefully: <em>“Not befitting the righteous.”</em></li>
-        <li><strong>Q4 (#5810):</strong> Hand-woven <em>burdah</em> gifted to Prophet ﷺ (he needed it); asked for by a man and gifted immediately (<em>īthār</em>). Man swore he wanted it strictly as his <strong>shroud</strong>.</li>
-        <li><strong>Q5 (#5811):</strong> 70,000 enter Paradise → <strong>ʿUkkāshah (ra)</strong> asked first &amp; granted; Ansari asked second → <strong><em>Sabaqaka ʿUkkāshah</em></strong> (hasten to good; tactful closure).</li>
-        <li><strong>Q6 (#5827):</strong> Abu Dharr (ra) asked 3× “Even if zina &amp; theft?” — “Yes!” (Prophet in white clothes). Imam Bukhari’s note: applies with <strong>repentance, remorse &amp; Tawḥīd</strong> (7:156, 39:53).</li>
-        <li><strong>Q7 (#5839):</strong> Pure silk = <strong>forbidden for men</strong> (lawful for women). Medical exception: <strong>itching/skin disease</strong> (granted to al-Zubayr &amp; ʿAbd al-Raḥmān ra; also prevents lice).</li>
-        <li><strong>Q8 (#5844):</strong> Night vision of <strong>treasures &amp; tribulations</strong>; Prophet ﷺ woke wives (<em>ṣawāḥib al-ḥujurāt</em>) for prayer. “Clothed in world, naked in Hereafter” = sheer dress or lacking <em>taqwā</em>.</li>
-        <li><strong>Q9 (#5854):</strong> <em>Al-Tayammun</em> = starting from the <strong>right</strong> in (1) purification (<em>ṭuhūr</em>), (2) combing (<em>tarajjul</em>), (3) wearing shoes (<em>tanaʿʿul</em>). Remove left shoe first.</li>
-        <li><strong>Q10 (#5872):</strong> <strong>Silver</strong> signet ring engraved <em>Muḥammad Rasūlullāh</em> made because foreign kings refused unsealed letters — lesson: adopt lawful practical/diplomatic tools modestly.</li>
-        <li><strong>Q11 (#5891):</strong> 5 acts of <em>fiṭrah</em>: (1) circumcision (<em>khitān</em>), (2) pubic hair (<em>istiḥdād</em>), (3) trimming mustache, (4) clipping nails, (5) armpit hair.</li>
-      </ul>
-    </div>
+  <div class="rev-book-heading"><span>Kitab al-Tibb (9 Qs)</span><span dir="rtl" lang="ur">کتاب الطب</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#tibb-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5723</span>Meaning of “Fever is from the heat of Hell, cool it with water”?</a><div class="rev-a-line"><strong>Metaphor:</strong> worldly pain reminds of &amp; purifies from the Hereafter’s Fire. Medical instruction: cool high fever with <strong>water</strong>.</div></li>
+    <li><a class="rev-q-line" href="#tibb-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5734</span>Is the plague a punishment or martyrdom?</a><div class="rev-a-line"><strong>Punishment</strong> in origin for rebels; turned into <strong>mercy &amp; martyr’s reward</strong> for believers if: (1) stay in town (quarantine), (2) patience, (3) belief in divine decree.</div></li>
+    <li><a class="rev-q-line" href="#tibb-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5740</span>What is the evil eye (“al-ʿayn ḥaqq”)?</a><div class="rev-a-line">Real effect of envious/intense focused thoughts on another. Remedy: <strong>Fātiḥah, Falaq, Nās + ghusl</strong>. Also forbids <strong>tattooing</strong> (<em>al-washm</em>).</div></li>
+    <li><a class="rev-q-line" href="#tibb-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5736, 5748</span>What is ruqyah &amp; its effects? Prophet’s bedtime ruqyah?</a><div class="rev-a-line">Qur’anic/prophetic healing recitation (no <em>shirk</em>). Sahabi cured sting with <strong>Surah al-Fātiḥah</strong>. Bedtime: <strong>Ikhlāṣ + Falaq + Nās</strong> → blow in palms → wipe face &amp; body.</div></li>
+    <li><a class="rev-q-line" href="#tibb-5"><span class="rev-q-tag">Q5</span><span class="rev-q-ref">5747</span>Good vs. bad dreams &amp; what to do after a bad dream?</a><div class="rev-a-line"><em>Ruʾyā</em> = from Allah; <em>ḥulum</em> = from Satan. After nightmare: <strong>blow lightly 3× + seek refuge in Allah</strong> → won’t harm you.</div></li>
+    <li><a class="rev-q-line" href="#tibb-6"><span class="rev-q-tag">Q6</span><span class="rev-q-ref">5753</span>Wrong reading &amp; refutation of “Bad omen is in three things…”?</a><div class="rev-a-line">Hadith <strong>begins</strong> with <em>Lā ʿadwā wa lā ṭiyarah</em>! Omens = <em>shirk</em>. Refers hypothetically or to practical incompatibility (spouse/house/mount), NOT supernatural bad luck.</div></li>
+    <li><a class="rev-q-line" href="#tibb-7"><span class="rev-q-tag">Q7</span><span class="rev-q-ref">5678, 5680</span>Is there such a thing as Prophetic Medicine (Ṭibb-e-Nabawī)?</a><div class="rev-a-line">Universal charter, not rigid prescriptions. <strong>#5678:</strong> every disease has a cure (opens research). <strong>#5680:</strong> 3 universal treatment types: internal (honey), extraction (cupping), external (cauterization).</div></li>
+    <li><a class="rev-q-line" href="#tibb-8"><span class="rev-q-tag">Q8</span><span class="rev-q-ref">5767</span>Meaning of “Indeed, some eloquence is like magic”?</a><div class="rev-a-line">Captivating power of speech: positive tool for truth (e.g., Qur’an’s miracle) + caution not to confuse dazzling rhetoric with truth.</div></li>
+    <li><a class="rev-q-line" href="#tibb-9"><span class="rev-q-tag">Q9</span><span class="rev-q-ref">5782</span>What to do if a fly falls into a vessel?</a><div class="rev-a-line"><strong>Dip it completely, then throw it out</strong> — one wing carries disease, the other carries cure (antibacterial enzymes).</div></li>
+  </ul>
 
-    <div class="rev-card">
-      <h4>کتاب الادب — Kitab al-Adab (18 Qs, Part 1: Q1–Q10)</h4>
-      <ul>
-        <li><strong>Q1 (#5970):</strong> Ibn Masʿūd (ra) asked → (1) <strong>Prayer on time</strong> (<em>Ḥuqūqullāh</em>), (2) <strong>Kindness to parents</strong> (<em>Ḥuqūq al-ʿIbād</em>; except sin), (3) <strong>Jihad</strong>.</li>
-        <li><strong>Q2 (#5973):</strong> Cursing own parents = abusing another’s father/mother so they retaliate against yours (<em>tasabbub</em>). Good manners earn prayers for your parents!</li>
-        <li><strong>Q3 (#5975):</strong> <strong>3 forbidden:</strong> disobeying mothers, withholding &amp; demanding (<em>manʿ wa hāt</em>), burying daughters alive. <strong>3 disliked:</strong> gossip (<em>qīla wa qāl</em>), excessive Qs/begging, wasting wealth.</li>
-        <li><strong>Q4 (#5997):</strong> Prophet ﷺ kissed Ḥasan (ra); al-Aqraʿ boasted he never kissed his 10 kids → <em>“Whoever shows no mercy receives no mercy.”</em></li>
-        <li><strong>Q5 (#6009):</strong> Thirsty man gave well-water in his leather sock to a panting dog → forgiven! Reward in serving <strong>every living creature</strong> (<em>dhāt kabid raṭbah</em>).</li>
-        <li><strong>Q6 (#6039):</strong> <em>Kāna fī mihnati ahlihi</em> — helped habitually in household chores; rose immediately when prayer arrived.</li>
-        <li><strong>Q7 (#6051):</strong> <strong>Dhu’l-Yadayn</strong> alerted Prophet ﷺ after 2 rakʿahs of Zuhr → 2 more + 2 <em>sajdah sahw</em>. Neutral nicknames for identification ≠ <em>ghībah</em>.</li>
-        <li><strong>Q8 (#6054):</strong> <em>Sharr al-nās</em> = avoided due to foulness/bad tongue. Gentle tact = <em>mudārāt</em>; warning against harm ≠ <em>ghībah</em>.</li>
-        <li><strong>Q9 (#6058):</strong> <em>Dhu’l-wajhayn</em> (two-faced) = among worst on Judgment Day; breeds lying, hypocrisy &amp; tale-bearing.</li>
-        <li><strong>Q10 (#6061):</strong> Avoid excessive flattery (“cut companion’s neck”). Say: <em>aḥsibu kadhā wa kadhā, wa ḥasībuhu Allāh</em>; declare no one pure before God.</li>
-      </ul>
-    </div>
+  <div class="rev-book-heading"><span>Kitab al-Libas (11 Qs)</span><span dir="rtl" lang="ur">کتاب اللباس</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#libas-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5783</span>Is wearing long clothes a sign of arrogance?</a><div class="rev-a-line">Sin is trailing garments <strong>with pride</strong> (<em>khuyalāʾ</em>), not length alone. Avoid <em>isrāf &amp; makhīlah</em>. 3 Qur’anic purposes: cover, adorn (7:27), protect (16:82).</div></li>
+    <li><a class="rev-q-line" href="#libas-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5796</span>About whom was Surah 9:84 revealed?</a><div class="rev-a-line"><strong>ʿAbdullāh ibn Ubayy</strong> (chief hypocrite). Devout son asked for Prophet’s shirt, janāzah &amp; istighfār; ʿUmar (ra) intervened → janāzah for hypocrites banned permanently.</div></li>
+    <li><a class="rev-q-line" href="#libas-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5801</span>Incident of “This does not befit the righteous”?</a><div class="rev-a-line">Prophet ﷺ wore a gifted <strong>silk <em>qabāʾ</em></strong> (<em>farrūj ḥarīr</em>), prayed in it, then pulled it off forcefully: <em>“Not befitting al-muttaqīn.”</em></div></li>
+    <li><a class="rev-q-line" href="#libas-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5810</span>Incident &amp; lesson of “only so it may be my shroud”?</a><div class="rev-a-line">Hand-woven <em>burdah</em> gifted to Prophet ﷺ (he needed it); asked for by a man and given at once (<em>īthār</em>). Man swore he wanted it strictly as his <strong>shroud</strong>.</div></li>
+    <li><a class="rev-q-line" href="#libas-5"><span class="rev-q-tag">Q5</span><span class="rev-q-ref">5811</span>Incident &amp; lesson of “Sabaqaka ʿUkkāshah”?</a><div class="rev-a-line">70,000 enter Paradise → <strong>ʿUkkāshah (ra)</strong> asked first &amp; granted; Ansari asked second → <em>“ʿUkkāshah beat you to it”</em> (hasten to good; tactful closure).</div></li>
+    <li><a class="rev-q-line" href="#libas-6"><span class="rev-q-tag">Q6</span><span class="rev-q-ref">5827</span>“Even if he committed zina &amp; stole” + Allah’s mercy?</a><div class="rev-a-line">Abu Dharr (ra) asked 3× — “Yes!” (Prophet in white clothes). Imam Bukhari’s note: applies with <strong>repentance, remorse &amp; Tawḥīd</strong> (7:156, 39:53).</div></li>
+    <li><a class="rev-q-line" href="#libas-7"><span class="rev-q-tag">Q7</span><span class="rev-q-ref">5839</span>Can men wear silk? Any exception?</a><div class="rev-a-line">Pure silk = <strong>forbidden for men</strong> (lawful for women). Exception: <strong>medical itching/skin disease</strong> (al-Zubayr &amp; ʿAbd al-Raḥmān ra; also prevents lice).</div></li>
+    <li><a class="rev-q-line" href="#libas-8"><span class="rev-q-tag">Q8</span><span class="rev-q-ref">5844</span>Incident of “Who will wake the ladies of the chambers”?</a><div class="rev-a-line">Night vision of <strong>treasures &amp; tribulations</strong>; Prophet ﷺ woke wives (<em>ṣawāḥib al-ḥujurāt</em>) for prayer. “Clothed in world, naked in Hereafter” = sheer dress / lacking <em>taqwā</em>.</div></li>
+    <li><a class="rev-q-line" href="#libas-9"><span class="rev-q-tag">Q9</span><span class="rev-q-ref">5854</span>Meaning of “loved al-tayammun in ṭuhūr, tarajjul &amp; tanaʿʿul”?</a><div class="rev-a-line">Starting from the <strong>right</strong> in (1) wudu/ghusl, (2) combing hair, (3) putting on shoes (remove left first).</div></li>
+    <li><a class="rev-q-line" href="#libas-10"><span class="rev-q-tag">Q10</span><span class="rev-q-ref">5872</span>Why did the Prophet ﷺ have a ring made? Lesson?</a><div class="rev-a-line"><strong>Silver</strong> signet ring engraved <em>Muḥammad Rasūlullāh</em> because foreign kings refused unsealed letters — adopt lawful practical/diplomatic tools modestly.</div></li>
+    <li><a class="rev-q-line" href="#libas-11"><span class="rev-q-tag">Q11</span><span class="rev-q-ref">5891</span>What are the five acts of Fiṭrah?</a><div class="rev-a-line">(1) Circumcision (<em>khitān</em>), (2) pubic hair (<em>istiḥdād</em>), (3) trimming mustache, (4) clipping nails, (5) armpit hair.</div></li>
+  </ul>
 
-    <div class="rev-card">
-      <h4>کتاب الادب — Part 2 (Q11–Q19) &amp; کتاب الاستئذان (5 Qs)</h4>
-      <ul>
-        <li><strong>Q11 (#6077):</strong> Max <strong>3 nights</strong> estrangement; the better one <strong>initiates <em>salām</em></strong>. Protects unity &amp; invalidates “never speak again” vows.</li>
-        <li><strong>Q12 (#6069):</strong> <em>Al-Mujāhirūn</em> (boasting/exposing sins) excluded from forgiveness — double sin: tearing Allah’s covering &amp; spreading sin (disclose defects only in trade/marriage decisions).</li>
-        <li><strong>Q13 (#6090):</strong> <strong>Jarīr (ra)</strong> couldn’t stay firm on horseback → Prophet ﷺ tapped chest: <em>Allāhumma thabbithu wajʿalhu hādiyan mahdiyyā</em> (smiling encouragement).</li>
-        <li><strong>Q14 (#6115):</strong> Red-faced angry man → cure: <strong><em>Aʿūdhu billāhi min al-Shayṭān al-rajīm</em></strong>. Anger &amp; wisdom cannot coexist; anger is half-madness.</li>
-        <li><strong>Q15 (#6133):</strong> <em>“Not stung twice from the same hole”</em> — learn from experience; prudence &amp; caution are Sunnah, not gullibility.</li>
-        <li><strong>Q16 (#6135):</strong> Guest rights: <strong>1 day/night</strong> special (<em>jāʾizah</em>), <strong>3 days</strong> standard (<em>ḍiyāfah</em>), beyond = <em>ṣadaqah</em>. Unlawful to overstay &amp; burden host!</li>
-        <li><strong>Q17 (#6201):</strong> ʿAʾishah (ra) did <strong>NOT</strong> see Jibril (as) — <em>“he ﷺ sees what we do not see.”</em> Jibril sent her <em>salām</em>; affectionate name shortening (<em>Yā ʿĀʾish!</em>).</li>
-        <li><strong>Q18 (#6204):</strong> <strong>Abu Turāb</strong> = ʿAlī (ra)’s favorite nickname (Prophet ﷺ wiped dust off him in mosque after mild dispute with Fāṭimah ra).</li>
-        <li><strong>Q19 (#6216):</strong> Garden gate: Abu Bakr, ʿUmar, then <strong>ʿUthmān (ra)</strong> — promised Paradise <em>despite a trial</em> (<em>ʿalā balwā tuṣībuhu</em>); replied <em>Allāhu al-Mustaʿān</em>.</li>
-        <li><strong>Isti'dhan Q1 (#6239):</strong> Surah <strong>33:53</strong> (Hijab) revealed at <strong>Zaynab bint Jaḥsh’s</strong> walīmah; Prophet ﷺ lowered curtain between himself &amp; Anas (ra).</li>
-        <li><strong>Isti'dhan Q2 (#6241):</strong> Man peeped through hole → <em>“Permission is prescribed because of sight (al-baṣar).”</em> Guard eyes &amp; household privacy.</li>
-        <li><strong>Isti'dhan Q3 (#6245):</strong> Ask permission <strong>3 times</strong>; if unanswered/declined, return gracefully (Abu Mūsā, ʿUmar, Ubayy, Abu Saʿīd).</li>
-        <li><strong>Isti'dhan Q4 (#6250):</strong> Jābir said <em>“Anā”</em> (Me!) → disliked. Always state your <strong>clear name/identity</strong>.</li>
-        <li><strong>Isti'dhan Q5 (#6263–64):</strong> <em>Muṣāfaḥah</em> (shaking hands) confirmed among Companions; Prophet ﷺ walked holding ʿUmar’s hand. (<em>Muʿānaqah</em> not explicitly in these two texts.)</li>
-      </ul>
-    </div>
-  </div>
+  <div class="rev-book-heading"><span>Kitab al-Adab (19 Qs)</span><span dir="rtl" lang="ur">کتاب الادب</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#adab-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">5970</span>Which deeds are most beloved to Allah?</a><div class="rev-a-line">Ibn Masʿūd (ra) asked → (1) <strong>Prayer on time</strong> (<em>Ḥuqūqullāh</em>), (2) <strong>Kindness to parents</strong> (<em>Ḥuqūq al-ʿIbād</em>; except sin), (3) <strong>Jihad</strong>.</div></li>
+    <li><a class="rev-q-line" href="#adab-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">5973</span>How does a person curse his own parents?</a><div class="rev-a-line">By abusing another’s father/mother so they retaliate against yours (<em>tasabbub</em>). Good manners earn prayers for your parents!</div></li>
+    <li><a class="rev-q-line" href="#adab-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">5975</span>Three forbidden &amp; three disliked things?</a><div class="rev-a-line"><strong>Forbidden:</strong> disobeying mothers, withholding &amp; demanding (<em>manʿ wa hāt</em>), burying daughters alive. <strong>Disliked:</strong> gossip (<em>qīla wa qāl</em>), excessive Qs/begging, wasting wealth.</div></li>
+    <li><a class="rev-q-line" href="#adab-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">5997</span>Incident of “Whoever shows no mercy receives no mercy”?</a><div class="rev-a-line">Prophet ﷺ kissed Ḥasan (ra); al-Aqraʿ boasted he never kissed his 10 children → taught natural affection &amp; mercy.</div></li>
+    <li><a class="rev-q-line" href="#adab-5"><span class="rev-q-tag">Q5</span><span class="rev-q-ref">6009</span>Is there a reward for kindness to animals?</a><div class="rev-a-line"><strong>Yes!</strong> Thirsty man gave well-water in his leather sock to a panting dog → forgiven! Reward in serving <strong>every living creature</strong>.</div></li>
+    <li><a class="rev-q-line" href="#adab-6"><span class="rev-q-tag">Q6</span><span class="rev-q-ref">6039</span>Full hadith &amp; lesson of “kāna fī mihnati ahlihi”?</a><div class="rev-a-line">Helped habitually in household chores, and rose immediately when prayer arrived — humility + family service + priority to salah.</div></li>
+    <li><a class="rev-q-line" href="#adab-7"><span class="rev-q-tag">Q7</span><span class="rev-q-ref">6051</span>Who was Dhu’l-Yadayn? Incident &amp; explanation?</a><div class="rev-a-line">Long-armed Companion who alerted Prophet ﷺ after 2 rakʿahs of Zuhr → 2 more + 2 <em>sajdah sahw</em>. Neutral nicknames for ID ≠ <em>ghībah</em>.</div></li>
+    <li><a class="rev-q-line" href="#adab-8"><span class="rev-q-tag">Q8</span><span class="rev-q-ref">6054</span>Who is “sharr al-nās” (worst of people) and why?</a><div class="rev-a-line">One avoided by people to guard against his foulness/bad tongue. Gentle tact = <em>mudārāt</em>; warning against harm ≠ <em>ghībah</em>.</div></li>
+    <li><a class="rev-q-line" href="#adab-9"><span class="rev-q-tag">Q9</span><span class="rev-q-ref">6058</span>What did the Prophet ﷺ say about a two-faced person?</a><div class="rev-a-line"><em>Dhu’l-wajhayn</em> = among worst on Judgment Day; breeds <strong>lying, hypocrisy &amp; tale-bearing</strong>.</div></li>
+    <li><a class="rev-q-line" href="#adab-10"><span class="rev-q-tag">Q10</span><span class="rev-q-ref">6061</span>Teaching &amp; proper manner of praising someone?</a><div class="rev-a-line">Avoid flattery (“cut companion’s neck”). Say: <em>aḥsibu kadhā wa kadhā, wa ḥasībuhu Allāh</em>; declare no one pure before God.</div></li>
+    <li><a class="rev-q-line" href="#adab-11"><span class="rev-q-tag">Q11</span><span class="rev-q-ref">6077</span>How long may a Muslim stay estranged from his brother?</a><div class="rev-a-line">Max <strong>3 nights</strong>; the better one <strong>initiates <em>salām</em></strong>. Protects unity &amp; invalidates “never speak again” vows.</div></li>
+    <li><a class="rev-q-line" href="#adab-12"><span class="rev-q-tag">Q12</span><span class="rev-q-ref">6069</span>What did the Prophet ﷺ say about al-Mujāhirūn?</a><div class="rev-a-line">Those exposing/boasting of sins are excluded from forgiveness — double sin: tearing Allah’s covering &amp; spreading sin (disclose defects only in trade/marriage).</div></li>
+    <li><a class="rev-q-line" href="#adab-13"><span class="rev-q-tag">Q13</span><span class="rev-q-ref">6090</span>Incident of “Make him firm &amp; a rightly guided guide”?</a><div class="rev-a-line"><strong>Jarīr (ra)</strong> couldn’t stay firm on horseback → Prophet ﷺ tapped his chest &amp; prayed for him (smiling encouragement &amp; accepted duʿāʾ).</div></li>
+    <li><a class="rev-q-line" href="#adab-14"><span class="rev-q-tag">Q14</span><span class="rev-q-ref">6115</span>Prophetic method to reduce anger?</a><div class="rev-a-line">Say <strong><em>Aʿūdhu billāhi min al-Shayṭān al-rajīm</em></strong>. Anger &amp; wisdom cannot coexist; anger is half-madness.</div></li>
+    <li><a class="rev-q-line" href="#adab-15"><span class="rev-q-tag">Q15</span><span class="rev-q-ref">6133</span>“A believer is not stung twice from the same hole”?</a><div class="rev-a-line">Learn from experience — prudence &amp; caution are Sunnah, not gullibility.</div></li>
+    <li><a class="rev-q-line" href="#adab-16"><span class="rev-q-tag">Q16</span><span class="rev-q-ref">6135</span>Rights of a guest &amp; can hospitality be forced?</a><div class="rev-a-line"><strong>1 day/night</strong> special (<em>jāʾizah</em>), <strong>3 days</strong> standard (<em>ḍiyāfah</em>), beyond = <em>ṣadaqah</em>. <strong>Unlawful</strong> to overstay &amp; burden host!</div></li>
+    <li><a class="rev-q-line" href="#adab-17"><span class="rev-q-tag">Q17</span><span class="rev-q-ref">6201</span>Did Hazrat ʿAʾishah (ra) see Hazrat Jibril (as)?</a><div class="rev-a-line"><strong>No</strong> — <em>“he ﷺ sees what we do not see.”</em> Jibril sent her <em>salām</em>; affectionate name shortening (<em>Yā ʿĀʾish!</em>).</div></li>
+    <li><a class="rev-q-line" href="#adab-18"><span class="rev-q-tag">Q18</span><span class="rev-q-ref">6204</span>Who was Abu Turab &amp; what do we learn?</a><div class="rev-a-line"><strong>ʿAlī (ra)’s</strong> favorite nickname (Prophet ﷺ wiped dust off him in mosque after mild dispute with Fāṭimah ra) — calm cooling off &amp; gentle mediation.</div></li>
+    <li><a class="rev-q-line" href="#adab-19"><span class="rev-q-tag">Q19</span><span class="rev-q-ref">6216</span>“Open &amp; give glad tidings of Paradise despite a trial”?</a><div class="rev-a-line">Garden gate: Abu Bakr, ʿUmar, then <strong>ʿUthmān (ra)</strong> — promised Paradise despite future calamity; replied <em>Allāhu al-Mustaʿān</em>.</div></li>
+  </ul>
+
+  <div class="rev-book-heading"><span>Kitab al-Isti'dhan (5 Qs)</span><span dir="rtl" lang="ur">کتاب الاستئذان</span></div>
+  <ul class="rev-quick-list">
+    <li><a class="rev-q-line" href="#istidhan-1"><span class="rev-q-tag">Q1</span><span class="rev-q-ref">6239</span>When &amp; why was the Hijab verse (33:53) revealed?</a><div class="rev-a-line">At <strong>Zaynab bint Jaḥsh’s</strong> walīmah when guests lingered; Prophet ﷺ lowered curtain between himself &amp; Anas (ra).</div></li>
+    <li><a class="rev-q-line" href="#istidhan-2"><span class="rev-q-tag">Q2</span><span class="rev-q-ref">6241</span>Incident of “I would have poked it into your eye”?</a><div class="rev-a-line">Man peeped through hole → <em>“Permission is prescribed because of sight (al-baṣar).”</em> Guard eyes &amp; household privacy.</div></li>
+    <li><a class="rev-q-line" href="#istidhan-3"><span class="rev-q-tag">Q3</span><span class="rev-q-ref">6245</span>Translate &amp; wisdom of asking permission 3 times?</a><div class="rev-a-line">Ask <strong>3×</strong>; if unanswered/declined, return gracefully without offense (Abu Mūsā, ʿUmar, Ubayy, Abu Saʿīd).</div></li>
+    <li><a class="rev-q-line" href="#istidhan-4"><span class="rev-q-tag">Q4</span><span class="rev-q-ref">6250</span>Lesson from “Anā, Anā” (Me, me!)?</a><div class="rev-a-line">Jābir said <em>“Anā”</em> → disliked. Always give your <strong>clear name/identity</strong> at doors, phones, or intercoms.</div></li>
+    <li><a class="rev-q-line" href="#istidhan-5"><span class="rev-q-tag">Q5</span><span class="rev-q-ref">6263/6264</span>What is established about shaking hands &amp; embracing?</a><div class="rev-a-line"><em>Muṣāfaḥah</em> (shaking hands) confirmed among Companions; Prophet ﷺ walked holding ʿUmar’s hand. (<em>Muʿānaqah</em> not explicitly in these two texts.)</div></li>
+  </ul>
 </section>
 
 <section class="revision-section" id="rev-terms">
