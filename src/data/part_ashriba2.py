@@ -33,24 +33,13 @@ ASHRIBA_PART2 = [
   <li><strong>Note on commentary:</strong> ReadHadith has <strong>no Urdu commentary (<span class="inline-ur">تشریح</span>)</strong> on #5616; therefore, no notes on <em>Sunnat-e-Nabawī</em> appear on that page. Part 2 below is clearly provided as a standard, Jamia-level academic note on the definition of Sunnah.</li>
 </ul>
 
-<h5>Part 2: Academic Note — Definition of Sunnah of the Prophet ﷺ (<span class="inline-ur">سنتِ نبوی کی تعریف</span>)</h5>
-<ol>
-  <li><strong>Literal meaning (<em>lughawī</em>):</strong> From root <em>s-n-n</em> (<span class="inline-ar">سَنَن</span>) — a well-trodden path, established practice, way of life, or conduct (good or bad). In the Qur’an, <em>sunnatullāh</em> means Allah’s consistent, unchanging law (e.g., 33:62).</li>
-  <li><strong>Technical meaning (<em>iṣṭilāḥī</em>):</strong>
-    <ul>
-      <li><strong>Among Muhaddithin (Hadith scholars):</strong> Almost synonymous with Hadith — everything attributed to the Prophet ﷺ in speech, action, tacit approval (<em>taqrīr</em>), or physical/moral description.</li>
-      <li><strong>Among Fuqahāʾ (Jurists):</strong> Any recommended prophetic practice whose regular performance brings reward and whose occasional omission incurs no sin (subdivided into <em>sunnah muʾakkadah</em> — emphasized/regular, and <em>ghayr muʾakkadah</em> — non-emphasized/occasional).</li>
-      <li><strong>Distinction between Sunnah &amp; Hadith (esp. emphasized in Usul &amp; Ahmadiyya scholarship):</strong> <strong>Hadith</strong> is the <em>verbal/written report</em> transmitted through chains of narrators (<span class="inline-ur">روایت/خبر</span>), whereas <strong>Sunnah</strong> is the <em>continuous practical example</em> (<span class="inline-ur">عملی تسلسل اور اُسوہ</span>) established by the Prophet ﷺ and carried forward in living practice by the Ummah. Every established Sunnah may be documented in Hadith, but not every single isolated report (<em>khabar wāḥid</em>) constitutes a binding practical Sunnah.</li>
-    </ul>
-  </li>
-  <li><strong>Three Principal Types of Sunnah:</strong>
-    <ul>
-      <li><strong>Sunnah Qawliyyah (<span class="inline-ar">قولیہ</span>):</strong> Prophetic sayings/instructions.</li>
-      <li><strong>Sunnah Fiʿliyyah (<span class="inline-ar">فعلیہ</span>):</strong> Prophetic actions (like drinking leftover wudu water standing in #5616).</li>
-      <li><strong>Sunnah Taqrīriyyah (<span class="inline-ar">تقریریہ</span>):</strong> Things done in the Prophet’s ﷺ presence which he silently approved or did not forbid.</li>
-    </ul>
-  </li>
-</ol>
+<h5>Part 2: Definition of Sunnah of the Prophet ﷺ (<span class="inline-ur">سنتِ نبوی کی تعریف</span>)</h5>
+<ul>
+  <li><strong>Literal meaning:</strong> A way, path, or established practice (<span class="inline-ur">راستہ یا طریقہ</span>), as used consistently in Arabic lexicons, the Qur’an, and Hadith.</li>
+  <li><strong>Concluded definition of Sunnah:</strong> <strong>Sunnah</strong> is the <strong>continuous practical way (<span class="inline-ur">فعلی روش / عملی طریق</span>)</strong> of the Holy Prophet ﷺ—the deeds he regularly established, urged others to follow, and which reached us through the <strong>collective, uninterrupted living practice (<span class="inline-ur">اجماعی عملی تواتر</span>)</strong> of the Companions and subsequent generations, just as the Qur’an reached us through collective verbal transmission.</li>
+  <li><strong>Relationship with the Qur’an:</strong> The Qur’an is the <em>Word of Allah</em> (<span class="inline-ur">خدا تعالیٰ کا قول</span>), while the Sunnah is the <em>Action of the Messenger of Allah ﷺ</em> (<span class="inline-ur">رسول اللہ ﷺ کا فعل</span>). It stands second to the Qur’an in certainty and never contradicts it.</li>
+  <li><strong>Distinction from Hadith:</strong> Sunnah and Hadith are <strong>not synonymous</strong>. <strong>Hadith</strong> means transmitted verbal/written reports (<span class="inline-ur">زبانی روایت / خبرِ واحد</span>) compiled later through individual narrators, whereas <strong>Sunnah</strong> is the Prophet’s ﷺ living, continuously practiced example. Because Hadith comes as individual reports, it can be open to doubt or conflict with the Qur’an, whereas established Sunnah carries practical certainty.</li>
+</ul>
 """,
         "exam_answer_ur": """<p><strong>حصہ اول — کھڑے ہو کر پانی پینے کا حکم اور دلیل (صحیح بخاری ۵۶۱۶):</strong> اسلام میں کھڑے ہو کر پانی پینا <strong>جائز</strong> ہے اور حرام نہیں؛ البتہ عام حالات میں بیٹھ کر پینا زیادہ بہتر اور ادب و صحت کے مطابق ہے۔</p>
 
@@ -58,24 +47,23 @@ ASHRIBA_PART2 = [
 <blockquote><span class="inline-ar">إِنَّ نَاسًا يَكْرَهُونَ الشُّرْبَ قَائِمًا، وَإِنَّ النَّبِيَّ ﷺ صَنَعَ مِثْلَ مَا صَنَعْتُ</span><br>ترجمہ: کچھ لوگ کھڑے ہو کر پانی پینے کو مکروہ سمجھتے ہیں، حالانکہ نبی کریم صلی اللہ علیہ وسلم نے بھی ویسا ہی کیا تھا جیسا میں نے کیا۔</blockquote>
 <p>محدثین اور فقہاء تمام احادیث میں یوں تطبیق دیتے ہیں کہ بیٹھ کر پانی پینا <strong>افضل اور اولیٰ</strong> ہے، جبکہ آنحضرت صلی اللہ علیہ وسلم نے بعض مواقع پر (جیسے اس حدیث میں) کھڑے ہو کر پانی پیا تا کہ <strong>بیانِ جواز</strong> ہو جائے اور امت اسے حرام یا ناجائز نہ سمجھ لے۔</p>
 
-<p><strong>حصہ دوم — سنتِ نبوی کی تعریف (علمی و امتحانی نوٹ):</strong> <em>(نوٹ: ریڈ حدیث پر حدیث ۵۶۱۶ کے تحت الگ اردو تشریح موجود نہیں؛ یہ نوٹ لغت، اصولِ حدیث اور اسلامی تحقیق کے مسلمہ قواعد پر مبنی ہے۔)</em></p>
+<p><strong>حصہ دوم — سنتِ نبوی کی تعریف:</strong></p>
 <ul>
-  <li><strong>لغوی تعریف:</strong> لفظ <strong>سنت</strong> کا مادہ <span class="inline-ar">سَنَّ</span> ہے جس کے معنی <strong>سیدھا راستہ، جاری طریقہ اور مستقل روش</strong> کے ہیں۔ قرآن مجید میں <span class="inline-ar">سُنَّةَ اللَّهِ</span> سے مراد اللہ کا مستقل اور اٹل قانون ہے۔</li>
-  <li><strong>اصطلاحی تعریف:</strong> (۱) <strong>محدثین</strong> کے نزدیک آنحضرت صلی اللہ علیہ وسلم کے اقوال، افعال، تقریرات (خاموش تائید) اور شمائل و احوال سنت کہلاتے ہیں (اس لحاظ سے حدیث و سنت ہم معنی سمجھے جاتے ہیں)۔ (۲) <strong>فقہاء</strong> کے نزدیک سنت وہ عمل ہے جسے آپؐ نے باقاعدگی سے کیا ہو، جس کے کرنے پر ثواب ہو اور بلاوجہ چھوڑنے پر ملامت؛ اس کی دو قسمیں ہیں: <strong>سنتِ مؤکدہ</strong> اور <strong>سنتِ غیر مؤکدہ</strong>۔</li>
-  <li><strong>سنت کی اقسام بلحاظِ اظہار:</strong> (۱) <strong>سنتِ قولیہ</strong> (آپؐ کے ارشادات)، (۲) <strong>سنتِ فعلیہ</strong> (آپؐ کا عملی نمونہ، جیسے حدیث ۵۶۱۶)، اور (۳) <strong>سنتِ تقریریہ</strong> (صحابہؓ کا وہ عمل جس پر آپؐ نے خاموشی یا رضا مندی فرمائی)۔</li>
-  <li><strong>سنت اور حدیث میں تحقیقی فرق:</strong> <strong>حدیث</strong> آنحضرت صلی اللہ علیہ وسلم کے اقوال و افعال کی زبانی یا تحریری <em>روایت</em> کا نام ہے جو سند کے ذریعے ہم تک پہنچی ہے، جبکہ <strong>سنت</strong> آپؐ کا وہ <em>عملی اور جاری طریقہ</em> ہے جسے امت نے عملی تسلسل اور تواتر کے ساتھ اپنایا ہو۔ قرآن کریم اصل دستور ہے اور سنتِ نبوی اس کی عملی تشریح و تصویر ہے۔</li>
+  <li><strong>لغوی معنی:</strong> سنت کا مطلب <strong>راستہ یا طریقہ</strong> ہے، اور قرآن مجید، احادیث اور عربی لغات میں یہ ہمیشہ اسی معنی میں استعمال ہوا ہے۔</li>
+  <li><strong>حتمی تعریف:</strong> <strong>سنت</strong> سے مراد آنحضرت صلی اللہ علیہ وسلم کی وہ <strong>فعلی روش اور عملی طریق</strong> ہے جس پر آپؐ خود قائم ہوئے، دوسروں کو اس کی ترغیب دی، اور جو <strong>تواتر اور اجماعِ صحابہؓ</strong> کے ساتھ عملی طور پر امت میں جاری ہو کر ہم تک پہنچی ہے—بالکل اسی طرح جیسے قرآن مجید صحابہ کرامؓ کے اجماع اور قولی تواتر سے ہم تک پہنچا ہے۔</li>
+  <li><strong>قرآن اور سنت کا تعلق:</strong> قرآن مجید <strong>خدا تعالیٰ کا قول</strong> ہے اور سنتِ نبوی <strong>رسول اللہ صلی اللہ علیہ وسلم کا فعل</strong>۔ سنت یقینی مراتب میں قرآن مجید کے بعد دوسرے درجے پر ہے اور کبھی قرآن کریم کے خلاف نہیں ہوتی۔</li>
+  <li><strong>سنت اور حدیث میں فرق:</strong> سنت اور حدیث مترادف نہیں بلکہ دو الگ چیزیں ہیں۔ <strong>حدیث</strong> سے مراد وہ زبانی یا تحریری روایات (خبرِ واحد) ہیں جو مختلف راویوں کے ذریعے ہم تک پہنچیں، جن میں شبہ کی گنجائش ہو سکتی ہے؛ جبکہ <strong>سنت</strong> آپؐ کا وہ <strong>مشہود و متواتر عملی نمونہ</strong> ہے جو بلاواسطہ ہزاروں لاکھوں مسلمانوں کے عمل سے نسلاً بعد نسل منتقل ہوتا چلا آ رہا ہے۔</li>
 </ul>""",
         "memorize_essential": """<ul>
   <li><strong>Ruling (#5616):</strong> Drinking water while standing is <strong>permissible (<em>jāʾiz</em>)</strong>, though sitting is preferable (<em>afḍal</em>).</li>
   <li><strong>Evidence:</strong> Hazrat ʿAlī (ra) in Kufa’s courtyard drank leftover wudu water <strong>standing</strong> and stated the Prophet ﷺ did the same.</li>
   <li><strong>Legal purpose:</strong> <em>Bayān al-jawāz</em> (demonstrating permissibility).</li>
-  <li><strong>Sunnah (literal):</strong> Way, path, established method (<span class="inline-ar">سَنَن</span>).</li>
-  <li><strong>3 types of Sunnah:</strong> <em>Qawliyyah</em> (sayings), <em>Fiʿliyyah</em> (actions), <em>Taqrīriyyah</em> (tacit approval).</li>
-  <li><strong>Sunnah vs. Hadith:</strong> Hadith = transmitted <em>report</em>; Sunnah = continuous <em>living practice</em>.</li>
+  <li><strong>Sunnah (literal):</strong> Way or path (<span class="inline-ur">راستہ یا طریقہ</span>).</li>
+  <li><strong>Sunnah (concluded definition):</strong> The Prophet’s ﷺ <strong>continuous practical way</strong> transmitted by collective, uninterrupted practice (<em>ijmāʿī ʿamalī tawātur</em>)—second to the Qur’an and never opposing it.</li>
+  <li><strong>Sunnah vs. Hadith:</strong> <strong>Not synonymous.</strong> Qur’an = Word of Allah; Sunnah = Action of the Prophet ﷺ (living practice); Hadith = transmitted verbal report (<em>khabar wāḥid</em>).</li>
 </ul>""",
         "memorize_supp": """<ul>
   <li><strong>Narrator chain key figures:</strong> Hazrat ʿAlī (ra) → Nazzāl ibn Sabrah → ʿAbd al-Malik ibn Maysarah → Shuʿbah → Ādam.</li>
-  <li><strong>Fiqh distinction:</strong> <em>Sunnah muʾakkadah</em> (emphasized/regular) vs. <em>ghayr muʾakkadah</em> (occasional).</li>
   <li><strong>ReadHadith commentary status:</strong> No <em>tashrih</em> on #5616.</li>
 </ul>""",
         "followups": [
