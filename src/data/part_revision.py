@@ -3,7 +3,7 @@
 REVISION_HTML = """
 <div class="book-divider" id="final-revision">
   <div class="book-divider-ar" dir="rtl" lang="ar">آخری امتحانی دہرائی</div>
-  <div class="book-divider-en">Final Examination Revision Section (All 7 Books — 52 Questions)</div>
+  <div class="book-divider-en">Final Examination Revision Section (All 7 Books — 60 Questions)</div>
 </div>
 
 <section class="revision-section" id="rev-quick">
@@ -44,21 +44,28 @@ REVISION_HTML = """
     </div>
 
     <div class="rev-card">
-      <h4>کتاب الطب — Kitab al-Tibb (4 Qs)</h4>
+      <h4>کتاب الطب — Kitab al-Tibb (9 Qs)</h4>
       <ul>
+        <li><strong>Q1 (#5723):</strong> <em>“Fever is from heat of Hell”</em> = metaphor; worldly pain purifies from Hereafter’s Fire. Medical rule: <strong>cool with water</strong>.</li>
         <li><strong>Q2 (#5734):</strong> Plague: <strong>punishment</strong> in origin for rebels, turned into <strong>mercy &amp; martyr’s reward</strong> for believers who meet 3 conditions: (1) stay in town (quarantine), (2) patience, (3) trust in divine decree.</li>
+        <li><strong>Q3 (#5740):</strong> <em>Al-ʿayn ḥaqq</em> (evil eye is real — envious focused attention); remedy = <strong>Fātiḥah, Falaq, Nās + ghusl</strong>. Also forbids <strong>tattooing</strong> (<em>al-washm</em>).</li>
         <li><strong>Q4 (#5736, #5748):</strong> <em>Ruqyah</em> = Qur’anic/prophetic healing recitation (free of <em>shirk</em>). Sahabi healed stung chief with <strong>Surah al-Fātiḥah</strong>. Bedtime ruqyah: <strong>Ikhlāṣ + Falaq + Nās</strong> → blow lightly in palms → wipe face &amp; reachable body.</li>
+        <li><strong>Q5 (#5747):</strong> <em>Ruʾyā</em> (good) = from Allah; <em>ḥulum</em> (bad) = from Satan. After nightmare: <strong>blow lightly 3× + seek refuge in Allah</strong> → won’t harm you.</li>
         <li><strong>Q6 (#5753):</strong> Refuting bad omens: hadith <strong>starts</strong> with <em>Lā ʿadwā wa lā ṭiyarah</em>! Omens = <em>shirk</em>. “Three things” means hypothetical or practical incompatibility (spouse/house/mount), NOT supernatural bad luck.</li>
         <li><strong>Q7 (#5678, #5680):</strong> <em>Ṭibb-e-Nabawī</em> = universal charter, not rigid prescriptions. <strong>#5678:</strong> every disease has a cure (opens research). <strong>#5680:</strong> 3 universal treatment types: internal (honey), extraction (cupping), external (cauterization).</li>
+        <li><strong>Q8 (#5767):</strong> <em>“Some eloquence is magic”</em> — captivating power of speech (positively: Qur’an’s miracle; caution: don’t confuse rhetoric with truth).</li>
+        <li><strong>Q9 (#5782):</strong> Fly in vessel → <strong>dip completely, then discard</strong> (one wing disease, other wing cure / antibacterial enzymes).</li>
       </ul>
     </div>
 
     <div class="rev-card">
-      <h4>کتاب اللباس — Kitab al-Libas (9 Qs)</h4>
+      <h4>کتاب اللباس — Kitab al-Libas (11 Qs)</h4>
       <ul>
         <li><strong>Q1 (#5783):</strong> Sin is trailing garments <strong>with pride</strong> (<em>khuyalāʾ</em>), not length alone. Avoid <strong><em>isrāf</em></strong> &amp; <strong><em>makhīlah</em></strong>. 3 Qur’anic purposes: cover nakedness, adornment (7:27), protection from heat/cold/war (16:82).</li>
         <li><strong>Q2 (#5796):</strong> Surah <strong>9:84</strong> revealed about <strong>ʿAbdullāh ibn Ubayy</strong> (chief hypocrite). Devout son asked for Prophet’s shirt, janāzah &amp; istighfār; ʿUmar (ra) intervened → janāzah for hypocrites banned permanently.</li>
+        <li><strong>Q3 (#5801):</strong> Prophet ﷺ wore a gifted <strong>silk <em>qabāʾ</em></strong> (<em>farrūj ḥarīr</em>), prayed in it, then pulled it off forcefully: <em>“Not befitting the righteous.”</em></li>
         <li><strong>Q4 (#5810):</strong> Hand-woven <em>burdah</em> gifted to Prophet ﷺ (he needed it); asked for by a man and gifted immediately (<em>īthār</em>). Man swore he wanted it strictly as his <strong>shroud</strong>.</li>
+        <li><strong>Q5 (#5811):</strong> 70,000 enter Paradise → <strong>ʿUkkāshah (ra)</strong> asked first &amp; granted; Ansari asked second → <strong><em>Sabaqaka ʿUkkāshah</em></strong> (hasten to good; tactful closure).</li>
         <li><strong>Q6 (#5827):</strong> Abu Dharr (ra) asked 3× “Even if zina &amp; theft?” — “Yes!” (Prophet in white clothes). Imam Bukhari’s note: applies with <strong>repentance, remorse &amp; Tawḥīd</strong> (7:156, 39:53).</li>
         <li><strong>Q7 (#5839):</strong> Pure silk = <strong>forbidden for men</strong> (lawful for women). Medical exception: <strong>itching/skin disease</strong> (granted to al-Zubayr &amp; ʿAbd al-Raḥmān ra; also prevents lice).</li>
         <li><strong>Q8 (#5844):</strong> Night vision of <strong>treasures &amp; tribulations</strong>; Prophet ﷺ woke wives (<em>ṣawāḥib al-ḥujurāt</em>) for prayer. “Clothed in world, naked in Hereafter” = sheer dress or lacking <em>taqwā</em>.</li>
@@ -93,6 +100,7 @@ REVISION_HTML = """
         <li><strong>Q14 (#6115):</strong> Red-faced angry man → cure: <strong><em>Aʿūdhu billāhi min al-Shayṭān al-rajīm</em></strong>. Anger &amp; wisdom cannot coexist; anger is half-madness.</li>
         <li><strong>Q15 (#6133):</strong> <em>“Not stung twice from the same hole”</em> — learn from experience; prudence &amp; caution are Sunnah, not gullibility.</li>
         <li><strong>Q16 (#6135):</strong> Guest rights: <strong>1 day/night</strong> special (<em>jāʾizah</em>), <strong>3 days</strong> standard (<em>ḍiyāfah</em>), beyond = <em>ṣadaqah</em>. Unlawful to overstay &amp; burden host!</li>
+        <li><strong>Q17 (#6201):</strong> ʿAʾishah (ra) did <strong>NOT</strong> see Jibril (as) — <em>“he ﷺ sees what we do not see.”</em> Jibril sent her <em>salām</em>; affectionate name shortening (<em>Yā ʿĀʾish!</em>).</li>
         <li><strong>Q18 (#6204):</strong> <strong>Abu Turāb</strong> = ʿAlī (ra)’s favorite nickname (Prophet ﷺ wiped dust off him in mosque after mild dispute with Fāṭimah ra).</li>
         <li><strong>Q19 (#6216):</strong> Garden gate: Abu Bakr, ʿUmar, then <strong>ʿUthmān (ra)</strong> — promised Paradise <em>despite a trial</em> (<em>ʿalā balwā tuṣībuhu</em>); replied <em>Allāhu al-Mustaʿān</em>.</li>
         <li><strong>Isti'dhan Q1 (#6239):</strong> Surah <strong>33:53</strong> (Hijab) revealed at <strong>Zaynab bint Jaḥsh’s</strong> walīmah; Prophet ﷺ lowered curtain between himself &amp; Anas (ra).</li>
@@ -165,13 +173,20 @@ REVISION_HTML = """
           <tr><td>Marda Q2</td><td>Two beloved things</td><td><a href="https://readhadith.app/hadith/bukhari-5653" target="_blank">#5653</a></td><td>14 / 19</td><td>Two eyes + patience = Paradise</td></tr>
           <tr><td>Marda Q3</td><td>Duʿāʾ for the sick</td><td><a href="https://readhadith.app/hadith/bukhari-5662" target="_blank">#5662</a>, <a href="https://readhadith.app/hadith/bukhari-5675" target="_blank">#5675</a></td><td>14 / 34, 48</td><td><em>Lā baʾsa ṭahūr</em> &amp; <em>Adhhib al-baʾs…</em></td></tr>
           <tr><td>Marda Q4</td><td>Wishing for death</td><td><a href="https://readhadith.app/hadith/bukhari-5671" target="_blank">#5671</a></td><td>14 / 46</td><td>Forbidden for pain; pray for <em>khayr</em></td></tr>
+          <tr><td>Tibb Q1</td><td>Fever from heat of Hell</td><td><a href="https://readhadith.app/hadith/bukhari-5723" target="_blank">#5723</a></td><td>14 / 118</td><td>Metaphor; cool fever with water</td></tr>
           <tr><td>Tibb Q2</td><td>Plague: punishment/martyr</td><td><a href="https://readhadith.app/hadith/bukhari-5734" target="_blank">#5734</a></td><td>14 / 134</td><td>Punishment → mercy/martyrdom with 3 conditions</td></tr>
+          <tr><td>Tibb Q3</td><td>Evil eye (<em>al-ʿayn ḥaqq</em>)</td><td><a href="https://readhadith.app/hadith/bukhari-5740" target="_blank">#5740</a></td><td>14 / 142</td><td>Real; Fātiḥah/Muʿawwidhatayn + no tattooing</td></tr>
           <tr><td>Tibb Q4</td><td>Ruqyah &amp; bedtime ruqyah</td><td><a href="https://readhadith.app/hadith/bukhari-5736" target="_blank">#5736</a>, <a href="https://readhadith.app/hadith/bukhari-5748" target="_blank">#5748</a></td><td>14 / 137, 150</td><td>Fātiḥah cure; 3 Quls + blow + wipe</td></tr>
+          <tr><td>Tibb Q5</td><td>Good vs. bad dreams</td><td><a href="https://readhadith.app/hadith/bukhari-5747" target="_blank">#5747</a></td><td>14 / 150</td><td>Blow 3× + seek refuge in Allah</td></tr>
           <tr><td>Tibb Q6</td><td>Bad omen refutation</td><td><a href="https://readhadith.app/hadith/bukhari-5753" target="_blank">#5753</a></td><td>14 / 156</td><td><em>Lā ʿadwā wa lā ṭiyarah</em>; no superstition</td></tr>
           <tr><td>Tibb Q7</td><td>Prophetic Medicine (<em>no #</em>)</td><td><a href="https://readhadith.app/hadith/bukhari-5678" target="_blank">#5678</a>, <a href="https://readhadith.app/hadith/bukhari-5680" target="_blank">#5680</a></td><td>14 / 57, 60</td><td>Every disease has cure; 3 universal types</td></tr>
+          <tr><td>Tibb Q8</td><td>Eloquence like magic</td><td><a href="https://readhadith.app/hadith/bukhari-5767" target="_blank">#5767</a></td><td>14 / 187</td><td>Captivating power of speech</td></tr>
+          <tr><td>Tibb Q9</td><td>Fly in a vessel</td><td><a href="https://readhadith.app/hadith/bukhari-5782" target="_blank">#5782</a></td><td>14 / 201</td><td>Dip completely &amp; discard (disease + cure)</td></tr>
           <tr><td>Libas Q1</td><td>Long clothes &amp; arrogance</td><td><a href="https://readhadith.app/hadith/bukhari-5783" target="_blank">#5783</a></td><td>14 / 205</td><td>Trailing <em>with pride</em> (<em>khuyalāʾ</em>) condemned</td></tr>
           <tr><td>Libas Q2</td><td>Surah 9:84 revelation</td><td><a href="https://readhadith.app/hadith/bukhari-5796" target="_blank">#5796</a></td><td>14 / 219</td><td>ʿAbdullāh ibn Ubayy; no janāzah for hypocrites</td></tr>
+          <tr><td>Libas Q3</td><td>Silk <em>qabāʾ</em> pulled off</td><td><a href="https://readhadith.app/hadith/bukhari-5801" target="_blank">#5801</a></td><td>14 / 225</td><td><em>Lā yanbaghī hādhā lil-muttaqīn</em></td></tr>
           <tr><td>Libas Q4</td><td>Cloak requested as shroud</td><td><a href="https://readhadith.app/hadith/bukhari-5810" target="_blank">#5810</a></td><td>14 / 236</td><td>Selflessness (<em>īthār</em>) &amp; love for Prophet ﷺ</td></tr>
+          <tr><td>Libas Q5</td><td><em>Sabaqaka ʿUkkāshah</em></td><td><a href="https://readhadith.app/hadith/bukhari-5811" target="_blank">#5811</a></td><td>14 / 237</td><td>70,000 enter Paradise; hasten to good</td></tr>
           <tr><td>Libas Q6</td><td>“Even if he committed zina…”</td><td><a href="https://readhadith.app/hadith/bukhari-5827" target="_blank">#5827</a></td><td>14 / 250</td><td>Tawḥīd + sincere repentance → forgiveness</td></tr>
           <tr><td>Libas Q7</td><td>Men wearing silk</td><td><a href="https://readhadith.app/hadith/bukhari-5839" target="_blank">#5839</a></td><td>14 / 260</td><td>Forbidden; allowed for itch (Zubayr &amp; ʿAbd al-Raḥmān)</td></tr>
           <tr><td>Libas Q8</td><td>Waking ladies of chambers</td><td><a href="https://readhadith.app/hadith/bukhari-5844" target="_blank">#5844</a></td><td>14 / 266</td><td>Vision of treasures/trials; pray at night</td></tr>
@@ -194,6 +209,7 @@ REVISION_HTML = """
           <tr><td>Adab Q14</td><td>Reducing anger</td><td><a href="https://readhadith.app/hadith/bukhari-6115" target="_blank">#6115</a></td><td>14 / 535</td><td>Say <em>Aʿūdhu billāhi min al-Shayṭān al-rajīm</em></td></tr>
           <tr><td>Adab Q15</td><td>Not stung twice</td><td><a href="https://readhadith.app/hadith/bukhari-6133" target="_blank">#6133</a></td><td>14 / 553</td><td>Prudence &amp; learning from experience</td></tr>
           <tr><td>Adab Q16</td><td>Guest’s rights</td><td><a href="https://readhadith.app/hadith/bukhari-6135" target="_blank">#6135</a></td><td>14 / 559</td><td>1 day/night special, 3 days host, don’t overstay</td></tr>
+          <tr><td>Adab Q17</td><td>Did ʿAʾishah see Jibril?</td><td><a href="https://readhadith.app/hadith/bukhari-6201" target="_blank">#6201</a></td><td>14 / 624</td><td>No; Jibril sent her <em>salām</em>; <em>Yā ʿĀʾish!</em></td></tr>
           <tr><td>Adab Q18</td><td>Abu Turab</td><td><a href="https://readhadith.app/hadith/bukhari-6204" target="_blank">#6204</a></td><td>14 / 625</td><td>ʿAlī (ra)’s nickname; gentle reconciliation</td></tr>
           <tr><td>Adab Q19</td><td>Paradise despite trial</td><td><a href="https://readhadith.app/hadith/bukhari-6216" target="_blank">#6216</a></td><td>14 / 636</td><td>ʿUthmān (ra) — <em>Allāhu al-Mustaʿān</em></td></tr>
           <tr><td>Isti'dhan Q1</td><td>Verse of Hijab (33:53)</td><td><a href="https://readhadith.app/hadith/bukhari-6239" target="_blank">#6239</a></td><td>14 / 670</td><td>Zaynab bint Jaḥsh’s walīmah &amp; curtain lowered</td></tr>

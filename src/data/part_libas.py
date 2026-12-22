@@ -126,6 +126,57 @@ LIBAS_QUESTIONS = [
 </ul>"""
     },
     {
+        "id": "libas-3",
+        "book_ur": "کتاب اللباس",
+        "q_num": 3,
+        "ref_label": "5801",
+        "has_readhadith_commentary": True,
+        "original_q": '"لَا يَنْبَغِي هَذَا لِلْمُتَّقِينَ" کیا واقعہ ہے؟ (5801)',
+        "english_q_gloss": 'What is the incident behind "This does not befit the righteous (al-muttaqīn)"? (5801)',
+        "primary_hadiths": [
+            {
+                "number": 5801,
+                "url": "https://readhadith.app/hadith/bukhari-5801",
+                "kitab_ar": "كتاب اللباس",
+                "kitab_en": "Kitab-ul-Libas",
+                "bab_ar": "باب ۱۲ : الْقَبَاءِ وَفَرُّوجِ حَرِيرٍ",
+                "bab_ur": "قباء اور ریشمی فروج اور یہ بھی قباء ہی ہوتی ہے",
+                "bab_en": "12. Al-Qaba",
+                "bottom_ref": "صحیح البخاری, كتاب اللباس, باب نمبر ۱۲, حدیث نمبر ۵۸۰۱, جلد نمبر 14 صفحہ نمبر ۲۲۵",
+                "bab_commentary_ar": "وَيُقَالُ هُوَ الَّذِي لَهُ شَقٌّ مِنْ خَلْفِهِ.",
+                "bab_commentary_ur": "اور کہا جاتا ہے کہ یہ وہ قباء ہے جس میں پیچھے چاک ہوتا ہے۔",
+                "arabic": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ حَدَّثَنَا اللَّيْثُ عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ عَنْ أَبِي الْخَيْرِ عَنْ عُقْبَةَ بْنِ عَامِرٍ ـ رضى الله عنه ـ أَنَّهُ قَالَ أُهْدِيَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم فَرُّوجُ حَرِيرٍ فَلَبِسَهُ ثُمَّ صَلَّى فِيهِ ثُمَّ انْصَرَفَ فَنَزَعَهُ نَزْعًا شَدِيدًا كَالْكَارِهِ لَهُ ثُمَّ قَالَ لاَ يَنْبَغِي هَذَا لِلْمُتَّقِينَ . تَابَعَهُ عَبْدُ اللَّهِ بْنُ يُوسُفَ عَنِ اللَّيْثِ وَقَالَ غَيْرُهُ فَرُّوجٌ حَرِيرٌ.",
+                "urdu": "قتیبہ بن سعید نے ہم سے بیان کیا کہ لیث (بن سعد) نے ہمیں بتایا۔ انہوں نے یزید بن ابی حبیب سے، یزید نے ابوالخیر (مرثد) سے، ابوالخیر نے حضرت عقبہ بن عامر رضی اللہ عنہ سے روایت کی۔ انہوں نے کہا: رسول اللہ ﷺ کو ایک ریشمی قباء ہدیہ بھیجی گئی اور آپؐ نے اس کو پہنا۔ پھر اس میں نماز پڑھی۔ پھر نماز سے فارغ ہوئے اور اسے ایسے زور سے کھینچ کر اُتارا جیسے کوئی اسے ناپسند کرتا ہے۔ پھر آپؐ نے فرمایا: یہ متقیوں کے لائق نہیں۔ (قتیبہ کی طرح اس حدیث کو) عبداللہ بن یوسف نے بھی لیث سے روایت کیا اور ان کے سوا اور راویوں نے اس لفظ کو یوں نقل کیا: فَرُّوجٌ حَرِيْرٌ۔",
+                "commentary_status": "present",
+                "commentary_ref": "صحیح البخاری، جلد نمبر ۱۴، صفحہ ۲۲۵",
+                "commentary_ur": """<p><strong>الْقَبَاءُ وَفَرُّوْجُ حَرِيرٍ:</strong> قباء اور ریشمی فروج۔ علامہ ابن حجر و قرطبی کے مطابق قباء اور فروج تنگ آستینوں والے لباس ہیں جن کے پیچھے وسط میں چاک ہوتا ہے اور سفر و جنگ میں پہنے جاتے ہیں۔ <span class="comm-ref">(فتح الباری جزء 10 صفحہ 332)</span></p>
+<p>علامہ بدر الدین عینیؒ لکھتے ہیں کہ یہ ریشمی قباء آنحضرت صلی اللہ علیہ وسلم کو دومۃ الجندل کے رئیس <strong>اکیدر بن عبد الملک</strong> نے بطور ہدیہ بھجوائی تھی اور یہ واقعہ ریشم کی مناہی سے پہلے کا ہے۔ علامہ نووی کہتے ہیں کہ ہو سکتا ہے یہی ریشم کی پہلی مناہی اور حرمت ہو۔ نیز مسلم میں حضرت جابرؓ کی روایت میں ہے کہ آپؐ نے فرمایا مجھے جبریلؑ نے اس سے منع فرما دیا ہے۔ <span class="comm-ref">(عمدۃ القاری جزء 4 صفحہ 97، 98)</span></p>"""
+            }
+        ],
+        "explanation_en": """
+<h5>1. Key Terms &amp; Incident (Bukhari #5801)</h5>
+<ul>
+  <li><strong><span class="inline-ar">فَرُّوج حَرِير</span> (<em>farrūj ḥarīr</em>):</strong> A silk cloak/<em>qabāʾ</em> with tight sleeves and a slit at the back (worn for ease of movement in travel or battle). Per ReadHadith’s commentary (<em>ʿUmdat al-Qārī</em>), it was gifted to the Prophet ﷺ by <strong>Ukaydir ibn ʿAbd al-Malik</strong>, ruler of Dūmat al-Jandal.</li>
+  <li><strong>The Incident:</strong> Narrated by <strong>ʿUqbah ibn ʿĀmir (ra)</strong>: The Prophet ﷺ received the silk <em>qabāʾ</em> as a gift, wore it, and offered prayer in it. Right after finishing the prayer, he <strong>pulled it off forcefully</strong> (<span class="inline-ar">نَزَعَهُ نَزْعًا شَدِيدًا</span>) as if disliking it, and declared: <strong><em>“This does not befit the righteous (al-muttaqīn)!”</em></strong></li>
+</ul>
+<h5>2. Scholarly Context &amp; Lesson (ReadHadith Commentary)</h5>
+<p>Scholars (al-ʿAynī &amp; al-Nawawī) explain this took place before—or right at the moment of—the prohibition of silk for men (Muslim adds Jibril (as) prohibited it). The lesson: silk induces luxury and vanity, so a God-conscious man (<em>muttaqī</em>) immediately discards what Allah dislikes—without hesitation!</p>
+""",
+        "exam_answer_ur": """<p><strong>پورا واقعہ (صحیح بخاری ۵۸۰۱):</strong> حضرت عقبہ بن عامر رضی اللہ عنہ بیان کرتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم کی خدمت میں ایک <strong>ریشمی قباء (<span class="inline-ar">فَرُّوجُ حَرِيرٍ</span>)</strong> بطورِ ہدیہ پیش کی گئی۔ آپؐ نے اسے زیبِ تن فرمایا اور اس میں نماز ادا کی۔ نماز سے فارغ ہوتے ہی آپؐ نے اسے اس زور سے کھینچ کر اتار دیا گویا آپؐ اسے ناپسند فرما رہے ہوں، اور فرمایا:</p>
+<blockquote><span class="inline-ar">لَا يَنْبَغِي هَذَا لِلْمُتَّقِينَ</span><br>ترجمہ: ’’یہ (ریشمی لباس) متقیوں اور پرہیزگاروں کے لائق نہیں۔‘‘</blockquote>
+
+<p><strong>تشریح اور پسِ منظر (ریڈ حدیث، جلد ۱۴، صفحہ ۲۲۵):</strong> علامہ بدر الدین عینیؒ (عمدۃ القاری) کے مطابق یہ ریشمی قباء دومۃ الجندل کے رئیس <strong>اکیدر بن عبدالملک</strong> نے تحفے میں بھیجی تھی، اور فروج وہ قباء ہوتی ہے جس کے پیچھے چاک ہوتا ہے (فتح الباری)۔ یہ واقعہ مردوں کے لیے ریشم کی ممانعت سے پہلے یا عین اسی وقت کا ہے؛ چنانچہ صحیح مسلم میں حضرت جابرؓ کی روایت میں ہے کہ آپؐ نے فرمایا مجھے جبریلؑ نے اس سے منع فرما دیا ہے۔ اس سے سبق ملتا ہے کہ متقی مومن کو اللہ کے ناپسندیدہ کام اور لباسِ عیش کو فوراً چھوڑ دینا چاہیے۔</p>""",
+        "memorize_essential": """<ul>
+  <li><strong>Incident (#5801):</strong> Prophet ﷺ wore a gifted <strong>silk <em>qabāʾ</em></strong> (<em>farrūj ḥarīr</em>), prayed in it, then pulled it off forcefully saying <strong><em>Lā yanbaghī hādhā lil-muttaqīn</em></strong>.</li>
+  <li><strong>Narrator:</strong> <strong>ʿUqbah ibn ʿĀmir (ra)</strong>, Bab 12.</li>
+  <li><strong>Giver (<em>tashrih</em>):</strong> <strong>Ukaydir ibn ʿAbd al-Malik</strong> of Dūmat al-Jandal.</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong><em>Farrūj</em>:</strong> Narrow-sleeved <em>qabāʾ</em> with a back slit (for travel/battle).</li>
+  <li><strong>Note:</strong> Coincided with the prohibition of silk for men (exceptions: medical itching, #5839).</li>
+</ul>"""
+    },
+    {
         "id": "libas-4",
         "book_ur": "کتاب اللباس",
         "q_num": 4,
@@ -183,6 +234,63 @@ LIBAS_QUESTIONS = [
         "memorize_supp": """<ul>
   <li><strong>Term definitions (<em>ʿUmdat al-Qārī</em>):</strong> <em>Burdah</em> = square Yemeni cloak; <em>Ḥibarah</em> = striped Yemeni cloak; <em>Shamlah</em> = wrap/shawl.</li>
   <li><strong>Commentary source:</strong> <em>Anwār al-ʿUlūm</em> Vol. 22, p. 591.</li>
+</ul>"""
+    },
+    {
+        "id": "libas-5",
+        "book_ur": "کتاب اللباس",
+        "q_num": 5,
+        "ref_label": "5811",
+        "has_readhadith_commentary": True,
+        "original_q": '"سَبَقَكَ عُكَّاشَةُ" کیا واقعہ ہے؟ کیا نتیجہ ہے؟ (5811)',
+        "english_q_gloss": 'What is the incident behind "ʿUkkāshah has beaten you to it," and what is the conclusion/lesson? (5811)',
+        "primary_hadiths": [
+            {
+                "number": 5811,
+                "url": "https://readhadith.app/hadith/bukhari-5811",
+                "kitab_ar": "كتاب اللباس",
+                "kitab_en": "Kitab-ul-Libas",
+                "bab_ar": "باب ۱۸ : الْبُرُودِ وَالْحِبَرَةِ وَالشَّمْلَةِ",
+                "bab_ur": "چادریں، یمنی چادریں اور عام اوڑھنے والی چادریں",
+                "bab_en": "18. Al-Burud, Al-Hibar and Ash-Shamla",
+                "bottom_ref": "صحیح البخاری, كتاب اللباس, باب نمبر ۱۸, حدیث نمبر ۵۸۱۱, جلد نمبر 14 صفحہ نمبر ۲۳۷",
+                "bab_commentary_ar": "وَقَالَ خَبَّابٌ شَكَوْنَا إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ مُتَوَسِّدٌ بُرْدَةً لَهُ.",
+                "bab_commentary_ur": "اور حضرت خباب بن ارتؓ نے کہا: ہم نے نبی صلی اللہ علیہ وسلم سے شکایت کی کہ مشرک ہمیں سخت تکلیف دیتے ہیں اور آپ اس وقت اپنی ایک چادر پر ٹیک لگا کر لیٹے ہوئے تھے۔",
+                "arabic": "حَدَّثَنَا أَبُو الْيَمَانِ أَخْبَرَنَا شُعَيْبٌ عَنِ الزُّهْرِيِّ قَالَ حَدَّثَنِي سَعِيدُ بْنُ الْمُسَيَّبِ أَنَّ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ يَدْخُلُ الْجَنَّةَ مِنْ أُمَّتِي زُمْرَةٌ هِيَ سَبْعُونَ أَلْفًا تُضِيءُ وُجُوهُهُمْ إِضَاءَةَ الْقَمَرِ . فَقَامَ عُكَاشَةُ بْنُ مِحْصَنٍ الأَسَدِيُّ يَرْفَعُ نَمِرَةً عَلَيْهِ قَالَ ادْعُ اللَّهَ لِي يَا رَسُولَ اللَّهِ أَنْ يَجْعَلَنِي مِنْهُمْ. فَقَالَ اللَّهُمَّ اجْعَلْهُ مِنْهُمْ . ثُمَّ قَامَ رَجُلٌ مِنَ الأَنْصَارِ فَقَالَ يَا رَسُولَ اللَّهِ ادْعُ اللَّهَ أَنْ يَجْعَلَنِي مِنْهُمْ. فَقَالَ رَسُولُ اللَّهِ سَبَقَكَ عُكَاشَةُ .",
+                "urdu": "ابوالیمان نے ہم سے بیان کیا کہ شعیب نے ہمیں بتایا۔ انہوں نے زہری سے روایت کرتے ہوئے بتایا۔ انہوں نے کہا: مجھ سے سعید بن مسیب نے بیان کیا کہ حضرت ابوہریرہؓ کہتے تھے کہ میں نے رسول اللہ ﷺ سے سنا آپؐ فرماتے تھے: میری امت میں سے ستر ہزار لوگ جنت میں داخل ہوں گے۔ ان کے چہرے چاند کی طرح چمکتے ہوں گے۔ یہ سن کر حضرت عکاشہ بن محصن اسدیؓ اپنی چادر اٹھاتے ہوئے کھڑے ہوئے، کہنے لگے: یا رسول اللہ! میرے لئے بھی دعا کریں کہ وہ مجھے ان میں شامل کر دے۔ آپؐ نے فرمایا: اے اللہ! اس کو بھی انہی میں سے کر دے۔ پھر انصار میں سے ایک شخص کھڑا ہوا، کہنے لگا: میرے لیے بھی دعا کریں کہ وہ مجھے بھی اُن میں شامل کر دے۔ رسول اللہ ﷺ نے فرمایا: عکاشہؓ تم پر سبقت لے گیا۔",
+                "commentary_status": "partial",
+                "commentary_note": "ReadHadith displays the shared Bab 18 commentary (explaining <em>burūd, ḥibar, shamlah</em> and #5810’s cloak incident), with no separate paragraph on #5811 / ʿUkkāshah."
+            }
+        ],
+        "explanation_en": """
+<h5>1. Complete Incident (Bukhari #5811 — Abu Hurayrah ra)</h5>
+<p>The Holy Prophet ﷺ announced magnificent glad tidings: <em>“A group of <strong>seventy thousand</strong> from my Ummah will enter Paradise (without reckoning in parallel narrations), their faces shining like the full moon!”</em></p>
+<p>Instantly, <strong>ʿUkkāshah ibn Miḥṣan al-Asadī (ra)</strong> sprang up—lifting his striped wool cloak (<em>namirah</em>, which is why Bukhari placed this in Bab 18)—and begged: <em>“O Messenger of Allah! Pray to Allah to make me one of them!”</em> The Prophet ﷺ immediately prayed: <strong><em>“O Allah, make him one of them!”</em></strong></p>
+<p>Then a man from the <strong>Ansar</strong> stood up and asked for the exact same prayer. With gentle wisdom, the Prophet ﷺ replied: <strong><em>“ʿUkkāshah has beaten you to it!”</em> (<span class="inline-ar">سَبَقَكَ عُكَّاشَةُ</span>)</strong></p>
+<h5>2. Key Lessons / Conclusions</h5>
+<ol>
+  <li><strong>Hastening toward goodness (<span class="inline-ar">فَاسْتَبِقُوا الْخَيْرَاتِ</span>):</strong> True believers never delay when an opportunity for reward, prayer, or spiritual virtue appears.</li>
+  <li><strong>Closing the door gracefully (Prophetic tact):</strong> Instead of humiliating the second man or opening an endless line of people demanding guaranteed Paradise without effort, the Prophet ﷺ closed the door politely with one memorable sentence!</li>
+  <li><strong>Sincere initiative rewarded:</strong> ʿUkkāshah acted out of pure eager longing for Paradise, not hesitation.</li>
+</ol>
+""",
+        "exam_answer_ur": """<p><strong>پورا واقعہ (صحیح بخاری ۵۸۱۱):</strong> حضرت ابوہریرہ رضی اللہ عنہ سے روایت ہے کہ آنحضرت صلی اللہ علیہ وسلم نے فرمایا: ’’میری امت میں سے ایک گروہ—جو <strong>ستر ہزار</strong> پر مشتمل ہو گا—اس طرح جنت میں داخل ہو گا کہ ان کے چہرے چاند کی طرح چمک رہے ہوں گے۔‘‘ یہ سنتے ہی حضرت <strong>عکاشہ بن محصن اسدیؓ</strong> فوراً اپنی دھاری دار چادر (<span class="inline-ar">نَمِرَة</span>) اٹھاتے ہوئے کھڑے ہوئے اور عرض کیا: یا رسول اللہ! دعا فرمائیں کہ اللہ مجھے بھی ان میں شامل فرما دے۔ آپؐ نے دعا فرمائی: <strong><span class="inline-ar">اللَّهُمَّ اجْعَلْهُ مِنْهُمْ</span> (اے اللہ! اسے ان میں سے کر دے)۔</strong> اس کے بعد انصار میں سے ایک اور شخص نے کھڑے ہو کر یہی درخواست کی تو آپؐ نے فرمایا:</p>
+<blockquote><span class="inline-ar">سَبَقَكَ عُكَّاشَةُ</span><br>ترجمہ: ’’عکاشہؓ تم پر سبقت لے گیا۔‘‘</blockquote>
+
+<p><strong>نتیجہ اور اہم اسباق:</strong></p>
+<ul>
+  <li><strong>نیکیوں میں سبقت لے جانا:</strong> مومن کو بھلائی، عبادت اور قبولیتِ دعا کے مواقع پر سستی نہیں کرنی چاہیے بلکہ فوراً پہل کرنی چاہیے (<span class="inline-ar">فَاسْتَبِقُوا الْخَيْرَاتِ</span>)۔</li>
+  <li><strong>حکمت بھرا اندازِ تربیت:</strong> آپؐ نے دوسرے شخص کی دل شکنی کیے بغیر بڑی لطافت سے دروازہ بند کر دیا تا کہ مجلس کا ہر فرد بلا عمل صرف زبانی دعا کے بھروسے نہ بیٹھ جائے اور بے جا بحث یا مقابلہ بازی پیدا نہ ہو۔</li>
+  <li><strong>عکاشہؓ کا اعزاز:</strong> یہ حدیث حضرت عکاشہؓ کی غیر معمولی سعادت اور جنتی بشارت کا ثبوت ہے۔ (نوٹ: ریڈ حدیث پر اس حدیث کے ساتھ باب ۱۸ کی مشترکہ تشریح درج ہے، عکاشہؓ کے متعلق الگ پیراگراف موجود نہیں۔)</li>
+</ul>""",
+        "memorize_essential": """<ul>
+  <li><strong>Incident (#5811):</strong> 70,000 enter Paradise with faces shining like the moon → <strong>ʿUkkāshah ibn Miḥṣan al-Asadī (ra)</strong> asked first → granted! → Ansari asked second → <strong><em>Sabaqaka ʿUkkāshah</em></strong>.</li>
+  <li><strong>Why in Bab 18 (Cloaks):</strong> He lifted his striped cloak (<em>namirah</em>).</li>
+  <li><strong>Lessons:</strong> Rush to good deeds (<em>fastabiqū al-khayrāt</em>); gentle Prophetic tact to close an endless line without humiliating anyone.</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Narrator:</strong> Abu Hurayrah (ra) via Saʿīd ibn al-Musayyib.</li>
+  <li><strong>Note:</strong> ReadHadith displays the shared Bab 18 commentary (no separate note on #5811).</li>
 </ul>"""
     },
     {

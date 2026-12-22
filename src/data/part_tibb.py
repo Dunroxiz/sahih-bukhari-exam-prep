@@ -2,6 +2,53 @@
 
 TIBB_QUESTIONS = [
     {
+        "id": "tibb-1",
+        "book_ur": "کتاب الطب",
+        "q_num": 1,
+        "ref_label": "5723",
+        "has_readhadith_commentary": True,
+        "original_q": '"الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ" کیا مطلب ہے؟ (5723)',
+        "english_q_gloss": 'What is the meaning of "Fever is from the heat of Hell, so cool/extinguish it with water"? (5723)',
+        "primary_hadiths": [
+            {
+                "number": 5723,
+                "url": "https://readhadith.app/hadith/bukhari-5723",
+                "kitab_ar": "كتاب الطب",
+                "kitab_en": "Kitab-ut-Tibb",
+                "bab_ar": "باب ۲۸ : الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ",
+                "bab_ur": "بخار جہنم کی بھاپ سے ہے",
+                "bab_en": "28. Fever is from the heat of Hell",
+                "bottom_ref": "صحیح البخاری, كتاب الطب, باب نمبر ۲۸, حدیث نمبر ۵۷۲۳, جلد نمبر 14 صفحہ نمبر ۱۱۸",
+                "arabic": "حَدَّثَنِي يَحْيَى بْنُ سُلَيْمَانَ حَدَّثَنِي ابْنُ وَهْبٍ قَالَ حَدَّثَنِي مَالِكٌ عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ . قَالَ نَافِعٌ وَكَانَ عَبْدُ اللَّهِ يَقُولُ اكْشِفْ عَنَّا الرِّجْزَ.",
+                "urdu": "یحيٰ بن سلیمان نے ہمیں بتایا کہ (عبداللہ) بن وہب نے مجھ سے بیان کیا۔ انہوں نے کہا مالک نے مجھ سے بیان کیا۔ مالک نے نافع سے، نافع نے حضرت (عبداللہ) بن عمر رضی اللہ عنہما سے، حضرت عبداللہؓ نے نبی ﷺ سے روایت کی۔ آپؐ نے فرمایا: بخار بھی جہنم کی بھاپ ہی ہے اس لئے اس کو پانی سے بجھاؤ۔ (اسی سند سے) نافع نے کہا اور حضرت عبداللہ (بن عمرؓ بخار میں) یہ دعا کیا کرتے تھے۔ اكْشِفْ عَنَّا الرِّجْزَ ۔ یہ عذاب ہم سے دور کر۔",
+                "commentary_status": "present",
+                "commentary_ref": "صحیح البخاری، جلد نمبر ۱۴، صفحہ ۱۱۸",
+                "commentary_ur": """<p><strong>الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ:</strong> بخار بھی جہنم کی بھاپ ہے۔ بخار کو جہنم کا جھونکا قرار دینے سے ایک مراد یہ ہے کہ جس طرح دنیوی نعمتیں اخروی نعمتوں کا ایک استعارہ ہے اسی طرح دنیوی تکالیف اخروی تکالیف کا ایک استعارہ اور تمثیل ہے۔</p>
+<p>حضرت خلیفۃ المسیح الثالثؒ (خطبات ناصر، ۵ نومبر ۱۹۷۱ء، جلد ۳ صفحہ ۴۸۹) فرماتے ہیں کہ مومن کو بخار کی گرمی میں جو جلنا پڑتا ہے، اس کو جہنم کا حصہ یہیں مل جاتا ہے اور وہ اگلی زندگی کی دوزخ کی آگ سے محفوظ ہو جاتا ہے۔ نیز حضرت مسیح موعودؑ (ملفوظات جلد اول، صفحہ ۳۷۲) فرماتے ہیں کہ امراض اور مصائب دوسرے عالم کے جزا و سزا کی حقیقت پر بطور دلیل اور ثبوت ہیں۔</p>"""
+            }
+        ],
+        "explanation_en": """
+<h5>1. Meaning of the Metaphor &amp; Practical Remedy</h5>
+<ul>
+  <li><strong><span class="inline-ar">فَيْحِ جَهَنَّمَ</span> (<em>fayḥ jahannam</em>):</strong> “Heat / steam / blast of Hell.” As explained in ReadHadith’s commentary, this is a <strong>spiritual metaphor</strong> (just as earthly blessings foreshadow Paradise, earthly fevers serve as a reminder—and earthly purification—of the Fire of Hell, <em>Khuṭbāt-e-Nāṣir</em> Vol. 3, p. 489 &amp; <em>Malfūẓāt</em> Vol. 1, p. 372).</li>
+  <li><strong><span class="inline-ar">فَأَطْفِئُوهَا بِالْمَاءِ</span>:</strong> “So extinguish/cool it with water!” — A timeless, practical medical instruction: <strong>sponging, bathing, or cold-water compresses</strong> reduce high fever safely (hydrotherapy!).</li>
+  <li><strong>Ibn ʿUmar’s (ra) supplication:</strong> <span class="inline-ar">اكْشِفْ عَنَّا الرِّجْزَ</span> (“Remove this affliction from us”).</li>
+</ul>
+""",
+        "exam_answer_ur": """<p><strong>حدیث کا ترجمہ اور مفہوم (صحیح بخاری ۵۷۲۳):</strong> حضرت عبداللہ بن عمرؓ سے مروی ہے کہ نبی کریم صلی اللہ علیہ وسلم نے فرمایا: <span class="inline-ar">الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ</span> — <strong>’’بخار جہنم کی بھاپ (گرمی) میں سے ہے، پس اسے پانی سے ٹھنڈا کرو/بجھاؤ۔‘‘</strong></p>
+
+<p><strong>روحانی تشریح (ریڈ حدیث، جلد ۱۴، صفحہ ۱۱۸):</strong> بخار کو جہنم کی بھاپ کہنا ایک <strong>تمثیل اور استعارہ</strong> ہے۔ جس طرح دنیا کی نعمتیں آخرت کی نعمتوں کی ایک جھلک ہیں، اسی طرح دنیا کی تکالیف اور تپِ سوزاں آخرت کی جزا و سزا کی یاد دہانی کراتی ہیں۔ حضرت خلیفۃ المسیح الثالثؒ (خطبات ناصر جلد ۳، صفحہ ۴۸۹) فرماتے ہیں کہ مومن کو اس دنیا میں تیز بخار کی جو گرمی برداشت کرنی پڑتی ہے وہ اس کے لیے کفارہ بن جاتی ہے اور وہ اگلے جہان کی دوزخ کی آگ سے بچ جاتا ہے۔ حضرت مسیح موعودؑ (ملفوظات جلد ۱، صفحہ ۳۷۲) فرماتے ہیں کہ امراض و مصائب آخرت کی جزا و سزا پر دلیل اور ثبوت ہیں۔</p>
+<p><strong>طبی رہنمائی اور دعا:</strong> ’’پانی سے بجھاؤ‘‘ تیز بخار میں پانی کی پٹیاں رکھنے یا ٹھنڈے پانی سے نہلانے کا ایک سائنسی اور مسلمہ طبی اصول ہے؛ اور ساتھ ہی حضرت عبداللہ بن عمرؓ کی طرح <strong><span class="inline-ar">اكْشِفْ عَنَّا الرِّجْزَ</span></strong> (اے اللہ ہم سے یہ تکلیف دور کر) کی دعا کرنی چاہیے۔</p>""",
+        "memorize_essential": """<ul>
+  <li><strong>Meaning (#5723):</strong> <em>Fayḥ jahannam</em> = spiritual <strong>metaphor</strong> (worldly pain reminds of &amp; purifies from the Hereafter’s Fire).</li>
+  <li><strong>Medical advice:</strong> Cool high fever with <strong>water</strong> (compresses/sponging).</li>
+  <li><strong>Ibn ʿUmar’s prayer:</strong> <em>Ikshif ʿannā al-rijz</em> (“Remove this affliction from us”).</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Commentary citations:</strong> <em>Khuṭbāt-e-Nāṣir</em> Vol. 3, p. 489; <em>Malfūẓāt</em> Vol. 1, p. 372.</li>
+</ul>"""
+    },
+    {
         "id": "tibb-2",
         "book_ur": "کتاب الطب",
         "q_num": 2,
@@ -64,6 +111,55 @@ TIBB_QUESTIONS = [
         "memorize_supp": """<ul>
   <li><strong>Narrator:</strong> Hazrat ʿAʾishah (ra), Bab 31.</li>
   <li><strong>Commentary note:</strong> Also quotes <em>Malfūẓāt</em> Vol. 2, p. 575 on historical remedies of that era (leeches, magnesia, kewra, etc.).</li>
+</ul>"""
+    },
+    {
+        "id": "tibb-3",
+        "book_ur": "کتاب الطب",
+        "q_num": 3,
+        "ref_label": "5740",
+        "has_readhadith_commentary": True,
+        "original_q": '"الْعَيْنُ حَقٌّ" نظر بد کیا ہوتی ہے؟ (5740)',
+        "english_q_gloss": 'In "The evil eye is true/real," what is the evil eye (naẓar-e-bad)? (5740)',
+        "primary_hadiths": [
+            {
+                "number": 5740,
+                "url": "https://readhadith.app/hadith/bukhari-5740",
+                "kitab_ar": "كتاب الطب",
+                "kitab_en": "Kitab-ut-Tibb",
+                "bab_ar": "باب ۳۶ : الْعَيْنُ حَقٌّ",
+                "bab_ur": "نظر لگ جانا سچ ہے",
+                "bab_en": "36. The effect of an evil eye is a fact",
+                "bottom_ref": "صحیح البخاری, كتاب الطب, باب نمبر ۳۶, حدیث نمبر ۵۷۴۰, جلد نمبر 14 صفحہ نمبر ۱۴۲",
+                "arabic": "حَدَّثَنَا إِسْحَاقُ بْنُ نَصْرٍ حَدَّثَنَا عَبْدُ الرَّزَّاقِ عَنْ مَعْمَرٍ عَنْ هَمَّامٍ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ الْعَيْنُ حَقٌّ . وَنَهَى عَنِ الْوَشْمِ.",
+                "urdu": "اسحاق بن نصر نے مجھ سے بیان کیا کہ عبدالرزاق نے ہمیں بتایا۔ انہوں نے معمر سے، معمر نے ہمام سے، ہمام نے حضرت ابوہریرہؓ سے، حضرت ابوہریرہؓ نے نبی ﷺ سے روایت کی۔ آپؐ نے فرمایا: نظر لگ جانا سچ ہے اور آپؐ نے گدوانے سے منع فرمایا۔",
+                "commentary_status": "present",
+                "commentary_ref": "صحیح البخاری، جلد نمبر ۱۴، صفحہ ۱۴۲",
+                "commentary_ur": """<p><strong>الْعَيْنُ حَقٌّ:</strong> نظر لگ جانا سچ ہے۔ انسانی جسم کے اعضاء میں مختلف قوتیں پنہاں ہیں جن میں سے ایک آنکھ اور نظر کی قوت ہے۔ جب انسان حسد بھرے برے خیالات کے ساتھ کسی چیز پر گہری توجہ مرکوز کرتا ہے تو اس کا اثر دوسرے پر پڑتا ہے جسے نظر لگنا کہا جاتا ہے۔ آج کل اسے ہپناٹزم، مسمریزم یا پیراسائیکالوجی (Parapsychology) سے تعبیر کیا جاتا ہے۔</p>
+<p>حضرت مصلح موعود رضی اللہ عنہ (الفضل قادیان، ۴ مارچ ۱۹۲۴ء، صفحہ ۵) فرماتے ہیں کہ ایک انسان کے خیالات و جذبات کا اثر دوسرے (بچے یا جوان) پر منتقل ہو کر کمزوری یا مایوسی پیدا کر سکتا ہے؛ اگر ایسی حالت میں کوئی بیمار ہو جائے تو <strong>سورۃ فاتحہ یا معوذتین (سورۃ الفلق اور سورۃ الناس) پڑھ کر دم</strong> کیا جائے اور غسل سے بھی اعصابی قوت بیدار ہوتی ہے۔ نیز <strong>گدوانے (tattooing / <span class="inline-ar">الْوَشْم</span>)</strong> سے منع فرمایا گیا۔</p>"""
+            }
+        ],
+        "explanation_en": """
+<h5>1. What Is the Evil Eye (<span class="inline-ar">الْعَيْن</span> / <span class="inline-ur">نظرِ بد</span>)?</h5>
+<p><strong><em>Al-ʿayn ḥaqq</em></strong> (“The evil eye is real”). ReadHadith’s commentary (Vol. 14, p. 142) explains that human beings possess hidden psychological/attentional powers. When someone looks at another’s blessing with intense <strong>envy (<em>ḥasad</em>)</strong> or even overwhelming intense focus mixed with anxiety (per Hazrat Musleh Mauʿud ra, <em>Al-Faḍl</em>, 4 Mar 1924), those focused thoughts can negatively affect a sensitive person (child, adult, or animal), causing weakness, distress, or illness—comparable in modern terms to psychological influence, suggestion, or focused attention (<em>ʿilm-e-tawajjuh</em>).</p>
+<h5>2. Protection &amp; Remedy (and Ban on Tattooing)</h5>
+<ul>
+  <li><strong>Remedy:</strong> Recite <strong>Surah al-Fātiḥah</strong> and the <strong>Muʿawwidhatayn</strong> (<em>Falaq</em> &amp; <em>Nās</em>) as <em>ruqyah</em>; bathing (<em>ghusl</em>) also helps refresh the nervous system. Never resort to <em>shirk</em>, charms, or superstitions—rely on Allah!</li>
+  <li><strong>Second ruling in #5740:</strong> The Prophet ﷺ also forbade <strong>tattooing (<span class="inline-ar">الْوَشْم</span>)</strong>.</li>
+</ul>
+""",
+        "exam_answer_ur": """<p><strong>نظرِ بد کی حقیقت (صحیح بخاری ۵۷۴۰):</strong> حضرت ابوہریرہ رضی اللہ عنہ سے مروی ہے کہ آنحضرت صلی اللہ علیہ وسلم نے فرمایا: <strong><span class="inline-ar">الْعَيْنُ حَقٌّ</span></strong> (نظر لگ جانا سچ اور حقیقت ہے) — اور آپؐ نے جسم پر گدوانے (ٹیٹو بنوانے / <span class="inline-ar">الْوَشْم</span>) سے منع فرمایا۔</p>
+
+<p><strong>نظرِ بد کیا ہوتی ہے؟ (ریڈ حدیث، جلد ۱۴، صفحہ ۱۴۲):</strong> انسان کی آنکھ اور توجہ میں ایک طبعی قوت رکھی گئی ہے۔ جب کوئی شخص کسی دوسرے کی نعمت کو <strong>حسد یا برے خیالات</strong> اور گہری توجہ کے ساتھ دیکھتا ہے تو اس کے خیالات و جذبات کا منفی اثر دوسرے شخص (بچے، جوان یا جانور) پر منتقل ہو کر احساسِ کمزوری، گھبراہٹ یا بیماری کا سبب بن سکتا ہے؛ اسی کو نظر لگنا کہا جاتا ہے۔ حضرت مصلح موعودؓ (روزنامہ الفضل، ۴ مارچ ۱۹۲۴ء، صفحہ ۵) فرماتے ہیں کہ ایک کے خیالات کا دوسرے پر اثر پڑنا طبعی امر ہے اور شریعت نے اسے غیر معقول نہیں کہا۔</p>
+<p><strong>علاج اور احتیاط:</strong> نظرِ بد کے اثر کی صورت میں کسی شرک یا تعویذ گنڈے کے بجائے <strong>سورۃ فاتحہ، سورۃ الفلق اور سورۃ الناس</strong> پڑھ کر دم کرنا اور <strong>غسل کرنا</strong> مفید ہے، اور ہر حال میں اللہ تعالیٰ پر توکل رکھنا چاہیے۔</p>""",
+        "memorize_essential": """<ul>
+  <li><strong>Core fact (#5740):</strong> <strong><em>Al-ʿayn ḥaqq</em></strong> — the evil eye is real; also forbids <strong>tattooing (<em>al-washm</em>)</strong>.</li>
+  <li><strong>Explanation (<em>tashrih</em>):</strong> Focused envious/intense thoughts impacting another person (like suggestion / <em>ʿilm-e-tawajjuh</em>).</li>
+  <li><strong>Islamic remedy:</strong> Recite <strong>Fātiḥah, Falaq &amp; Nās</strong> + bathing (<em>ghusl</em>) + reliance on Allah (NO superstitious charms!).</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Narrator:</strong> Abu Hurayrah (ra), Bab 36.</li>
+  <li><strong>Commentary source:</strong> <em>Al-Faḍl Qadian</em>, 4 Mar 1924, p. 5; <em>Anwār al-ʿUlūm</em> Vol. 13, p. 110.</li>
 </ul>"""
     },
     {
@@ -135,6 +231,61 @@ TIBB_QUESTIONS = [
         "memorize_supp": """<ul>
   <li><strong><em>Nafth</em> vs. <em>tafl</em>:</strong> Light blowing (with faint moisture or dry breath) vs. minimal spitting/saliva.</li>
   <li><strong>ReadHadith commentary status:</strong> No <em>tashrih</em> on #5736 or #5748.</li>
+</ul>"""
+    },
+    {
+        "id": "tibb-5",
+        "book_ur": "کتاب الطب",
+        "q_num": 5,
+        "ref_label": "5747",
+        "has_readhadith_commentary": False,
+        "original_q": '"الرُّؤْيَا مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ" کیا مطلب ہے؟ اگر برا خواب دیکھیں تو کیا کرنا چاہیے؟ (5747)',
+        "english_q_gloss": 'What is the meaning of "Good dreams (ruʾyā) are from Allah, and bad dreams (ḥulum) are from Satan"? What should one do after a bad dream? (5747)',
+        "primary_hadiths": [
+            {
+                "number": 5747,
+                "url": "https://readhadith.app/hadith/bukhari-5747",
+                "kitab_ar": "كتاب الطب",
+                "kitab_en": "Kitab-ut-Tibb",
+                "bab_ar": "باب ۳۹ : النَّفْثِ فِي الرُّقْيَةِ",
+                "bab_ur": "دم کرتے وقت ہلکا پھونکنا (نفث)",
+                "bab_en": "39. An-Nafth while treating with a Ruqya",
+                "bottom_ref": "صحیح البخاری, كتاب الطب, باب نمبر ۳۹, حدیث نمبر ۵۷۴۷, جلد نمبر 14 صفحہ نمبر ۱۵۰",
+                "arabic": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ حَدَّثَنَا سُلَيْمَانُ عَنْ يَحْيَى بْنِ سَعِيدٍ قَالَ سَمِعْتُ أَبَا سَلَمَةَ قَالَ سَمِعْتُ أَبَا قَتَادَةَ يَقُولُ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ الرُّؤْيَا مِنَ اللَّهِ وَالْحُلْمُ مِنَ الشَّيْطَانِ فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ فَلْيَنْفِثْ حِينَ يَسْتَيْقِظُ ثَلاَثَ مَرَّاتٍ وَيَتَعَوَّذْ مِنْ شَرِّهَا فَإِنَّهَا لاَ تَضُرُّهُ . وَقَالَ أَبُو سَلَمَةَ وَإِنْ كُنْتُ لأَرَى الرُّؤْيَا أَثْقَلَ عَلَىَّ مِنَ الْجَبَلِ فَمَا هُوَ إِلاَّ أَنْ سَمِعْتُ هَذَا الْحَدِيثَ فَمَا أُبَالِيهَا.",
+                "urdu": "خالد بن مخلد نے ہم سے بیان کیا کہ سلیمان (بن بلال) نے ہمیں بتایا۔ انہوں نے یحيٰ بن سعید (انصاری) سے، یحيٰ نے کہا میں نے ابوسلمہ (بن عبدالرحمٰن بن عوف) سے سنا۔ ابو سلمہ نے کہا میں نے حضرت ابوقتادہؓ سے سنا وہ کہتے تھے: میں نے نبی ﷺ سے سنا آپؐ فرماتے تھے: رؤیا اللہ کی طرف سے ہوتا ہے اور پریشان خواب شیطان کی طرف سے۔ جب تم میں سے کوئی خواب میں کوئی ایسی بات دیکھے جس کو ناپسند کرتا ہو تو جب وہ جاگے تین بار پھونک مارے اور اس کے شر سے اللہ کی پناہ مانگے تو وہ خواب اس کو نقصان نہ دے گی اور ابو سلمہ نے کہا: میری تو یہ حالت تھی کہ جو خواب دیکھ لیتا پہاڑ سے بھی زیادہ مجھ پر بوجھل ہوجاتا تو پھر جونہی کہ میں نے یہ حدیث سنی میں اب اس کی پرواہ نہیں کرتا۔",
+                "commentary_status": "unavailable"
+            }
+        ],
+        "explanation_en": """
+<h5>1. Meaning of <em>Ruʾyā</em> vs. <em>Ḥulum</em> (Bukhari #5747)</h5>
+<ul>
+  <li><strong><span class="inline-ar">الرُّؤْيَا</span> (<em>al-ruʾyā</em>):</strong> A true, righteous, comforting dream — a gift of glad tidings or guidance <strong>from Allah</strong>.</li>
+  <li><strong><span class="inline-ar">الْحُلْمُ</span> (<em>al-ḥulum</em>):</strong> A disturbing, frightening, or confusing nightmare — intended to grieve and frighten the believer, attributed to <strong>Satan</strong>.</li>
+</ul>
+<h5>2. What to Do After Seeing a Bad Dream (Bukhari #5747)</h5>
+<ol>
+  <li><strong>Blow lightly (<em>nafth</em>) three times</strong> (<span class="inline-ar">فَلْيَنْفِثْ حِينَ يَسْتَيْقِظُ ثَلَاثَ مَرَّاتٍ</span>) upon waking.</li>
+  <li><strong>Seek refuge in Allah from its evil</strong> (<span class="inline-ar">وَيَتَعَوَّذْ مِنْ شَرِّهَا</span> — e.g., <em>Aʿūdhu billāhi min al-Shayṭān al-rajīm</em>).</li>
+  <li><strong>Rest assured it will NOT harm you!</strong> Abu Salamah testified that before hearing this hadith, nightmares felt heavier than a mountain—afterward, he didn’t even worry about them!</li>
+</ol>
+<p><em>Note:</em> ReadHadith has no separate Urdu <span class="inline-ur">تشریح</span> on #5747.</p>
+""",
+        "exam_answer_ur": """<p><strong>رؤیا اور حُلْم کا مطلب (صحیح بخاری ۵۷۴۷):</strong> حضرت ابو قتادہؓ سے مروی ہے کہ آنحضرت صلی اللہ علیہ وسلم نے فرمایا:</p>
+<blockquote><span class="inline-ar">الرُّؤْيَا مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ</span><br>ترجمہ: ’’اچھا اور سچا خواب (<strong>رؤیا</strong>) اللہ تعالیٰ کی طرف سے ہوتا ہے، اور برا، ڈراؤنا یا پریشان کن خواب (<strong>حُلْم</strong>) شیطان کی طرف سے ہوتا ہے۔‘‘</blockquote>
+<p><strong>برے خواب کی صورت میں کیا کرنا چاہیے؟</strong> آپؐ نے دو واضح اور آسان طریقے سکھائے ہیں:</p>
+<ol>
+  <li>جاگنے پر <strong>تین بار ہلکی پھونک (<span class="inline-ar">نَفْث</span>) مارے</strong>۔</li>
+  <li>اس خواب کے شر سے <strong>اللہ کی پناہ مانگے</strong> (<span class="inline-ar">وَيَتَعَوَّذْ مِنْ شَرِّهَا</span>)۔</li>
+</ol>
+<p>آپؐ نے یقین دلایا کہ ایسا کرنے پر وہ خواب اسے <strong>کوئی نقصان نہ دے گا (<span class="inline-ar">فَإِنَّهَا لَا تَضُرُّهُ</span>)</strong>۔ راوی حضرت ابوسلمہؓ فرماتے ہیں کہ اس حدیث کے سننے سے پہلے برا خواب مجھ پر پہاڑ سے زیادہ بھاری گزرتا تھا، مگر جب سے میں نے یہ نبوی نسخہ سنا میں اس کی بالکل پرواہ نہیں کرتا۔ (نوٹ: ریڈ حدیث پر حدیث ۵۷۴۷ کے تحت الگ اردو تشریح موجود نہیں۔)</p>""",
+        "memorize_essential": """<ul>
+  <li><strong><em>Al-Ruʾyā</em>:</strong> True/good dream <strong>from Allah</strong>.</li>
+  <li><strong><em>Al-Ḥulum</em>:</strong> Disturbing/bad dream <strong>from Satan</strong>.</li>
+  <li><strong>Action upon waking from a bad dream (#5747):</strong> (1) Blow lightly (<em>nafth</em>) <strong>3 times</strong>; (2) Seek refuge in Allah from its evil → <strong>it will not harm you!</strong></li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Narrator:</strong> Abu Qatādah (ra) via Abu Salamah (“heavier than a mountain”).</li>
+  <li><strong>ReadHadith commentary status:</strong> No <em>tashrih</em> on #5747.</li>
 </ul>"""
     },
     {
@@ -271,6 +422,98 @@ TIBB_QUESTIONS = [
 </ul>""",
         "memorize_supp": """<ul>
   <li><strong>Note on ReadHadith search:</strong> “طب نبوی” appears only in bibliography citations on #5692/#5693; #5678 &amp; #5680 carry the primary conceptual <em>tashrih</em>.</li>
+</ul>"""
+    },
+    {
+        "id": "tibb-8",
+        "book_ur": "کتاب الطب",
+        "q_num": 8,
+        "ref_label": "5767",
+        "has_readhadith_commentary": True,
+        "original_q": '"إِنَّ مِنَ الْبَيَانِ لَسِحْرًا" کیا مطلب ہے؟ (5767)',
+        "english_q_gloss": 'What is the meaning of "Indeed, some eloquent speech is like magic"? (5767)',
+        "primary_hadiths": [
+            {
+                "number": 5767,
+                "url": "https://readhadith.app/hadith/bukhari-5767",
+                "kitab_ar": "كتاب الطب",
+                "kitab_en": "Kitab-ut-Tibb",
+                "bab_ar": "باب ۵۱ : مِنَ الْبَيَانِ سِحْرًا",
+                "bab_ur": "بعض تقریریں جادو اثر ہوتی ہیں",
+                "bab_en": "51. Some eloquent speech is as effective as magic",
+                "bottom_ref": "صحیح البخاری, كتاب الطب, باب نمبر ۵۱, حدیث نمبر ۵۷۶۷, جلد نمبر 14 صفحہ نمبر ۱۸۷",
+                "arabic": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ أَخْبَرَنَا مَالِكٌ عَنْ زَيْدِ بْنِ أَسْلَمَ عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما أَنَّهُ قَدِمَ رَجُلاَنِ مِنَ الْمَشْرِقِ فَخَطَبَا فَعَجِبَ النَّاسُ لِبَيَانِهِمَا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِنَّ مِنَ الْبَيَانِ لَسِحْرًا ـ أَوْ ـ إِنَّ بَعْضَ الْبَيَانِ لَسِحْرٌ .",
+                "urdu": "عبداللہ بن یوسف (تنیسی) نے ہم سے بیان کیا کہ مالک نے ہمیں بتایا۔ انہوں نے زید بن اسلم سے، زید نے حضرت عبداللہ بن عمر رضی اللہ عنہما سے روایت کی کہ مشرق سے دو آدمی آئے اور ان دونوں نے تقریریں کیں۔ لوگوں نے ان کے بیان کو پسند کیا۔ رسول اللہ ﷺ نے فرمایا: یقیناً بعض تقریریں بھی جادو ہوتی ہیں یا فرمایا: کوئی تقریر بھی جادو ہی ہوتی ہے۔",
+                "commentary_status": "present",
+                "commentary_ref": "صحیح البخاری، جلد نمبر ۱۴، صفحہ ۱۸۷",
+                "commentary_ur": """<p><strong>إِنَّ مِنَ الْبَيَانِ لَسِحْرًا:</strong> یقیناً بعض تقریریں بھی جادو ہوتی ہیں۔ حضرت خلیفۃ المسیح الاولؓ (حقائق الفرقان جلد ۱، صفحہ ۲۰۵–۲۰۶) فرماتے ہیں کہ <em>سحر</em> دل رُبا اور لطیف کلام کو کہتے ہیں جس کا اثر نہایت گہرا ہو۔</p>
+<p>حضرت مسیح موعود علیہ السلام (ملفوظات جلد ۲، صفحہ ۱۲۶) فرماتے ہیں کہ آنحضرت صلی اللہ علیہ وسلم کے زمانے میں فصاحت و بلاغت کا زور تھا اور شعراء جادو بیان سمجھے جاتے تھے؛ اس لیے اللہ تعالیٰ نے بھی قرآن کریم کو بے مثل فصاحت و بلاغت کا معجزہ بنا کر نازل فرمایا اور چیلنج دیا کہ اگر سچے ہو تو اس جیسی ایک سورت ہی بنا لاؤ۔</p>"""
+            }
+        ],
+        "explanation_en": """
+<h5>1. Meaning &amp; Background (Bukhari #5767)</h5>
+<p>Two eloquent speakers arrived from the East (<em>al-Mashriq</em>) and delivered mesmerizing speeches that amazed the audience. The Prophet ﷺ remarked: <strong><em>“Indeed, some eloquence (bayān) is truly like magic (siḥr)!”</em></strong></p>
+<h5>2. Both Dimensions of Eloquence (Balanced Understanding)</h5>
+<ul>
+  <li><strong>Positive dimension (ReadHadith commentary, <em>Malfūẓāt</em> Vol. 2, p. 126):</strong> Powerful speech captivates hearts and inspires courage—that is why in an age that worshipped eloquence, Allah revealed the <strong>Qur’an</strong> as the supreme literary miracle!</li>
+  <li><strong>Cautionary dimension:</strong> Just like magic bends perception, overly persuasive speech can sometimes make falsehood look like truth—so listeners must weigh words by <strong>truth and proof</strong>, not mere rhetorical charm!</li>
+</ul>
+""",
+        "exam_answer_ur": """<p><strong>مفہوم اور واقعہ (صحیح بخاری ۵۷۶۷):</strong> حضرت عبداللہ بن عمرؓ سے مروی ہے کہ مشرق سے دو آدمی آئے اور انہوں نے ایسی پر اثر اور فصیح تقریریں کیں کہ لوگ حیران رہ گئے۔ اس پر آنحضرت صلی اللہ علیہ وسلم نے فرمایا:</p>
+<blockquote><span class="inline-ar">إِنَّ مِنَ الْبَيَانِ لَسِحْرًا</span><br>ترجمہ: ’’یقیناً بعض تقریریں اور فصیح بیان جادو کا سا اثر رکھتے ہیں۔‘‘</blockquote>
+<p><strong>تشریح اور حکمت (ریڈ حدیث، جلد ۱۴، صفحہ ۱۸۷):</strong> حضرت خلیفۃ المسیح الاولؓ (حقائق الفرقان جلد ۱، صفحہ ۲۰۵–۲۰۶) کے مطابق یہاں <strong>سحر</strong> سے مراد وہ دل رُبا اور لطیف بیان ہے جو سننے والوں کے دلوں کو موہ لے۔ اس کے دو پہلو ہیں: (۱) <strong>مثبت پہلو:</strong> حق کی تبلیغ کے لیے مؤثر بیان ایک عظیم طاقت ہے—اسی لیے عربوں کے فصاحت و بلاغت کے دور میں قرآنِ کریم کو بے مثل ادبی معجزہ بنا کر اتارا گیا (ملفوظات جلد ۲، صفحہ ۱۲۶)؛ اور (۲) <strong>تنبیہی پہلو:</strong> جس طرح جادو حقیقت کو بدل کر دکھاتا ہے، اسی طرح چرب زبان مقرر کبھی باطل کو حق بنا کر پیش کر سکتا ہے، لہٰذا سامعین کو صرف الفاظ کے سحر کے بجائے دلیل اور حق پر نظر رکھنی چاہیے۔</p>""",
+        "memorize_essential": """<ul>
+  <li><strong>Meaning (#5767):</strong> Some eloquent speech captivates hearts like <strong>magic (<em>siḥr</em>)</strong>.</li>
+  <li><strong>Occasion:</strong> Two eloquent speakers arrived from the East (narrated by Ibn ʿUmar ra).</li>
+  <li><strong>Dual meaning:</strong> Powerful tool for truth (e.g., Qur’an’s literary miracle) + warning not to be fooled by dazzling rhetoric over truth.</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Commentary citations:</strong> <em>Ḥaqāʾiq al-Furqān</em> Vol. 1, pp. 205–206; <em>Malfūẓāt</em> Vol. 2, p. 126.</li>
+</ul>"""
+    },
+    {
+        "id": "tibb-9",
+        "book_ur": "کتاب الطب",
+        "q_num": 9,
+        "ref_label": "5782",
+        "has_readhadith_commentary": True,
+        "original_q": "اگر کسی برتن میں مکھی گر جاتی ہے تو کیا کرنا چاہیے؟ (5782)",
+        "english_q_gloss": "What should be done if a fly falls into a vessel/drink? (5782)",
+        "primary_hadiths": [
+            {
+                "number": 5782,
+                "url": "https://readhadith.app/hadith/bukhari-5782",
+                "kitab_ar": "كتاب الطب",
+                "kitab_en": "Kitab-ut-Tibb",
+                "bab_ar": "باب ۵۸ : إِذَا وَقَعَ الذُّبَابُ فِي الإِنَاءِ",
+                "bab_ur": "اگر برتن میں مکھی گر پڑے",
+                "bab_en": "58. If a housefly falls in a utensil",
+                "bottom_ref": "صحیح البخاری, كتاب الطب, باب نمبر ۵۸, حدیث نمبر ۵۷۸۲, جلد نمبر 14 صفحہ نمبر ۲۰۱",
+                "arabic": "حَدَّثَنَا قُتَيْبَةُ حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ عَنْ عُتْبَةَ بْنِ مُسْلِمٍ مَوْلَى بَنِي تَيْمٍ عَنْ عُبَيْدِ بْنِ حُنَيْنٍ مَوْلَى بَنِي زُرَيْقٍ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ إِذَا وَقَعَ الذُّبَابُ فِي إِنَاءِ أَحَدِكُمْ فَلْيَغْمِسْهُ كُلَّهُ ثُمَّ لْيَطْرَحْهُ فَإِنَّ فِي أَحَدِ جَنَاحَيْهِ شِفَاءً وَفِي الآخَرِ دَاءً .",
+                "urdu": "قتیبہ (بن سعید) نے ہم سے بیان کیا کہ اسماعیل بن جعفر نے ہمیں بتایا۔ انہوں نے عتبہ بن مسلم سے، جو بنو تمیم کے غلام تھے۔ عتبہ نے عبید بن حنین سے جو بنو زریق کے غلام تھے۔ عبید نے حضرت ابوہریرہ رضی اللہ عنہ سے روایت کی کہ رسول اللہ ﷺ نے فرمایا: جب تم میں سے کسی کے برتن میں مکھی گر پڑے تو چاہیئے کہ وہ اس کو ڈبو دے اور پھر اس کو پھینک دے کیونکہ اس کے ایک پر میں بیماری ہے اور دوسرے میں شفا۔",
+                "commentary_status": "present",
+                "commentary_ref": "صحیح البخاری، جلد نمبر ۱۴، صفحہ ۲۰۱",
+                "commentary_ur": """<p><strong>إِذَا وَقَعَ الذُّبَابُ فِي الْإِنَاءِ:</strong> اگر برتن میں مکھی گر پڑے۔ حضرت خلیفۃ المسیح الخامس ایدہ اللہ تعالیٰ بنصرہ العزیز (خطبات مسرور، ۱۹ دسمبر ۲۰۰۸ء، جلد ۶ صفحہ ۵۱۷–۵۱۸) فرماتے ہیں کہ چودہ سو سال پہلے آنحضرت صلی اللہ علیہ وسلم نے مکھی کے متعلق جو فرمایا آج کے سائنس دان بھی اس پر ریسرچ کر کے اس نتیجے پر پہنچے ہیں کہ مکھی میں اینٹی بیکٹیریل (Anti-bacterial) اور قوتِ مدافعت بڑھانے والے اجزاء پائے جاتے ہیں۔ جب مکھی کسی سیال میں گرتی ہے تو اس کے پروں کے جراثیم پھیل جاتے ہیں، مگر ڈبو دینے سے اس میں سے ایسے انزائمز نکلتے ہیں جو ان جراثیم کو مار دیتے ہیں۔</p>"""
+            }
+        ],
+        "explanation_en": """
+<h5>1. Direct Prophetic Instruction (Bukhari #5782)</h5>
+<p>If a housefly falls into someone’s drink/vessel: <strong>(1) Dip it completely</strong> (<span class="inline-ar">فَلْيَغْمِسْهُ كُلَّهُ</span>), then <strong>(2) discard/throw it out</strong> (<span class="inline-ar">ثُمَّ لْيَطْرَحْهُ</span>). Reason stated: <strong><em>“For in one of its wings is disease (dāʾ) and in the other is cure (shifāʾ)!”</em></strong></p>
+<h5>2. Scientific Insight (ReadHadith Commentary, <em>Khuṭbāt-e-Masrūr</em> Vol. 6, pp. 517–518)</h5>
+<p>Modern researchers investigating why houseflies thrive amidst filth without dying discovered <strong>antibacterial enzymes / antibiotic compounds</strong> in flies. Dipping the fly releases those neutralizing enzymes into the liquid—echoing a remark made 1,400 years ago! (Of course, this is a permission/conservation guidance, not forcing anyone to drink if they feel revulsion or have plenty of clean alternatives.)</p>
+""",
+        "exam_answer_ur": """<p><strong>نبوی ہدایت (صحیح بخاری ۵۷۸۲):</strong> حضرت ابوہریرہ رضی اللہ عنہ سے مروی ہے کہ نبی کریم صلی اللہ علیہ وسلم نے فرمایا:</p>
+<blockquote><span class="inline-ar">إِذَا وَقَعَ الذُّبَابُ فِي إِنَاءِ أَحَدِكُمْ فَلْيَغْمِسْهُ كُلَّهُ، ثُمَّ لْيَطْرَحْهُ، فَإِنَّ فِي أَحَدِ جَنَاحَيْهِ شِفَاءً وَفِي الآخَرِ دَاءً</span><br>ترجمہ: ’’جب تم میں سے کسی کے برتن میں مکھی گر پڑے تو چاہیے کہ وہ <strong>اسے پورا ڈبو دے اور پھر باہر نکال کر پھینک دے</strong>، کیونکہ اس کے ایک پر میں بیماری ہے اور دوسرے میں شفا۔‘‘</blockquote>
+
+<p><strong>سائنسی حکمت (ریڈ حدیث، جلد ۱۴، صفحہ ۲۰۱):</strong> حضرت خلیفۃ المسیح الخامس ایدہ اللہ (خطباتِ مسرور، ۱۹ دسمبر ۲۰۰۸ء، جلد ۶، صفحہ ۵۱۷–۵۱۸) بیان فرماتے ہیں کہ جدید سائنسی تحقیق سے ثابت ہوا ہے کہ مکھی گندی جگہوں پر بیٹھنے اور جراثیم اٹھانے کے باوجود خود بیمار نہیں ہوتی کیونکہ اس میں <strong>اینٹی بیکٹیریل (Antibacterial)</strong> خصوصیات اور مخصوص انزائمز پائے جاتے ہیں؛ چنانچہ ڈبو دینے سے وہ مدافعتی اجزاء خارج ہو کر جراثیم کو ختم کر دیتے ہیں۔ ساتھ ہی آپؐ کی یہ تعلیم کہ دعا اور صدقہ علاج کے ساتھ جاری رہیں، ہمیشہ مدِ نظر رکھنی چاہیے۔</p>""",
+        "memorize_essential": """<ul>
+  <li><strong>Instruction (#5782):</strong> (1) <strong>Dip completely</strong> (<em>fa-lyaghmishu kullahu</em>), (2) <strong>throw it out</strong> (<em>thumma li-yaṭraḥhu</em>).</li>
+  <li><strong>Reason given:</strong> One wing carries <strong>disease</strong> (<em>dāʾ</em>), the other carries <strong>cure</strong> (<em>shifāʾ</em>).</li>
+  <li><strong>Modern insight (<em>tashrih</em>):</strong> Antibacterial enzymes in flies neutralize bacteria.</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>Narrator:</strong> Abu Hurayrah (ra), Bab 58.</li>
+  <li><strong>Commentary source:</strong> <em>Khuṭbāt-e-Masrūr</em>, 19 Dec 2008, Vol. 6, pp. 517–518.</li>
 </ul>"""
     }
 ]

@@ -232,6 +232,58 @@ ADAB_PART3 = [
 </ul>"""
     },
     {
+        "id": "adab-17",
+        "book_ur": "کتاب الادب",
+        "q_num": 17,
+        "ref_label": "6201",
+        "has_readhadith_commentary": False,
+        "original_q": "کیا حضرت عائشہ رضی اللہ عنہا نے حضرت جبرائیل علیہ السلام کو دیکھا تھا؟ (6201)",
+        "english_q_gloss": "Did Hazrat ʿAʾishah (ra) see Hazrat Jibril (as)? (6201)",
+        "primary_hadiths": [
+            {
+                "number": 6201,
+                "url": "https://readhadith.app/hadith/bukhari-6201",
+                "kitab_ar": "كتاب الأدب",
+                "kitab_en": "Kitab-ul-Adab",
+                "bab_ar": "باب ۱۱۱ : مَنْ دَعَا صَاحِبَهُ فَنَقَصَ مِنِ اسْمِهِ حَرْفًا",
+                "bab_ur": "جس نے اپنے ساتھی کو بلایا اور اس کے نام سے کوئی حرف کم کر دیا",
+                "bab_en": "111. Whoever, while calling a friend, omits a letter from his name",
+                "bottom_ref": "صحیح البخاری, كتاب الأدب, باب نمبر ۱۱۱, حدیث نمبر ۶۲۰۱, جلد نمبر 14 صفحہ نمبر ۶۲۴",
+                "bab_commentary_ar": "وَقَالَ أَبُو حَازِمٍ عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ لِي النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَا أَبَا هِرٌ.",
+                "bab_commentary_ur": "اور ابو حازم نے حضرت ابو ہریرہ رضی اللہ عنہ سے نقل کیا کہ مجھے نبی صلی اللہ علیہ وسلم نے يَا أَبَا هِرّ کہہ کر پکارا۔",
+                "arabic": "حَدَّثَنَا أَبُو الْيَمَانِ أَخْبَرَنَا شُعَيْبٌ عَنِ الزُّهْرِيِّ قَالَ حَدَّثَنِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ أَنَّ عَائِشَةَ ـ رضى الله عنها ـ زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَا عَائِشَ هَذَا جِبْرِيلُ يُقْرِئُكِ السَّلاَمَ . قُلْتُ وَعَلَيْهِ السَّلاَمُ وَرَحْمَةُ اللَّهِ. قَالَتْ وَهْوَ يَرَى مَا لاَ نَرَى.",
+                "urdu": "ابوالیمان نے ہم سے بیان کیا کہ شعیب نے ہمیں بتایا۔ انہوں نے زُہری سے روایت کی، کہا: ابوسلمہ بن عبدالرحمٰن نے مجھ سے بیان کیا کہ نبی ﷺ کی زوجہ حضرت عائشہ رضی اللہ عنہا بیان کرتی تھیں کہ رسول اللہ ﷺ نے فرمایا: عائش! یہ جبریلؑ ہیں۔ تمہیں سلام کہتے ہیں۔ میں نے کہا: وَعَلَيْهِ السَّلاَمُ وَرَحْمَةُ اللهِ۔ فرماتی تھیں: اور آپؐ وہ کچھ دیکھتے تھے جو ہم نہیں دیکھتے تھے۔",
+                "commentary_status": "unavailable"
+            }
+        ],
+        "explanation_en": """
+<h5>1. Direct Answer from Bukhari #6201</h5>
+<p><strong>NO — Hazrat ʿAʾishah (ra) did NOT see Hazrat Jibril (as)!</strong> She explicitly states at the end of the narration: <strong><span class="inline-ar">وَهُوَ يَرَى مَا لَا نَرَى</span> — “And he ﷺ used to see what we do not see!”</strong></p>
+<h5>2. Two Great Virtues Established in This Hadith</h5>
+<ol>
+  <li><strong>Immense honor of Hazrat ʿAʾishah (ra):</strong> The archangel Jibril (as) himself conveyed greetings of peace (<em>salām</em>) directly to her through the Prophet ﷺ — and she responded respectfully: <em>“Wa ʿalayhi al-salām wa raḥmatullāh.”</em></li>
+  <li><strong>Affectionate shortening of a name (<em>tarkhīm</em> — Bab 111):</strong> The Prophet ﷺ lovingly called her <strong><em>“Yā ʿĀʾish!”</em></strong> (dropping the last letter <em>tāʾ marbūṭah</em>), just as he called Abu Hurayrah <em>“Yā Abā Hirr!”</em> (Bab 111 heading). Calling loved ones/friends by an affectionate shortened form of their name is Sunnah!</li>
+</ol>
+<p><em>Note:</em> ReadHadith has no separate Urdu <span class="inline-ur">تشریح</span> on #6201 (only the Bab 111 heading <em>taʿlīq</em>).</p>
+""",
+        "exam_answer_ur": """<p><strong>واضح جواب:</strong> <strong>نہیں!</strong> حضرت عائشہ صدیقہ رضی اللہ عنہا نے حضرت جبرائیل علیہ السلام کو نہیں دیکھا تھا۔ صحیح بخاری (۶۲۰۱) کے آخری الفاظ اس کی صریح دلیل ہیں:</p>
+<blockquote><span class="inline-ar">قَالَ رَسُولُ اللَّهِ ﷺ: يَا عَائِشَ! هَذَا جِبْرِيلُ يُقْرِئُكِ السَّلَامَ. قُلْتُ: وَعَلَيْهِ السَّلَامُ وَرَحْمَةُ اللَّهِ. قَالَتْ: وَهُوَ يَرَى مَا لَا نَرَى</span><br>ترجمہ: ’’رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: اے عائش! یہ جبرائیلؑ ہیں، تمہیں سلام کہتے ہیں۔ میں نے عرض کیا: اور ان پر سلام اور اللہ کی رحمت ہو۔ حضرت عائشہؓ فرماتی تھیں: <strong>اور آپؐ وہ کچھ دیکھتے تھے جو ہم نہیں دیکھتے تھے۔</strong>‘‘</blockquote>
+
+<p><strong>اہم فضائل اور ادب کا سبق:</strong></p>
+<ul>
+  <li><strong>حضرت عائشہؓ کی عظمت:</strong> حضرت جبرائیلؑ کا خود حضورؐ کے واسطے سے حضرت عائشہؓ کو سلام پہنچانا ان کے بلند روحانی مقام کا ثبوت ہے۔</li>
+  <li><strong>ترخیم (محبت سے نام کا آخری حرف کم کرنا):</strong> امام بخاریؒ نے یہ حدیث باب ۱۱۱ (<span class="inline-ar">مَنْ دَعَا صَاحِبَهُ فَنَقَصَ مِنِ اسْمِهِ حَرْفًا</span>) میں درج کی ہے؛ آپؐ نے پیار سے <strong>’’یَا عَائِشُ!‘‘</strong> پکارا اور تشریح الباب میں حضرت ابوہریرہؓ کو <strong>’’یَا أَبَا هِرٍّ!‘‘</strong> کہنے کا ذکر ہے، جس سے معلوم ہوتا ہے کہ محبت سے دوستوں یا اہلِ خانہ کا نام مختصر کر کے پکارنا جائز اور سنت ہے۔ (نوٹ: ریڈ حدیث پر حدیث ۶۲۰۱ کے تحت الگ اردو تشریح موجود نہیں۔)</li>
+</ul>""",
+        "memorize_essential": """<ul>
+  <li><strong>Answer (#6201):</strong> <strong>NO</strong> — she explicitly said: <strong><em>Wa huwa yarā mā lā narā</em></strong> (“he ﷺ sees what we do not see”).</li>
+  <li><strong>Honor of ʿAʾishah (ra):</strong> Jibril (as) sent <em>salām</em> directly to her; she replied <em>Wa ʿalayhi al-salām wa raḥmatullāh</em>.</li>
+  <li><strong>Bab 111 etiquette (<em>tarkhīm</em>):</strong> Affectionately dropping the last letter of a name is Sunnah (<em>Yā ʿĀʾish!</em> / <em>Yā Abā Hirr!</em>).</li>
+</ul>""",
+        "memorize_supp": """<ul>
+  <li><strong>ReadHadith commentary status:</strong> Bab 111 heading <em>taʿlīq</em> present; no separate <em>tashrih</em> on #6201.</li>
+</ul>"""
+    },
+    {
         "id": "adab-18",
         "book_ur": "کتاب الادب",
         "q_num": 18,
