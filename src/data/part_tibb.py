@@ -315,33 +315,73 @@ TIBB_QUESTIONS = [
             }
         ],
         "explanation_en": """
-<h5>1. What Wrong Meaning Is Mistakenly Drawn?</h5>
-<p>People mistakenly claim that Islam endorses <strong>superstition and inherent bad luck (<em>naḥūsat</em>)</strong>—especially insulting women as “unlucky” or believing a house or horse inherently causes misfortune!</p>
-<h5>2. Complete Refutation (Self-Contained Proof + Classic Scholarly Answer)</h5>
-<ol>
-  <li><strong>The Hadith itself refutes superstition right at the start!</strong> Notice the opening words: <strong><span class="inline-ar">لَا عَدْوَى وَلَا طِيَرَةَ</span> (“There is NO superstition/evil omen!”)</strong>. How could a sentence that abolishes <em>ṭiyarah</em> affirm superstitious bad luck in the very next breath?!</li>
-  <li><strong>ReadHadith commentary on <em>ṭiyarah</em>:</strong> Taking bad omens is explicitly condemned as <strong><em>shirk</em></strong> (citing Abu Dawud quotes &amp; <em>Khuṭbāt-e-Masrūr</em> Vol. 3, p. 227: complete reliance must be on Allah alone, free of charms, superstitions, or omens!).</li>
-  <li><strong>What the phrase actually means (standard Hadith reconciliation):</strong>
-    <ul>
-      <li><strong>Either</strong> a <em>hypothetical/conditional</em> concession: <em>“If</em> misfortune were to be in anything, it would appear in these three” (parallel wording found in other Sahih narrations — <span class="inline-ar">إِنْ كَانَ الشُّؤْمُ فِي شَيْءٍ</span> — noted here strictly as scholarly context!).</li>
-      <li><strong>Or</strong> purely <em>practical/behavioral incompatibility</em> (NOT supernatural bad luck!): a quarrelsome/disobedient spouse, a cramped/uncomfortable house with bad neighbors, and a stubborn/dangerous mount genuinely bring daily misery—unless resolved or changed! (Hazrat ʿAʾishah ra also famously corrected Ibn ʿUmar’s partial wording in other reports, noting the Prophet ﷺ was merely quoting what the People of the Book / pre-Islamic Arabs used to say!)</li>
-    </ul>
-  </li>
-</ol>
-""",
-        "exam_answer_ur": """<p><strong>غلط مفہوم جو بعض لوگ نکالتے ہیں:</strong> اس حدیث کے آخری الفاظ (<span class="inline-ar">وَالشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ وَالدَّارِ وَالدَّابَّةِ</span>) کا غلط مطلب یہ نکالا جاتا ہے کہ اسلام بھی بدشگونی اور توہم پرستی کا قائل ہے اور معاذ اللہ عورت، گھر یا سواری کو بذاتِ خود نحوس اور بدقسمتی کا باعث قرار دیتا ہے۔</p>
+<h5>What Wrong Meaning Is Mistakenly Drawn?</h5>
+<p>Some people mistakenly claim that Islam endorses <strong>superstition and inherent bad luck (<em>naḥūsat / shuʾm</em>)</strong>—insulting women as “unlucky” or believing a house or animal inherently brings misfortune. Note that the very opening of Bukhari #5753 abolishes superstition (<strong><span class="inline-ar">لَا عَدْوَى وَلَا طِيَرَةَ</span></strong> — “There is no contagion and no evil omen”), and ReadHadith’s commentary stresses that taking bad omens is <strong><em>shirk</em></strong> (<em>Khuṭbāt-e-Masrūr</em>, Vol. 3, p. 227).</p>
 
-<p><strong>اس غلط مفہوم کا مضبوط اور مدلل ردّ:</strong></p>
-<ol>
-  <li><strong>خود حدیث کا آغاز اس کی نفی ہے:</strong> اسی حدیث کے شروع میں صریح الفاظ موجود ہیں: <strong><span class="inline-ar">لَا عَدْوَى وَلَا طِيَرَةَ</span></strong> (بدشگونی کی کوئی حقیقت نہیں)۔ ممکن ہی نہیں کہ آنحضرت صلی اللہ علیہ وسلم ایک ہی جملے میں بدشگونی کی نفی بھی فرمائیں اور اسی سانس میں توہم پرستی کا اثبات بھی کریں۔</li>
-  <li><strong>بدشگونی شرک ہے (ریڈ حدیث، جلد ۱۴، صفحہ ۱۵۶):</strong> اردو تشریح میں متعدد روایات اور حضرت خلیفۃ المسیح الخامس ایدہ اللہ (خطباتِ مسرور جلد ۳، صفحہ ۲۲۷) کے حوالے سے واضح کیا گیا ہے کہ بدشگونی لینا، تعویذ گنڈے اور وہم پرستی <strong>شرک</strong> کے مترادف ہیں، اور کامل مومن کا توکل صرف اللہ تعالیٰ پر ہوتا ہے۔</li>
-  <li><strong>درست علمی و عملی مفہوم:</strong> محدثین اور شراح نے اس جملے کی درج ذیل درست توجیہات کی ہیں: (الف) یہ ایک <em>مفرَوضہ اور مشروط</em> کلام ہے، یعنی اگر نحوست کسی چیز میں ہوتی بھی تو ان تین میں ہوتی (نہ کہ فی الواقع ہے)؛ (ب) یا اس سے مراد توہماتی نحوست نہیں بلکہ <strong>عملی ناخوشگواری اور عدمِ موافقت</strong> ہے—یعنی بدزبان و نافرمان بیوی، تنگ و تکلیف دہ مکان اور اڑیل/سرکش سواری انسان کا روزمرہ سکون برباد کر دیتی ہیں، اس لیے نا موافق ہونے پر جائز طریقے سے ان کا متبادل تلاش کرنے کی اجازت ہے۔ (حضرت عائشہؓ کے معروف توضیحی قول کے مطابق یہ اصل میں اہلِ کتاب یا جاہلیت کے لوگوں کے قول کا بیان تھا۔)</li>
-</ol>""",
+<h5>1. Detailed Analysis of the Reality of Misfortune / Bad Omens (<em>Shuʾm</em>)</h5>
+<ul>
+  <li><strong>1.1 Refutation of the Jewish Belief:</strong> The phrase <em>“Misfortune is in three things: a woman, a house, and an animal”</em> (<span class="inline-ar">وَالشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ، وَالدَّارِ، وَالدَّابَّةِ</span>) was actually a <strong>Jewish belief</strong> that the Holy Prophet ﷺ was describing according to other narrations. In Islam, there is absolutely <strong>no concept of inherent misfortune or bad omens (<em>shuʾm</em>)</strong>.</li>
+  <li><strong>1.2 Qur’anic Philosophy and the Subjugation of the Universe:</strong> The Holy Qur’an clarifies that Allah has subjected everything in the heavens and the earth for the benefit of humanity: <span class="inline-ar">سَخَّرَ لَكُم مَّا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ</span>. Nothing in the universe was created without purpose or in vain: <span class="inline-ar">رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلًا</span>.</li>
+  <li><strong>1.3 Human Error and Misuse:</strong> Everything possesses both benefits and harms (<span class="inline-ar">مِن شَرِّ مَا خَلَقَ</span>). Science has spent seven thousand years trying to understand the beneficial and harmful properties of things. When humans suffer harm due to their own stupidity and misuse—such as a diabetic eating too many sweets or a stomach patient eating <em>pakoras</em>—they wrongly label it as a “bad omen” or misfortune, whereas objects themselves have no inherent bad luck.</li>
+</ul>
+
+<h5>2. The Reality of “Misfortune” in Women (<em>al-Marʾah</em>) and Their Status</h5>
+<ul>
+  <li>The Holy Prophet ﷺ stated that three things in this world were made beloved to him, which included <strong>women</strong> and <strong>perfume</strong>, while <strong>prayer</strong> was made the coolness of his eyes.</li>
+  <li>If women possessed inherent misfortune, Islam would never have declared that Paradise lies beneath the feet of mothers: <span class="inline-ar">الْجَنَّةُ تَحْتَ أَقْدَامِ الْأُمَّهَاتِ</span>.</li>
+  <li><strong>2.1 The True Cause of “Misfortune”:</strong> The so-called “misfortune” in a woman only manifests if a mother, God forbid, takes the wrong path and fails to provide a proper moral upbringing for her children, thereby destroying an entire generation.</li>
+  <li><strong>2.2 Quote by Hazrat Musleh Maud (ra):</strong> Emphasizing the importance of women’s education and training, Hazrat Musleh Maud (ra) stated that <strong>the reformation of 50 percent of nations is tied to the proper upbringing of women</strong>.</li>
+</ul>
+
+<h5>3. The Reality of “Misfortune” in a House (<em>al-Dār</em>)</h5>
+<ul>
+  <li>The Holy Qur’an refers to the ultimate Paradise of the afterlife as a “House” (<em>Dār al-Ākhirah</em>), indicating that a house itself can never be inherently cursed or unlucky.</li>
+  <li>According to Islamic teachings, the true blessing and elevation of homes come from the remembrance of Allah and the establishment of prayers within them: <span class="inline-ar">فِي بُيُوتٍ أَذِنَ اللَّهُ أَن تُرْفَعَ</span>. The word <em>turfaʿa</em> (to be raised) refers to elevating the <strong>spiritual status</strong> of homes through worship.</li>
+  <li>Allah gave glad tidings to the Promised Messiah (as) through the revelation: <span class="inline-ar">إِنِّي أُحَافِظُ كُلَّ مَنْ فِي الدَّارِ</span> (<em>“I shall protect all those who are in this house”</em>), which proves that homes hold divine blessings and protection, not bad omens.</li>
+</ul>
+
+<h5>4. The Reality of “Misfortune” in a Mount / Animal (<em>al-Dābbah</em>)</h5>
+<ul>
+  <li>Islam does not consider animals or mounts to be unlucky.</li>
+  <li>Regarding horses prepared for Jihad, the Holy Prophet ﷺ said that goodness and blessings are tied to their forelocks until the Day of Judgment: <span class="inline-ar">الْخَيْلُ مَعْقُودٌ فِي نَوَاصِيهَا الْخَيْرُ إِلَى يَوْمِ الْقِيَامَةِ</span>.</li>
+</ul>
+""",
+        "exam_answer_ur": """<p><strong>غلط مفہوم جو بعض لوگ نکالتے ہیں:</strong> اس حدیث کے الفاظ (<span class="inline-ar">وَالشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ، وَالدَّارِ، وَالدَّابَّةِ</span>) سے یہ غلط مطلب نکالا جاتا ہے کہ اسلام بھی نحوست اور بدشگونی کا قائل ہے اور معاذ اللہ عورت، گھر اور سواری/جانور کو بذاتِ خود نحوس اور بدقسمتی کا باعث سمجھتا ہے۔ حالانکہ اسی حدیث کے آغاز میں صریح الفاظ ہیں: <strong><span class="inline-ar">لَا عَدْوَى وَلَا طِيَرَةَ</span></strong> (بدشگونی کی کوئی حقیقت نہیں)، اور اردو تشریح کے مطابق بدشگونی لینا <strong>شرک</strong> ہے (خطباتِ مسرور، جلد ۳، صفحہ ۲۲۷)۔</p>
+
+<h5>۱۔ نحوست اور بدشگونی (شُؤم) کی حقیقت کا تفصیلی جائزہ</h5>
+<ul>
+  <li><strong>یہودی عقیدے کا ردّ:</strong> دیگر روایات کے مطابق ’’نحوست تین چیزوں میں ہے: عورت، گھر اور جانور‘‘ دراصل <strong>یہودیوں کا عقیدہ</strong> تھا جسے آنحضرت صلی اللہ علیہ وسلم بیان فرما رہے تھے۔ اسلام میں کسی چیز کے اندر ذاتی نحوست یا بدشگونی کا قطعاً کوئی تصور نہیں۔</li>
+  <li><strong>قرآنی فلسفہ اور تسخیرِ کائنات:</strong> قرآن مجید واضح کرتا ہے کہ اللہ تعالیٰ نے زمین و آسمان کی تمام چیزیں انسان کے فائدے کے لیے مسخر فرمائی ہیں: <span class="inline-ar">سَخَّرَ لَكُم مَّا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ</span>۔ اور اس کائنات میں کوئی چیز بھی بے مقصد یا فضول پیدا نہیں کی گئی: <span class="inline-ar">رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلًا</span>۔</li>
+  <li><strong>انسانی غلطی اور بے احتیاطی:</strong> ہر چیز میں فوائد اور نقصانات دونوں پہلو پائے جاتے ہیں (<span class="inline-ar">مِن شَرِّ مَا خَلَقَ</span>)۔ سائنس سات ہزار سال سے چیزوں کے نفع و نقصان کو سمجھنے میں مصروف ہے۔ جب انسان اپنی نادانی اور غلط استعمال کی وجہ سے نقصان اٹھاتا ہے—مثلاً شوگر کا مریض زیادہ مٹھائی کھائے یا معدے کا مریض پکوڑے کھائے—تو وہ غلطی سے اسے ’’نحوست‘‘ یا ’’بدشگونی‘‘ کا نام دے دیتا ہے، حالانکہ اشیاء میں کوئی ذاتی بدقسمتی نہیں ہوتی۔</li>
+</ul>
+
+<h5>۲۔ عورت (اَلْمَرْأَة) میں ’’نحوست‘‘ کی حقیقت اور اسلام میں اس کا مقام</h5>
+<ul>
+  <li>آنحضرت صلی اللہ علیہ وسلم نے فرمایا کہ مجھے دنیا کی تین چیزیں محبوب بنائی گئی ہیں جن میں <strong>عورت</strong> اور <strong>خوشبو</strong> شامل ہیں، اور میری آنکھوں کی ٹھنڈک <strong>نماز</strong> میں رکھی گئی ہے۔</li>
+  <li>اگر عورت میں ذاتی نحوست ہوتی تو اسلام کبھی یہ نہ کہتا کہ جنت ماؤں کے قدموں تلے ہے: <span class="inline-ar">الْجَنَّةُ تَحْتَ أَقْدَامِ الْأُمَّهَاتِ</span>۔</li>
+  <li><strong>حقیقی سبب:</strong> عورت کے حوالے سے ’’نحوست‘‘ کا اظہار صرف اسی صورت میں ہو سکتا ہے جب کوئی ماں، خدانخواستہ، غلط راہ اختیار کرے اور اپنی اولاد کی صحیح اخلاقی تربیت نہ کرے، جس سے ایک پوری نسل تباہ ہو جائے۔</li>
+  <li><strong>حضرت مصلح موعودؓ کا ارشاد:</strong> عورتوں کی تعلیم و تربیت کی اہمیت بیان کرتے ہوئے حضرت مصلح موعود رضی اللہ عنہ نے فرمایا کہ قوموں کے <strong>پچاس فیصد حصے کی اصلاح</strong> عورتوں کی صحیح تربیت سے وابستہ ہے۔</li>
+</ul>
+
+<h5>۳۔ گھر (اَلدَّار) میں ’’نحوست‘‘ کی حقیقت</h5>
+<ul>
+  <li>قرآن کریم نے آخرت کی جنت کو بھی <strong>’’گھر‘‘ (<span class="inline-ar">دَارُ الْآخِرَةِ</span>)</strong> قرار دیا ہے، جو اس بات کا ثبوت ہے کہ مکان بذاتِ خود کبھی منحوس نہیں ہو سکتا۔</li>
+  <li>اسلامی تعلیم کے مطابق گھروں کی حقیقی برکت اور بلندی ذکرِ الٰہی اور نماز کے قیام سے ہوتی ہے: <span class="inline-ar">فِي بُيُوتٍ أَذِنَ اللَّهُ أَن تُرْفَعَ</span>۔ یہاں لفظ <strong><span class="inline-ar">تُرْفَعَ</span></strong> (بلند کیا جانا) سے مراد عبادت کے ذریعے گھروں کے <strong>روحانی مقام کی بلندی</strong> ہے۔</li>
+  <li>اللہ تعالیٰ نے حضرت مسیح موعود علیہ السلام کو الہاماً خوشخبری عطا فرمائی: <span class="inline-ar">إِنِّي أُحَافِظُ كُلَّ مَنْ فِي الدَّارِ</span> (میں ہر اس شخص کی حفاظت کروں گا جو اس گھر میں ہے)۔ یہ اس بات کی روشن دلیل ہے کہ گھر الٰہی برکتوں اور حفاظت کا مرکز ہوتے ہیں، نہ کہ بدشگونی کا۔</li>
+</ul>
+
+<h5>۴۔ سواری/جانور (اَلدَّابَّة) میں ’’نحوست‘‘ کی حقیقت</h5>
+<ul>
+  <li>اسلام جانوروں یا سواریوں کو منحوس قرار نہیں دیتا۔</li>
+  <li>جہاد کے لیے تیار کیے گئے گھوڑوں کے متعلق آنحضرت صلی اللہ علیہ وسلم نے فرمایا کہ قیامت تک ان کی پیشانیوں میں خیر و برکت بندھی ہوئی ہے: <span class="inline-ar">الْخَيْلُ مَعْقُودٌ فِي نَوَاصِيهَا الْخَيْرُ إِلَى يَوْمِ الْقِيَامَةِ</span>۔</li>
+</ul>""",
         "memorize_essential": """<ul>
   <li><strong>Wrong reading:</strong> Claiming Islam endorses bad omens/inherent unluckiness in women, houses, or animals.</li>
-  <li><strong>Refutation #1:</strong> The SAME hadith (#5753) begins by abolishing superstition: <strong><em>Lā ʿadwā wa lā ṭiyarah!</em></strong></li>
-  <li><strong>Refutation #2 (<em>tashrih</em>):</strong> Superstition/omens (<em>ṭiyarah</em>) are condemned as <strong><em>shirk</em></strong> (<em>Khuṭbāt-e-Masrūr</em> Vol. 3, p. 227).</li>
-  <li><strong>Correct meaning:</strong> Either hypothetical (“if it existed”) OR practical incompatibility (quarrelsome spouse, unsuitable home, unruly mount) — NOT supernatural bad luck!</li>
+  <li><strong>#5753 opening + <em>tashrih</em>:</strong> Begins with <strong><em>Lā ʿadwā wa lā ṭiyarah</em></strong>; omens (<em>ṭiyarah</em>) are condemned as <strong><em>shirk</em></strong> (<em>Khuṭbāt-e-Masrūr</em> Vol. 3, p. 227).</li>
+  <li><strong>Refutation of <em>shuʾm</em>:</strong> (1) Describing a <strong>Jewish belief</strong>—zero inherent bad luck in Islam; (2) Qur’an: universe subjugated (<em>sakhkhara lakum…</em>) &amp; nothing created in vain (<em>mā khalaqta hādhā bāṭilan</em>); (3) Harm comes from <strong>human misuse</strong>, not objects (e.g., diabetic eating sweets).</li>
+  <li><strong>Woman (<em>al-Marʾah</em>):</strong> Beloved to Prophet ﷺ (with perfume; prayer = coolness of eyes); Paradise under mothers’ feet; only “misfortune” = failing children’s moral upbringing. <strong>Hazrat Musleh Maud (ra):</strong> 50% of nations’ reformation depends on women’s upbringing.</li>
+  <li><strong>House (<em>al-Dār</em>):</strong> Paradise = <em>Dār al-Ākhirah</em>; elevated by dhikr/prayer (<em>fī buyūtin adhina Allāhu an turfaʿa</em>); revelation: <em>Innī uḥāfiẓu kulla man fi’l-dār</em>.</li>
+  <li><strong>Mount (<em>al-Dābbah</em>):</strong> Goodness tied to horses’ forelocks until Judgment Day (<em>al-khaylu maʿqūdun fī nawāṣīhā al-khayru…</em>).</li>
 </ul>""",
         "memorize_supp": """<ul>
   <li><strong>Bab 43:</strong> <em>Al-Ṭiyarah</em> (Vol. 14, p. 156); pre-Islamic bird omens refuted (<em>Fatḥ al-Bārī</em> Vol. 10, p. 262).</li>
