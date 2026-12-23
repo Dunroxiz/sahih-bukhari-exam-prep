@@ -1705,3 +1705,201 @@
         color: #fde68a;
       }
     }
+
+    /* Multi-page Navigation & Home Quick Links */
+    .topbar-left a.current-page,
+    .btn-kitab.current-page {
+      background: rgba(253, 230, 138, 0.22);
+      border-color: rgba(253, 230, 138, 0.55);
+      color: #fde68a;
+      font-weight: 700;
+    }
+
+    .home-quick-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin: 0 0 22px;
+    }
+
+    .home-book-card {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 12px 14px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-right: 4px solid var(--emerald-700);
+      border-radius: 9px;
+      text-decoration: none;
+      color: var(--emerald-900);
+      box-shadow: var(--shadow);
+      transition: transform 0.14s, border-color 0.14s, background 0.14s;
+    }
+
+    .home-book-card:hover {
+      transform: translateY(-1px);
+      background: var(--emerald-50);
+      border-color: var(--emerald-700);
+    }
+
+    .home-book-card.home-rev-card {
+      border-right-color: var(--gold-600);
+      background: var(--gold-50);
+    }
+
+    .home-book-card.home-rev-card:hover {
+      background: var(--gold-100);
+      border-color: var(--gold-600);
+    }
+
+    .home-book-card-ur {
+      font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+      font-size: 1.38rem;
+      line-height: 1.85;
+      text-align: right;
+      direction: rtl;
+    }
+
+    .home-book-card-en {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--emerald-800);
+    }
+
+    .home-rev-card .home-book-card-en { color: var(--gold-700); }
+
+    .home-book-card-meta {
+      font-size: 0.76rem;
+      color: var(--slate-600);
+    }
+
+    .page-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 0 8px;
+      padding: 14px 16px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .page-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: var(--emerald-50);
+      color: var(--emerald-900);
+      border: 1px solid var(--emerald-100);
+      transition: all 0.14s;
+    }
+
+    .page-nav a:hover {
+      background: var(--emerald-800);
+      color: var(--white);
+      border-color: var(--emerald-800);
+    }
+
+    .page-nav a.page-nav-home {
+      background: var(--gold-50);
+      color: var(--gold-700);
+      border-color: #fde68a;
+    }
+
+    .page-nav a.page-nav-home:hover {
+      background: var(--gold-600);
+      color: var(--white);
+      border-color: var(--gold-600);
+    }
+
+    .book-page-divider {
+      margin-top: 8px;
+      break-before: auto;
+      page-break-before: auto;
+    }
+
+    .book-divider-meta {
+      font-size: 0.84rem;
+      color: #d1fae5;
+      margin-top: 2px;
+    }
+
+    body.dark-mode .home-book-card {
+      background: #12201b;
+      border-color: #243b33;
+      border-right-color: #10b981;
+      color: #a7f3d0;
+    }
+
+    body.dark-mode .home-book-card:hover {
+      background: #172b24;
+      border-color: #10b981;
+    }
+
+    body.dark-mode .home-book-card.home-rev-card {
+      background: #231d0f;
+      border-color: #6b4e16;
+      border-right-color: #f59e0b;
+      color: #fde68a;
+    }
+
+    body.dark-mode .home-book-card-en { color: #6ee7b7; }
+    body.dark-mode .home-rev-card .home-book-card-en { color: #fde68a; }
+    body.dark-mode .home-book-card-meta { color: #9fb4ab; }
+
+    body.dark-mode .page-nav {
+      background: #12201b;
+      border-color: #243b33;
+    }
+
+    body.dark-mode .page-nav a {
+      background: #172b24;
+      color: #a7f3d0;
+      border-color: #2b4e41;
+    }
+
+    body.dark-mode .page-nav a:hover {
+      background: #10b981;
+      color: #0b1411;
+      border-color: #10b981;
+    }
+
+    body.dark-mode .page-nav a.page-nav-home {
+      background: #33270d;
+      color: #fde68a;
+      border-color: #92671a;
+    }
+
+    body.dark-mode .page-nav a.page-nav-home:hover {
+      background: #d97706;
+      color: #0b1411;
+      border-color: #f59e0b;
+    }
+
+    @media (max-width: 680px) {
+      .home-quick-bar {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .home-book-card { padding: 10px 10px; }
+      .home-book-card-ur { font-size: 1.2rem; }
+      .home-book-card-en { font-size: 0.78rem; }
+      .page-nav {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .page-nav a { justify-content: center; }
+    }
+
+    @media print {
+      .page-nav { display: none !important; }
+    }

@@ -319,24 +319,28 @@ function renderQuestion(q) {
   </article>`;
 }
 
-function renderToc() {
+function renderToc(options = {}) {
+  const multiPage = Boolean(options.multiPage);
   const items = BOOKS.map(([bookId, bookUr, bookEn, qs]) => {
+    const bookHref = multiPage ? `${bookId}.html` : `#${bookId}`;
     const qLinks = qs.map(q => {
       const ref = q.ref_label ? ` (${q.ref_label})` : ' (No #)';
       const dot = q.has_readhadith_commentary ? '●' : '○';
       const cls = q.has_readhadith_commentary ? 'dot-yes' : 'dot-no';
       const title = q.has_readhadith_commentary ? 'ReadHadith commentary verified' : 'No ReadHadith commentary on page';
-      return `<li><a href="#${q.id}"><span class="${cls}" title="${title}">${dot}</span><span class="toc-q-ur" dir="rtl" lang="ur">${q.q_num}. ${formatQuestionHtml(q.original_q)}</span><span class="toc-ref">${esc(ref)}</span></a></li>`;
+      const qHref = multiPage ? `${bookId}.html#${q.id}` : `#${q.id}`;
+      return `<li><a href="${qHref}"><span class="${cls}" title="${title}">${dot}</span><span class="toc-q-ur" dir="rtl" lang="ur">${q.q_num}. ${formatQuestionHtml(q.original_q)}</span><span class="toc-ref">${esc(ref)}</span></a></li>`;
     }).join('');
     return `<div class="toc-book">
-      <a class="toc-book-head" href="#${bookId}">
+      <a class="toc-book-head" href="${bookHref}">
         <span dir="rtl" lang="ur">${bookUr}</span>
-        <span class="toc-book-en">${bookEn} (${qs.length} Qs)</span>
+        <span class="toc-book-en">${bookEn} (${qs.length} Qs)${multiPage ? ' ↗' : ''}</span>
       </a>
       <ul class="toc-list">${qLinks}</ul>
     </div>`;
   }).join('');
 
+  const revBase = multiPage ? 'revision.html' : '';
   return `<nav class="toc-panel" id="toc">
     <h2>Table of Contents &amp; Source Verification Status</h2>
     <p class="toc-legend">
@@ -346,132 +350,34 @@ function renderToc() {
     <div class="toc-grid">${items}</div>
     <div class="toc-rev-bar">
       <strong>Final Examination Revision Section:</strong>
-      <a href="#rev-quick">1. Last-Minute Revision Sheet</a>
-      <a href="#rev-terms">2. Terminology</a>
-      <a href="#rev-index">3. Hadith Index</a>
+      <a href="${revBase}#rev-quick">1. Last-Minute Revision Sheet</a>
+      <a href="${revBase}#rev-terms">2. Terminology</a>
+      <a href="${revBase}#rev-index">3. Hadith Index</a>
     </div>
   </nav>`;
 }
 
 // ---------------------------------------------------------------------------
-// Assemble HTML
+// Shared Page Shell Builder
 // ---------------------------------------------------------------------------
 const css = fs.readFileSync(STYLES_FILE, 'utf8');
-const bodyParts = [];
-const kitabNavButtons = BOOKS.map(([bookId, , bookEn, qs]) => {
-  const shortName = bookEn.split('—')[0].replace(/^Kitab\s+(al-|ul-)?/i, '').trim();
-  return `<button class="btn-kitab" data-panel="panel-${bookId}" onclick="togglePanel('panel-${bookId}')" aria-expanded="false">${esc(shortName)} (${qs.length}) ▾</button>`;
-}).join('\n        ');
+const totalQ = BOOKS.reduce((sum, b) => sum + b[3].length, 0);
 
-const kitabPanels = BOOKS.map(([bookId, bookUr, bookEn, qs]) => {
-  const rows = qs.map(q => {
-    const refBadge = q.ref_label ? `<span class="kitab-q-ref">${esc(q.ref_label)}</span>` : '';
-    return `<li><a class="kitab-q-item" href="#${q.id}" onclick="closePanels()">
-      <span class="kitab-q-num">Q${q.q_num}</span>
-      ${refBadge}
-      <span class="kitab-q-ur" dir="rtl" lang="ur">${q.q_num}. ${formatQuestionHtml(q.original_q)}</span>
-    </a></li>`;
-  }).join('\n        ');
-  return `<div class="kitab-panel" id="panel-${bookId}">
-      <div class="kitab-panel-head">
-        <a class="kitab-panel-title" href="#${bookId}" onclick="closePanels()">Jump to ${esc(bookEn)} ↗</a>
-        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">${bookUr}</span>
-      </div>
-      <ul class="kitab-q-list">
-        ${rows}
-      </ul>
-    </div>`;
-}).join('\n      ');
-
-const revisionPanel = `<div class="kitab-panel" id="panel-revision">
-      <div class="kitab-panel-head">
-        <a class="kitab-panel-title" href="#final-revision" onclick="closePanels()">Jump to Final Revision Section ↗</a>
-        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">آخری امتحانی دہرائی</span>
-      </div>
-      <div class="kitab-rev-grid">
-        <a class="kitab-rev-link" href="#rev-quick" onclick="closePanels()">1. Last-Minute Revision Sheet</a>
-        <a class="kitab-rev-link" href="#rev-terms" onclick="closePanels()">2. Important Terminology</a>
-        <a class="kitab-rev-link" href="#rev-index" onclick="closePanels()">3. Hadith Reference Index (Collapsible)</a>
-      </div>
-    </div>`;
-
-let totalQ = 0;
-for (const [bookId, bookUr, bookEn, qs] of BOOKS) {
-  totalQ += qs.length;
-  bodyParts.push(`<div class="book-divider" id="${bookId}">
-    <div class="book-divider-ar" dir="rtl" lang="ar">${bookUr}</div>
-    <div class="book-divider-en">${bookEn}</div>
-  </div>`);
-  for (const q of qs) bodyParts.push(renderQuestion(q));
+// Map every question id -> its book page filename (for revision.html links)
+const qidToPage = {};
+for (const [bookId, , , qs] of BOOKS) {
+  for (const q of qs) qidToPage[q.id] = `${bookId}.html`;
 }
 
-const fullHtml = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sahih al-Bukhari - Hadith Examination Preparation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Scheherazade+New:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>${css}</style>
-</head>
-<body>
-  <div class="sticky-header-wrap" id="sticky-header-wrap">
-    <div class="topbar">
-      <div class="topbar-mobile-row">
-        <span class="topbar-brand">Sahih al-Bukhari</span>
-        <div class="mobile-controls">
-          <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
-          <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
-        </div>
-      </div>
-      <div class="topbar-collapsible" id="topbar-collapsible">
-        <div class="topbar-left">
-          <a href="#toc" onclick="closePanels();closeMobileMenu()">TOC</a>
-          ${kitabNavButtons}
-          <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
-        </div>
-        <div class="topbar-actions">
-          <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
-          <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
-          <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
-          <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
-          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
-        </div>
-      </div>
-    </div>
-    <nav class="q-drawer" id="q-drawer" aria-label="Questions by Kitab">
-      ${kitabPanels}
-      ${revisionPanel}
-    </nav>
-  </div>
+function rewriteRevisionLinks(html) {
+  return html.replace(/href="#([a-z]+-\d+)"/g, (full, id) => {
+    const page = qidToPage[id];
+    return page ? `href="${page}#${id}"` : full;
+  });
+}
 
-  <main class="container">
-    <header class="cover">
-      <div class="cover-kicker">Jamia-Level Hadith Examination Preparation</div>
-      <h1>Sahih al-Bukhari — Hadith Examination Preparation</h1>
-      <p class="cover-subtitle-ur" dir="rtl" lang="ur">صحیح البخاری — ${BOOKS.map(b => b[1]).join('، ')} (مکمل تحقیقی و امتحانی مطالعہ)</p>
-      <div class="cover-meta">
-        <div><strong>Primary Source</strong><a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a> (Sahih al-Bukhari only)</div>
-        <div><strong>Total Questions</strong>${totalQ} Examination Questions (${BOOKS.length} Books)</div>
-        <div><strong>Structure per Question</strong>Sections A–D (Hadith, Eng Explanation, Urdu Exam Answer, Notes)</div>
-        <div><strong>Prepared Date</strong>December 22, 2026</div>
-      </div>
-    </header>
-
-    ${renderToc()}
-    ${bodyParts.join('\n')}
-    ${REVISION_HTML}
-
-    <footer class="footer">
-      Compiled exclusively from verified Sahih al-Bukhari narrations and available Urdu commentaries (تشریح) on
-      <a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a>.
-      Where a narration had no Urdu commentary on ReadHadith, that limitation is explicitly documented and never fabricated.
-    </footer>
-  </main>
-
-  <script>
+function buildNavScript() {
+  return `<script>
     let activePanelId = null;
     function closeMobileMenu() {
       const m = document.getElementById('topbar-collapsible');
@@ -536,32 +442,282 @@ const fullHtml = `<!DOCTYPE html>
       applyThemeButtons(dark);
       try { localStorage.setItem('bukhari-theme', dark ? 'dark' : 'light'); } catch (e) {}
     }
-    (function initTheme() {
+    function setMode(mode) {
+      document.body.classList.remove('mode-urdu', 'mode-english');
+      ['btn-all', 'btn-ur', 'btn-en'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.remove('active');
+      });
+      if (mode === 'urdu') {
+        document.body.classList.add('mode-urdu');
+        const el = document.getElementById('btn-ur'); if (el) el.classList.add('active');
+      } else if (mode === 'english') {
+        document.body.classList.add('mode-english');
+        const el = document.getElementById('btn-en'); if (el) el.classList.add('active');
+      } else {
+        mode = 'all';
+        const el = document.getElementById('btn-all'); if (el) el.classList.add('active');
+      }
+      try { localStorage.setItem('bukhari-mode', mode); } catch (e) {}
+    }
+    (function initPrefs() {
       try {
         if (localStorage.getItem('bukhari-theme') === 'dark') {
           document.body.classList.add('dark-mode');
           applyThemeButtons(true);
         }
+        const savedMode = localStorage.getItem('bukhari-mode');
+        if (savedMode === 'urdu' || savedMode === 'english') setMode(savedMode);
       } catch (e) {}
     })();
-    function setMode(mode) {
-      document.body.classList.remove('mode-urdu', 'mode-english');
-      ['btn-all', 'btn-ur', 'btn-en'].forEach(id => document.getElementById(id).classList.remove('active'));
-      if (mode === 'urdu') {
-        document.body.classList.add('mode-urdu');
-        document.getElementById('btn-ur').classList.add('active');
-      } else if (mode === 'english') {
-        document.body.classList.add('mode-english');
-        document.getElementById('btn-en').classList.add('active');
-      } else {
-        document.getElementById('btn-all').classList.add('active');
-      }
-    }
-  </script>
+  </script>`;
+}
+
+function buildTopbar({ activePage, multiPage }) {
+  const homeHref = multiPage ? 'index.html' : '#toc';
+  const homeLabel = multiPage ? 'Home' : 'TOC';
+  const homeCls = activePage === 'home' ? ' class="current-page"' : '';
+
+  const kitabNavButtons = BOOKS.map(([bookId, , bookEn, qs]) => {
+    const shortName = bookEn.split('—')[0].replace(/^Kitab\s+(al-|ul-)?/i, '').trim();
+    const curCls = activePage === bookId ? ' current-page' : '';
+    return `<button class="btn-kitab${curCls}" data-panel="panel-${bookId}" onclick="togglePanel('panel-${bookId}')" aria-expanded="false">${esc(shortName)} (${qs.length}) ▾</button>`;
+  }).join('\n        ');
+
+  const revCurCls = activePage === 'revision' ? ' current-page' : '';
+
+  const kitabPanels = BOOKS.map(([bookId, bookUr, bookEn, qs]) => {
+    const base = multiPage ? `${bookId}.html` : '';
+    const rows = qs.map(q => {
+      const refBadge = q.ref_label ? `<span class="kitab-q-ref">${esc(q.ref_label)}</span>` : '';
+      return `<li><a class="kitab-q-item" href="${base}#${q.id}" onclick="closePanels()">
+        <span class="kitab-q-num">Q${q.q_num}</span>
+        ${refBadge}
+        <span class="kitab-q-ur" dir="rtl" lang="ur">${q.q_num}. ${formatQuestionHtml(q.original_q)}</span>
+      </a></li>`;
+    }).join('\n        ');
+    const jumpHref = multiPage ? `${bookId}.html` : `#${bookId}`;
+    return `<div class="kitab-panel" id="panel-${bookId}">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="${jumpHref}" onclick="closePanels()">${multiPage ? 'Open ' : 'Jump to '}${esc(bookEn)} ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">${bookUr}</span>
+      </div>
+      <ul class="kitab-q-list">
+        ${rows}
+      </ul>
+    </div>`;
+  }).join('\n      ');
+
+  const revBase = multiPage ? 'revision.html' : '';
+  const revisionPanel = `<div class="kitab-panel" id="panel-revision">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="${revBase}${multiPage ? '' : '#final-revision'}" onclick="closePanels()">${multiPage ? 'Open ' : 'Jump to '}Final Revision Section ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">آخری امتحانی دہرائی</span>
+      </div>
+      <div class="kitab-rev-grid">
+        <a class="kitab-rev-link" href="${revBase}#rev-quick" onclick="closePanels()">1. Last-Minute Revision Sheet</a>
+        <a class="kitab-rev-link" href="${revBase}#rev-terms" onclick="closePanels()">2. Important Terminology</a>
+        <a class="kitab-rev-link" href="${revBase}#rev-index" onclick="closePanels()">3. Hadith Reference Index (Collapsible)</a>
+      </div>
+    </div>`;
+
+  return `<div class="sticky-header-wrap" id="sticky-header-wrap">
+    <div class="topbar">
+      <div class="topbar-mobile-row">
+        <a class="topbar-brand" href="${homeHref}" style="padding:0;background:none;">Sahih al-Bukhari</a>
+        <div class="mobile-controls">
+          <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
+          <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
+        </div>
+      </div>
+      <div class="topbar-collapsible" id="topbar-collapsible">
+        <div class="topbar-left">
+          <a href="${homeHref}"${homeCls} onclick="closePanels();closeMobileMenu()">${homeLabel}</a>
+          ${kitabNavButtons}
+          <button class="btn-kitab${revCurCls}" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
+          <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
+          <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
+          <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
+          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+        </div>
+      </div>
+    </div>
+    <nav class="q-drawer" id="q-drawer" aria-label="Questions by Kitab">
+      ${kitabPanels}
+      ${revisionPanel}
+    </nav>
+  </div>`;
+}
+
+function buildFooter() {
+  return `<footer class="footer">
+      Compiled exclusively from verified Sahih al-Bukhari narrations and available Urdu commentaries (تشریح) on
+      <a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a>.
+      Where a narration had no Urdu commentary on ReadHadith, that limitation is explicitly documented and never fabricated.
+    </footer>`;
+}
+
+function buildHtmlPage({ title, activePage, multiPage, inlineCss, mainHtml }) {
+  const styleTag = inlineCss
+    ? `<style>${css}</style>`
+    : `<link rel="stylesheet" href="styles.css">`;
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${esc(title)}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Scheherazade+New:wght@400;500;600;700&display=swap" rel="stylesheet">
+  ${styleTag}
+</head>
+<body>
+  ${buildTopbar({ activePage, multiPage })}
+  <main class="container">
+    ${mainHtml}
+    ${buildFooter()}
+  </main>
+  ${buildNavScript()}
 </body>
 </html>`;
+}
 
-fs.writeFileSync(OUT_FILE, fullHtml, 'utf8');
-fs.writeFileSync(INDEX_FILE, fullHtml, 'utf8');
-const readhadithLinks = (fullHtml.match(/https:\/\/readhadith\.app\/hadith\/bukhari-\d+/g) || []);
-console.log(`SUCCESS: Built ${OUT_FILE} and ${INDEX_FILE} (${fullHtml.length.toLocaleString()} chars, ${totalQ} questions, ${BOOKS.length} books, ${new Set(readhadithLinks).size} unique ReadHadith URLs)`);
+function buildHomeQuickBar() {
+  const cards = BOOKS.map(([bookId, bookUr, bookEn, qs]) => {
+    const shortEn = bookEn.split('—')[0].trim();
+    const subEn = (bookEn.split('—')[1] || '').trim();
+    return `<a class="home-book-card" href="${bookId}.html">
+      <span class="home-book-card-ur" dir="rtl" lang="ur">${bookUr}</span>
+      <span class="home-book-card-en">${esc(shortEn)}</span>
+      <span class="home-book-card-meta">${esc(subEn)} • ${qs.length} Qs</span>
+    </a>`;
+  }).join('\n      ');
+
+  const revCard = `<a class="home-book-card home-rev-card" href="revision.html">
+      <span class="home-book-card-ur" dir="rtl" lang="ur">آخری امتحانی دہرائی</span>
+      <span class="home-book-card-en">Final Revision</span>
+      <span class="home-book-card-meta">Quick List, Terms &amp; Index</span>
+    </a>`;
+
+  return `<section class="home-quick-bar" aria-label="Browse by Kitab">
+      ${cards}
+      ${revCard}
+    </section>`;
+}
+
+// ---------------------------------------------------------------------------
+// Write Shared Stylesheet + Multi-Page Site
+// ---------------------------------------------------------------------------
+fs.writeFileSync(path.join(ROOT, 'styles.css'), css, 'utf8');
+
+const coverHtml = `<header class="cover">
+      <div class="cover-kicker">Jamia-Level Hadith Examination Preparation</div>
+      <h1>Sahih al-Bukhari — Hadith Examination Preparation</h1>
+      <p class="cover-subtitle-ur" dir="rtl" lang="ur">صحیح البخاری — ${BOOKS.map(b => b[1]).join('، ')} (مکمل تحقیقی و امتحانی مطالعہ)</p>
+      <div class="cover-meta">
+        <div><strong>Primary Source</strong><a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a> (Sahih al-Bukhari only)</div>
+        <div><strong>Total Questions</strong>${totalQ} Examination Questions (${BOOKS.length} Books)</div>
+        <div><strong>Structure per Question</strong>Sections A–D (Hadith, Eng Explanation, Urdu Exam Answer, Notes)</div>
+        <div><strong>Prepared Date</strong>December 22, 2026</div>
+      </div>
+    </header>`;
+
+// 1. Home page (index.html)
+const homeHtml = buildHtmlPage({
+  title: 'Sahih al-Bukhari - Hadith Examination Preparation',
+  activePage: 'home',
+  multiPage: true,
+  inlineCss: false,
+  mainHtml: `${coverHtml}\n    ${buildHomeQuickBar()}\n    ${renderToc({ multiPage: true })}`
+});
+fs.writeFileSync(INDEX_FILE, homeHtml, 'utf8');
+
+// 2. One separate page per Kitab
+const generatedPages = ['index.html'];
+let uniqueUrls = new Set();
+
+BOOKS.forEach(([bookId, bookUr, bookEn, qs], idx) => {
+  const shortEn = bookEn.split('—')[0].trim();
+  const prev = idx > 0 ? BOOKS[idx - 1] : null;
+  const next = idx < BOOKS.length - 1 ? BOOKS[idx + 1] : null;
+  const prevLink = prev
+    ? `<a href="${prev[0]}.html">← ${esc(prev[2].split('—')[0].trim())}</a>`
+    : `<a class="page-nav-home" href="index.html">← All Questions (Home)</a>`;
+  const nextLink = next
+    ? `<a href="${next[0]}.html">${esc(next[2].split('—')[0].trim())} →</a>`
+    : `<a href="revision.html">Final Revision →</a>`;
+
+  const bookQuestionsHtml = qs.map(q => renderQuestion(q)).join('\n');
+  for (const m of (bookQuestionsHtml.match(/https:\/\/readhadith\.app\/hadith\/bukhari-\d+/g) || [])) {
+    uniqueUrls.add(m);
+  }
+
+  const pageMain = `<div class="book-divider book-page-divider" id="${bookId}">
+      <div>
+        <div class="book-divider-en">${bookEn}</div>
+        <div class="book-divider-meta">${qs.length} Examination Questions • Sahih al-Bukhari</div>
+      </div>
+      <div class="book-divider-ar" dir="rtl" lang="ar">${bookUr}</div>
+    </div>
+    ${bookQuestionsHtml}
+    <nav class="page-nav" aria-label="Book navigation">
+      ${prevLink}
+      <a class="page-nav-home" href="index.html">⌂ Home (All ${totalQ} Questions)</a>
+      ${nextLink}
+    </nav>`;
+
+  const filename = `${bookId}.html`;
+  const pageHtml = buildHtmlPage({
+    title: `${shortEn} — Sahih al-Bukhari Exam Prep`,
+    activePage: bookId,
+    multiPage: true,
+    inlineCss: false,
+    mainHtml: pageMain
+  });
+  fs.writeFileSync(path.join(ROOT, filename), pageHtml, 'utf8');
+  generatedPages.push(filename);
+});
+
+// 3. Revision page (revision.html)
+const lastBook = BOOKS[BOOKS.length - 1];
+const revMain = `${rewriteRevisionLinks(REVISION_HTML)}
+    <nav class="page-nav" aria-label="Revision navigation">
+      <a href="${lastBook[0]}.html">← ${esc(lastBook[2].split('—')[0].trim())}</a>
+      <a class="page-nav-home" href="index.html">⌂ Home (All ${totalQ} Questions)</a>
+      <a href="Sahih-al-Bukhari-Exam-Preparation.html">Full Combined Printable Copy ↗</a>
+    </nav>`;
+
+const revPageHtml = buildHtmlPage({
+  title: 'Final Revision — Sahih al-Bukhari Exam Prep',
+  activePage: 'revision',
+  multiPage: true,
+  inlineCss: false,
+  mainHtml: revMain
+});
+fs.writeFileSync(path.join(ROOT, 'revision.html'), revPageHtml, 'utf8');
+generatedPages.push('revision.html');
+
+// 4. Combined single-file printable archive (Sahih-al-Bukhari-Exam-Preparation.html)
+const combinedBodyParts = [];
+for (const [bookId, bookUr, bookEn, qs] of BOOKS) {
+  combinedBodyParts.push(`<div class="book-divider" id="${bookId}">
+    <div class="book-divider-ar" dir="rtl" lang="ar">${bookUr}</div>
+    <div class="book-divider-en">${bookEn}</div>
+  </div>`);
+  for (const q of qs) combinedBodyParts.push(renderQuestion(q));
+}
+const combinedHtml = buildHtmlPage({
+  title: 'Sahih al-Bukhari - Hadith Examination Preparation',
+  activePage: 'home',
+  multiPage: false,
+  inlineCss: true,
+  mainHtml: `${coverHtml}\n    ${renderToc({ multiPage: false })}\n    ${combinedBodyParts.join('\n')}\n    ${REVISION_HTML}`
+});
+fs.writeFileSync(OUT_FILE, combinedHtml, 'utf8');
+
+console.log(`SUCCESS: Built ${generatedPages.length} pages (${generatedPages.join(', ')}) + styles.css + combined archive (${totalQ} questions, ${BOOKS.length} books, ${uniqueUrls.size} unique ReadHadith URLs)`);

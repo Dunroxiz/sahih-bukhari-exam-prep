@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitab al-Ashriba — Sahih al-Bukhari Exam Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Scheherazade+New:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sticky-header-wrap" id="sticky-header-wrap">
+    <div class="topbar">
+      <div class="topbar-mobile-row">
+        <a class="topbar-brand" href="index.html" style="padding:0;background:none;">Sahih al-Bukhari</a>
+        <div class="mobile-controls">
+          <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
+          <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
+        </div>
+      </div>
+      <div class="topbar-collapsible" id="topbar-collapsible">
+        <div class="topbar-left">
+          <a href="index.html" onclick="closePanels();closeMobileMenu()">Home</a>
+          <button class="btn-kitab" data-panel="panel-kitab-al-adahi" onclick="togglePanel('panel-kitab-al-adahi')" aria-expanded="false">Adahi (4) ▾</button>
+        <button class="btn-kitab current-page" data-panel="panel-kitab-al-ashriba" onclick="togglePanel('panel-kitab-al-ashriba')" aria-expanded="false">Ashriba (8) ▾</button>
+        <button class="btn-kitab" data-panel="panel-kitab-al-marda" onclick="togglePanel('panel-kitab-al-marda')" aria-expanded="false">Marda (4) ▾</button>
+        <button class="btn-kitab" data-panel="panel-kitab-al-tibb" onclick="togglePanel('panel-kitab-al-tibb')" aria-expanded="false">Tibb (9) ▾</button>
+        <button class="btn-kitab" data-panel="panel-kitab-al-libas" onclick="togglePanel('panel-kitab-al-libas')" aria-expanded="false">Libas (11) ▾</button>
+        <button class="btn-kitab" data-panel="panel-kitab-al-adab" onclick="togglePanel('panel-kitab-al-adab')" aria-expanded="false">Adab (19) ▾</button>
+        <button class="btn-kitab" data-panel="panel-kitab-al-istidhan" onclick="togglePanel('panel-kitab-al-istidhan')" aria-expanded="false">Isti'dhan (5) ▾</button>
+          <button class="btn-kitab" data-panel="panel-revision" onclick="togglePanel('panel-revision')" aria-expanded="false">Revision ▾</button>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn active" id="btn-all" onclick="setMode('all')">All</button>
+          <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
+          <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
+          <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
+          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+        </div>
+      </div>
+    </div>
+    <nav class="q-drawer" id="q-drawer" aria-label="Questions by Kitab">
+      <div class="kitab-panel" id="panel-kitab-al-adahi">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-adahi.html" onclick="closePanels()">Open Kitab al-Adahi — Book of Sacrifices ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب الاضاحی</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-adahi.html#adahi-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5545</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. اضاحی کا کیا مطلب ہے اور اس کی کیا حکمت ہے، نیز عید کے دن کب قربانی کی جاتی ہے؟ (5545)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adahi.html#adahi-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. اسلام میں کون سی تین قسم کی مساجد ہیں؟</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adahi.html#adahi-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5548</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا اسلام میں جائز ہے کہ کسی دوسرے کی طرف سے قربانی کریں؟ دلیل دیں۔ (5548)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adahi.html#adahi-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5570</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. کب تک قربانی کا گوشت کھایا جا سکتا ہے اور اس کی کیا حکمت ہے؟ (5570)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-ashriba">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-ashriba.html" onclick="closePanels()">Open Kitab al-Ashriba — Book of Drinks ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب الاشربہ</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5577</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. تین اشراط الساعہ (قیامت کی نشانیاں) بیان کریں۔ (5577)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5578</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا شرابی یا زانی مومن ہوتا ہے؟ تشریح کریں۔ (5578)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5585</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا ہر شراب حرام ہے؟ واضح کریں اور حدیث بیان کریں۔ (5585)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5593</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. رسول اللہ صلی اللہ علیہ وسلم نے بعض برتنوں کو کیوں منع فرمایا؟ (5593)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-5" onclick="closePanels()">
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5616</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا کھڑے ہو کر پانی پینا جائز ہے؟ دلیل دیں۔ نیز سنت نبوی کی تعریف پر نوٹ لکھیں۔ (5616)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-6" onclick="closePanels()">
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5620</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"فَقَالَ الْغُلَامُ وَاللَّهِ يَا رَسُولَ اللَّهِ لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا"</span> کیا واقعہ ہے؟ (5620)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-7" onclick="closePanels()">
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">5631</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. رسول اللہ صلی اللہ علیہ وسلم پانی پیتے وقت کتنی بار سانس لیتے تھے؟ (5631)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-ashriba.html#ashriba-8" onclick="closePanels()">
+        <span class="kitab-q-num">Q8</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ ﷺ فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا"</span> کس بارے میں بات ہو رہی ہے؟ تبرکات رکھنے کی اسلام میں کیا حقیقت ہے؟</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-marda">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-marda.html" onclick="closePanels()">Open Kitab al-Marda — Book of Patients ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب المرضیٰ</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-marda.html#marda-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"مَا مِنْ مُصِيبَةٍ تُصِيبُ الْمُسْلِمَ إِلَّا كَفَّرَ اللَّهُ بِهَا عَنْهُ، حَتَّى الشَّوْكَةِ يُشَاكُهَا"</span> تشریح کریں۔</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-marda.html#marda-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5653</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا ابْتَلَيْتُ عَبْدِي بِحَبِيبَتَيْهِ"</span> دو پیاری چیزوں سے کیا مراد ہے؟ اور ان کے بدلے میں کیا ہے؟ (5653)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-marda.html#marda-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5662, 5675</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. عیادت کے وقت رسول اللہ صلی اللہ علیہ وسلم کیا دعا فرماتے تھے؟ کوئی ایک لکھیں۔ (5662, 5675)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-marda.html#marda-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5671</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. کیا مومن کو مصیبت کی وجہ سے موت کی تمنا کرنے کی اجازت ہے؟ اس کی بجائے اسے کیا دعا کرنی چاہیے؟ (5671)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-tibb">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-tibb.html" onclick="closePanels()">Open Kitab al-Tibb — Book of Medicine ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب الطب</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5723</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ"</span> کیا مطلب ہے؟ (5723)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5734</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا طاعون خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> کی طرف سے عذاب ہے یا طاعون سے مرنے والا شہید ہے؟ واضح کریں۔ (5734)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5740</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"الْعَيْنُ حَقٌّ"</span> نظر بد کیا ہوتی ہے؟ (5740)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5736, 5748</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. رقیہ کیا ہوتا ہے اور اس کے کیا اثرات ہوتے ہیں؟ نیز رسول اللہ صلی اللہ علیہ وسلم رات سونے سے پہلے کیا رقیہ کرتے تھے؟ (5736, 5748)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-5" onclick="closePanels()">
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5747</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"الرُّؤْيَا مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ"</span> کیا مطلب ہے؟ اگر برا خواب دیکھیں تو کیا کرنا چاہیے؟ (5747)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-6" onclick="closePanels()">
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5753</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"الشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ، وَالدَّارِ، وَالدَّابَّةِ"</span> اس حدیث سے کیا غلط مطلب نکالا جاتا ہے اور اس کا کیا رد ہے؟ (5753)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-7" onclick="closePanels()">
+        <span class="kitab-q-num">Q7</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا طب نبوی کوئی چیز ہے؟ واضح کریں۔</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-8" onclick="closePanels()">
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">5767</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"إِنَّ مِنَ الْبَيَانِ لَسِحْرًا"</span> کیا مطلب ہے؟ (5767)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-tibb.html#tibb-9" onclick="closePanels()">
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">5782</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. اگر کسی برتن میں مکھی گر جاتی ہے تو کیا کرنا چاہیے؟ (5782)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-libas">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-libas.html" onclick="closePanels()">Open Kitab al-Libas — Book of Dress ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب اللباس</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5783</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. کیا لمبے کپڑے پہننا تکبر کی علامت ہے؟ وضاحت کریں۔ (5783)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5796</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. آیت <span class="inline-ar" dir="rtl" lang="ar">"وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا"</span> (9:84) کس کے بارے میں نازل ہوئی؟ تفصیل سے لکھیں۔ (5796)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5801</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"لَا يَنْبَغِي هَذَا لِلْمُتَّقِينَ"</span> کیا واقعہ ہے؟ (5801)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5810</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"وَاللَّهِ مَا سَأَلْتُهَا إِلَّا لِتَكُونَ كَفَنِي يَوْمَ أَمُوتُ"</span> کیا واقعہ ہے؟ کیا سبق ہے؟ (5810)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-5" onclick="closePanels()">
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5811</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"سَبَقَكَ عُكَّاشَةُ"</span> کیا واقعہ ہے؟ کیا نتیجہ ہے؟ (5811)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-6" onclick="closePanels()">
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5827</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"وَإِنْ زَنَى وَإِنْ سَرَقَ"</span> کیا واقعہ ہے؟ نیز اللہ کی وسیع رحمت اور مغفرت پر نوٹ لکھیں۔ (5827)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-7" onclick="closePanels()">
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">5839</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا مرد ریشم پہن سکتے ہیں؟ نیز کوئی استثنا ہے؟ نوٹ لکھیں۔ (5839)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-8" onclick="closePanels()">
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">5844</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ يُوقِظُ صَوَاحِبَ الْحُجُرَاتِ"</span> کیا واقعہ ہے؟ (5844)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-9" onclick="closePanels()">
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">5854</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ النَّبِيُّ ﷺ يُحِبُّ التَّيَمُّنَ فِي طُهُورِهِ وَتَرَجُّلِهِ وَتَنَعُّلِهِ"</span> کیا مطلب ہے؟ (5854)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-10" onclick="closePanels()">
+        <span class="kitab-q-num">Q10</span>
+        <span class="kitab-q-ref">5872</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">10. رسول اللہ صلی اللہ علیہ وسلم نے انگوٹھی کیوں بنوائی؟ اس میں کیا سبق ہے؟ (5872)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-libas.html#libas-11" onclick="closePanels()">
+        <span class="kitab-q-num">Q11</span>
+        <span class="kitab-q-ref">5891</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">11. <span class="inline-ar" dir="rtl" lang="ar">"الْفِطْرَةُ خَمْسٌ"</span> کیا چیزیں ہیں؟ (5891)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-adab">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-adab.html" onclick="closePanels()">Open Kitab al-Adab — Book of Good Manners ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب الادب</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5970</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"أَيُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ"</span> کیا واقعہ ہے اور کون سے اعمال ہیں؟ (5970)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5973</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ"</span> ایک شخص اپنے والدین کو کیسے گالیاں دیتا ہے؟ (5973)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5975</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> نے کون سی تین چیزیں حرام قرار دی ہیں نیز کون سی تین چیزوں کو ناپسند فرمایا ہے؟ (5975)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5997</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ لَا يَرْحَمُ لَا يُرْحَمُ"</span> کیا واقعہ ہے اور کیوں فرمایا؟ (5997)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-5" onclick="closePanels()">
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">6009</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا جانور سے نیک سلوک کرنے کا بھی کوئی اجر ہے؟ (6009)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-6" onclick="closePanels()">
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">6039</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ فِي مِهْنَةِ أَهْلِهِ"</span> پوری حدیث کیا ہے اور اس سے کیا سبق ملتا ہے؟ (6039)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-7" onclick="closePanels()">
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">6051</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. <span class="inline-ar" dir="rtl" lang="ar">"ذُو الْيَدَيْنِ"</span> کون تھے، پورا واقعہ لکھیں اور تشریح کریں۔ (6051)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-8" onclick="closePanels()">
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">6054</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"شَرَّ النَّاسِ"</span> کون ہے اور کیوں؟ (6054)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-9" onclick="closePanels()">
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">6058</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. آپ نے ذوالوجہین (two-faced) کے بارے میں کیا فرمایا ہے اور کیوں؟ (6058)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-10" onclick="closePanels()">
+        <span class="kitab-q-num">Q10</span>
+        <span class="kitab-q-ref">6061</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">10. تعریف کے متعلق کیا ارشاد ہے؟ تعریف کرنے کا کیا طریقہ ہے؟ (6061)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-11" onclick="closePanels()">
+        <span class="kitab-q-num">Q11</span>
+        <span class="kitab-q-ref">6077</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">11. ایک مسلمان اپنے بھائی سے کتنی دیر کے لیے ناراض رہ سکتا ہے، اس کی کیا حکمت ہے؟ (6077)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-12" onclick="closePanels()">
+        <span class="kitab-q-num">Q12</span>
+        <span class="kitab-q-ref">6069</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">12. رسول کریم ﷺ نے <span class="inline-ar" dir="rtl" lang="ar">الْمُجَاهِرِينَ</span> کے بارے میں کیا فرمایا ہے؟ (6069)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-13" onclick="closePanels()">
+        <span class="kitab-q-num">Q13</span>
+        <span class="kitab-q-ref">6090</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">13. <span class="inline-ar" dir="rtl" lang="ar">"اللَّهُمَّ ثَبِّتْهُ وَاجْعَلْهُ هَادِيًا مَهْدِيًّا"</span> کیا واقعہ ہے اور اس سے کیا ثابت ہوتا ہے؟ (6090)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-14" onclick="closePanels()">
+        <span class="kitab-q-num">Q14</span>
+        <span class="kitab-q-ref">6115</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">14. رسول کریم ﷺ نے غصہ کو کم کرنے کا کیا طریقہ سکھایا ہے؟ (6115)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-15" onclick="closePanels()">
+        <span class="kitab-q-num">Q15</span>
+        <span class="kitab-q-ref">6133</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">15. <span class="inline-ar" dir="rtl" lang="ar">"لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ"</span> ترجمہ اور تشریح کریں۔ (6133)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-16" onclick="closePanels()">
+        <span class="kitab-q-num">Q16</span>
+        <span class="kitab-q-ref">6135</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">16. مہمان کے کیا حقوق ہیں؟ کیا زبردستی مہمان نوازی کرائی جا سکتی ہے؟ (6135)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-17" onclick="closePanels()">
+        <span class="kitab-q-num">Q17</span>
+        <span class="kitab-q-ref">6201</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">17. کیا حضرت عائشہ رضی اللہ عنہا نے حضرت جبرائیل علیہ السلام کو دیکھا تھا؟ (6201)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-18" onclick="closePanels()">
+        <span class="kitab-q-num">Q18</span>
+        <span class="kitab-q-ref">6204</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">18. ابو تراب کون تھے؟ اس سے ہمیں کیا پتا چلتا ہے؟ (6204)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-adab.html#adab-19" onclick="closePanels()">
+        <span class="kitab-q-num">Q19</span>
+        <span class="kitab-q-ref">6216</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">19. <span class="inline-ar" dir="rtl" lang="ar">"افْتَحْ وَبَشِّرْهُ بِالْجَنَّةِ، عَلَى بَلْوَى تُصِيبُهُ"</span> کس کے بارے میں ہے اور کیا واقعہ ہے؟ (6216)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-kitab-al-istidhan">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="kitab-al-istidhan.html" onclick="closePanels()">Open Kitab al-Isti'dhan — Book of Asking Permission ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">کتاب الاستئذان</span>
+      </div>
+      <ul class="kitab-q-list">
+        <li><a class="kitab-q-item" href="kitab-al-istidhan.html#istidhan-1" onclick="closePanels()">
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">6239</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"لَا تَدْخُلُوا بُيُوتَ النَّبِيِّ"</span> والی آیت کب نازل ہوئی اور کیا واقعہ ہے؟ (6239)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-istidhan.html#istidhan-2" onclick="closePanels()">
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">6241</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"لَطَعَنْتُ بِهِ فِي عَيْنِكَ"</span> کون سا واقعہ ہے اور اس سے کیا پتا چلتا ہے؟ (6241)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-istidhan.html#istidhan-3" onclick="closePanels()">
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">6245</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلَاثًا فَلَمْ يُؤْذَنْ لَهُ، فَلْيَرْجِعْ"</span> کا ترجمہ کریں اور حکمت تحریر کریں۔ (6245)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-istidhan.html#istidhan-4" onclick="closePanels()">
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">6250</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"أَنَا أَنَا"</span> <span class="inline-ar" dir="rtl" lang="ar">كَأَنَّهُ كَرِهَهَا</span> اس حدیث سے ہمیں کیا پتا چلتا ہے؟ (6250)</span>
+      </a></li>
+        <li><a class="kitab-q-item" href="kitab-al-istidhan.html#istidhan-5" onclick="closePanels()">
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">6263/6264</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. مصافحہ اور معانقہ کرنے کے متعلق احادیث سے کیا ثابت ہے؟ (6263/6264)</span>
+      </a></li>
+      </ul>
+    </div>
+      <div class="kitab-panel" id="panel-revision">
+      <div class="kitab-panel-head">
+        <a class="kitab-panel-title" href="revision.html" onclick="closePanels()">Open Final Revision Section ↗</a>
+        <span class="kitab-panel-title-ur" dir="rtl" lang="ur">آخری امتحانی دہرائی</span>
+      </div>
+      <div class="kitab-rev-grid">
+        <a class="kitab-rev-link" href="revision.html#rev-quick" onclick="closePanels()">1. Last-Minute Revision Sheet</a>
+        <a class="kitab-rev-link" href="revision.html#rev-terms" onclick="closePanels()">2. Important Terminology</a>
+        <a class="kitab-rev-link" href="revision.html#rev-index" onclick="closePanels()">3. Hadith Reference Index (Collapsible)</a>
+      </div>
+    </div>
+    </nav>
+  </div>
+  <main class="container">
+    <div class="book-divider book-page-divider" id="kitab-al-ashriba">
+      <div>
+        <div class="book-divider-en">Kitab al-Ashriba — Book of Drinks</div>
+        <div class="book-divider-meta">8 Examination Questions • Sahih al-Bukhari</div>
+      </div>
+      <div class="book-divider-ar" dir="rtl" lang="ar">کتاب الاشربہ</div>
+    </div>
+    
+  <article class="question-block" id="ashriba-1">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 1</span>
+        <span class="q-ref-tag">(5577)</span>
+        <span class="pill pill-green">تشریح verified</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">1. تین اشراط الساعہ (قیامت کی نشانیاں) بیان کریں۔ (5577)</h3>
+      <div class="q-title-en">State three signs of the Hour (Ashrāṭ al-Sāʿah). (5577)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5577</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5577" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5577 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۱ : وَقَوْلُ اللَّهِ تَعَالَى: إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالأَنْصَابُ وَالأَزْلاَمُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ</span><br><span class="meta-en">1. Intoxicants, gambling, Al-Ansab and Al-Azlam are an abomination of Shaitan's handiwork...</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۱, حدیث نمبر ۵۵۷۷, جلد نمبر 13 صفحہ نمبر ۵۲۷</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ حَدَّثَنَا هِشَامٌ حَدَّثَنَا قَتَادَةُ عَنْ أَنَسٍ ـ رضى الله عنه ـ قَالَ سَمِعْتُ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم حَدِيثًا لاَ يُحَدِّثُكُمْ بِهِ غَيْرِي قَالَ مِنْ أَشْرَاطِ السَّاعَةِ أَنْ يَظْهَرَ الْجَهْلُ وَيَقِلَّ الْعِلْمُ وَيَظْهَرَ الزِّنَا وَتُشْرَبَ الْخَمْرُ وَيَقِلَّ الرِّجَالُ وَيَكْثُرَ النِّسَاءُ حَتَّى يَكُونَ لِخَمْسِينَ امْرَأَةً قَيِّمُهُنَّ رَجُلٌ وَاحِدٌ .</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">مسلم بن ابراہیم نے ہمیں بتایا کہ ہشام (دستوائی) نے ہم سے بیان کیا کہ قتادہ نے ہمیں بتایا۔ قتادہ نے حضرت انس رضی اللہ عنہ سے روایت کی۔ انہوں نے کہا: میں نے رسول اللہ ﷺ سے ایک بات سنی جو تمہیں میرے سوا کوئی نہیں بتائے گا۔ آپؐ نے فرمایا: اس گھڑی کی علامتوں میں سے یہ ہے کہ جہالت جابجا پھیل جائے گی اور علم کم ہو جائے گا اور زنا کھلم کھلا ہوگا اور شراب پی جائے گی۔ مرد کم ہو جائیں گے اور عورتیں زیادہ ہو جائیں گی یہاں تک کہ پچاس عورتوں کا ایک شخص ہی سرپرست ہوگا۔</div>
+    </div>
+    
+    <details class="sub-box comm-box">
+      <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) <span class="comm-ref">— صحیح البخاری، جلد نمبر ۱۳، صفحہ ۵۲۷</span></span></summary>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur"><p><strong><span class="inline-ar" dir="rtl" lang="ar">اِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْاَنْصَابُ وَالْاَزْلَامُ رِجْسٌ</span> …:</strong> شراب اور جوا اور بُت اور قرعہ اندازی کے تیر محض ناپاک (اور) شیطانی کام ہیں۔ اس لیے تم اِن (میں) سے (ہر اک سے) بچو۔</p>
+<p><strong><span class="inline-ar" dir="rtl" lang="ar">اَلْخَمْرُ اِسْمٌ لِکُلِّ مُسْکِر خَامِرِ الْعَقْلِ</span></strong> <span class="comm-ref">(أقرب الموارد-خمر)</span> خمر ہر ایک نشہ دینے والی چیز کو کہتے ہیں جو عقل کو ڈھانپ دیتی ہے۔ حضرت مصلح موعود رضی اللہ عنہ فرماتے ہیں:</p>
+<blockquote>’’ان آیات میں شراب کو قطعی طور پر منع کر دیا گیا ہے اور ایک مسلمان کے لئے اس چیز کا استعمال ہرگز جائز نہیں۔ میں بتا چکا ہوں کہ جس وقت یہ حکم اسلام نے دیا ہے اس وقت تک تمام مذاہب شراب کو نہ صرف یہ کہ برا نہیں قرار دیتے تھے بلکہ اس کے استعمال کو بالعموم اچھا سمجھتے تھے اور بعض مذاہب کی رسوم میں اس کا استعمال واجب تھا۔ ایسے موقعہ پر اسلام کا شراب کو منع فرمانا کوئی معمولی بات نہ تھی۔ دنیا اس حکم کی خوبی کو سمجھنے کے لیے ابھی تیار نہ تھی بلکہ اس زمانہ کی طب بھی شراب کو ایک نہایت ہی مقوی اور اعلیٰ درجہ کی شے قرار دیتی تھی اور اس کا پینا صحتِ جسمانی کے لئے نہایت مفید قرار دیا جاتا تھا۔ مگر باوجود ان سب باتوں کے اسلام نے شراب کو منع فرمایا اور قطعی طور پر اس کا استعمال ناجائز قرار دے دیا۔ اور یونہی بلا وجہ نہیں بلکہ دلائل کے ساتھ اور دلائل دیتے وقت بھی تعصب سے کام نہیں لیا بلکہ اس کے استعمال کو منع کرتے وقت یہ بھی اقرار کیا کہ اس میں فوائد بھی ہیں ممکن ہے بعض فلسفیوں نے اس کے استعمال کو بعض حالات میں ناپسند کیا ہو لیکن جس رنگ میں اسلام نے اس مسئلہ کو حل کیا ہے اور کسی نے نہیں کیا۔‘‘ <span class="comm-ref">(تفسیر کبیر، سورۃ البقرۃ، يَسْـَٔلُوْنَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ… جلد دوم صفحہ ۴۸۰)</span></blockquote>
+<p>حضرت مصلح موعود رضی اللہ عنہ مزید فرماتے ہیں:</p>
+<blockquote>’’جنگوں کے موقعہ پر وہ خصوصیت سے شراب کا زیادہ استعمال کیا کرتے تھے تاکہ وہ نتائج سے بے پرواہ ہو کر لڑیں اور عاقبت اندیشی کا خیال ان میں نہ رہے مگر ایسے ماحول میں رہنے کے باوجود انہوں نے خود پوچھا کہ یا رسول اللہ! شراب اور جُوئے کے متعلق اللہ تعالیٰ کا کیا حکم ہے۔ اس سے معلوم ہوتا ہے کہ باوجود اس کے کہ ابھی شراب اور جوئے کی حرمت نازل نہیں ہوئی تھی رسول کریم صلی اللہ علیہ وسلم کی صحبت میں رہنے کے بعد وہ محسوس کرتے تھے کہ یہ چیزیں قربِ الٰہی میں روک ہیں اور ان کے متعلق اللہ تعالیٰ کا کوئی واضح حکم نازل ہونا چاہیے۔ پس یہ سوال خود اپنی ذات میں صحابہ کرامؓ کی پاکیزگی، ان کی بلندی اخلاق اور ان کے اعلیٰ کردار کا ایک زبردست ثبوت ہے۔ شراب اور جُوا یہ دونوں چیزیں ایسی ہیں جن کے روکنے کے لئے دنیا میں بڑی بڑی کوششیں ہوتی رہی ہیں مگر اسلام کے سوا اور کوئی مذہب ان کو روک نہیں سکا۔ صرف اسلام ہی ہے جسے اس میدان میں نمایاں کامیابی حاصل ہوئی ہے۔‘‘ <span class="comm-ref">(تفسیر کبیر، سورۃ البقرۃ، جلد دوم صفحہ ۴۸۰)</span></blockquote>
+<p><strong><span class="inline-ar" dir="rtl" lang="ar">أُسْرِيَ بِهِ بِإِيْلِيَاءَ بِقَدَحَيْنِ مِنْ خَمْرٍ وَلَبَنٍ</span>:</strong> جس رات آپؐ کو اسراء کروایا گیا تو ایلیا میں لے جایا گیا۔ دو پیالے شراب اور دودھ کے لائے گئے۔ حضرت مصلح موعود رضی اللہ عنہ فرماتے ہیں:</p>
+<blockquote>’’جب رسول کریم صلی اللہ علیہ وسلم کے سامنے کشفی حالت میں پانی اور شراب اور دودھ کے پیالے پیش کئے گئے اور آپ نے صرف دودھ کا پیالہ لے لیا اور پانی اور شراب کا پیالہ ردّ کردیا۔ تو گو دودھ کے پیالہ کی یہ تعبیر تھی کہ آپ کی امت ہلاکت سے بچی رہے گی اور اسے الٰہی علوم سے ہمیشہ حصہ ملتا رہے گا مگر ہم تمثیلی طور پر یہ بھی کہہ سکتے ہیں کہ آپ کے جسم نے اس وقت پیاس محسوس کی۔ جس پر خدا تعالیٰ کی طرف سے آپ کو دودھ کا پیالہ دیا گیا اور اس کے پینے سے آپ کو اس قدر سیری ہوئی کہ آپ کی پیاس بالکل جاتی رہی۔ سارے جھگڑے صرف اس وجہ سے پیدا ہوتے ہیں کہ انسان ان باتوں کو جسمانیات کی طرف لے آتا ہے حالانکہ ان کا تعلق جسمانیات سے نہیں بلکہ روحانیات سے ہے۔ اگر انسان ہر بات کو روحانی نقطہ نگاہ سے دیکھے … تو خواہ اس سے بھی بڑھ کر عجیب و غریب حدیثیں آ جائیں وہ فوراً سمجھ لیتا ہے کہ وہاں کی روحانی کیفیات کا یہ ایک ظاہری نقشہ صرف ہمیں سمجھانے کے لئے کھینچا گیا ہے ورنہ ہر ظاہر ایک باطن بھی رکھتا ہے اور اصل چیز وہی باطن ہے جو خالص روحانی چیز ہے اور مادیات سے بہت بالا ہے۔‘‘ <span class="comm-ref">(تفسیر کبیر، سورۃ مریم زیر آیت يَوْمَ نَحْشُرُ الْمُتَّقِيْنَ… جلد پنجم صفحہ ۳۷۱، ۳۷۲)</span></blockquote>
+<p><strong><span class="inline-ar" dir="rtl" lang="ar">مِنْ أَشْرَاطِ السَّاعَةِ…</span>:</strong> حضرت مصلح موعود رضی اللہ عنہ فرماتے ہیں:</p>
+<blockquote>’’قیامت کی علامات میں سے یہ علامات ہیں کہ علم اُٹھ جائے گا اور جہالت قائم ہو جائے گی اور شراب پی جائے گی اور زنا علی الاعلان کیا جائے گا یعنی کنچنیوں کا طریق رائج ہو جائے گا اور لوگ اپنی زنا کاریوں کا مجالس میں فخر سے ذکر کریں گے۔ اِس حدیث میں قیامت سے مراد اسلام کا تنزّل ہے۔‘‘ <span class="comm-ref">(تفسیر کبیر، سورۃ التکویر جلد ۸ صفحہ ۱۹۳)</span></blockquote></div>
+    </details>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. Meaning of Important Arabic Terms</h5>
+<ul>
+  <li><strong><span class="inline-ar">أَشْرَاطُ السَّاعَةِ</span> (<em>ashrāṭ al-sāʿah</em>):</strong> Literally “conditions/portents/signs of the Hour.” In this narration, Hazrat Musleh Mauʿud (ra) in <em>Tafsir-e-Kabir</em> (Vol. 8, p. 193) explains that <em>al-sāʿah</em> here specifically refers to <strong>the era of Islam’s spiritual decline</strong> (<em>Islām kā tanazzul</em>).</li>
+  <li><strong><span class="inline-ar">يَظْهَرَ الْجَهْلُ</span>:</strong> Ignorance (especially religious and moral ignorance) becomes widespread and dominant.</li>
+  <li><strong><span class="inline-ar">قَيِّم</span> (<em>qayyim</em>):</strong> Guardian, caretaker, maintainer (<span class="inline-ar">لِخَمْسِينَ امْرَأَةً قَيِّمُهُنَّ رَجُلٌ وَاحِدٌ</span> — one man serves as caretaker for fifty women).</li>
+</ul>
+
+<h5>2. All Six Signs Mentioned in Bukhari #5577</h5>
+<p>Although the examiner asks for <strong>three</strong> signs, the complete narration by <strong>Hazrat Anas ibn Malik (ra)</strong> lists <strong>six interconnected signs</strong>—memorizing all six lets you pick any three cleanly and stand out with extra precision:</p>
+<ol>
+  <li><strong>Ignorance prevails</strong> (<span class="inline-ar">أَنْ يَظْهَرَ الْجَهْلُ</span>).</li>
+  <li><strong>Knowledge diminishes</strong> (<span class="inline-ar">وَيَقِلَّ الْعِلْمُ</span>) — referring primarily to authentic religious knowledge and God-consciousness.</li>
+  <li><strong>Adultery/fornication becomes open and widespread</strong> (<span class="inline-ar">وَيَظْهَرَ الزِّنَا</span>) — per the commentary, normalized openly and even boasted about in gatherings.</li>
+  <li><strong>Intoxicants/alcohol are drunk widely</strong> (<span class="inline-ar">وَتُشْرَبَ الْخَمْرُ</span>).</li>
+  <li><strong>Men become fewer</strong> (<span class="inline-ar">وَيَقِلَّ الرِّجَالُ</span>) — due to wars, moral decay, or demographic shifts.</li>
+  <li><strong>Women become numerous</strong> (<span class="inline-ar">وَيَكْثُرَ النِّسَاءُ</span>), to the extent that one man becomes the caretaker of fifty women.</li>
+</ol>
+
+<h5>3. Why Imam al-Bukhari Placed This in Kitab al-Ashriba</h5>
+<p>He placed it under Bab 1—headed by Surah al-Ma’idah 5:90 forbidding intoxicants (<span class="inline-ar">الْخَمْر</span>)—because widespread consumption of alcohol (<span class="inline-ar">وَتُشْرَبَ الْخَمْرُ</span>) is both a major sin and one of the clearest moral indicators of societal decline. The commentary also highlights why Islam uniquely succeeded in eradicating alcohol where other religions and even ancient medicine endorsed it, citing Surah al-Baqarah 2:219 and the companion’s own moral sensitivity.</p>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>اشراطِ ساعت کا مفہوم:</strong> لفظ <span class="inline-ar">أَشْرَاطُ السَّاعَةِ</span> سے مراد قیامت کی نشانیاں اور علامات ہیں۔ صحیح بخاری (۵۵۷۷) کی اردو تشریح میں حضرت مصلح موعود رضی اللہ عنہ (تفسیر کبیر، سورۃ التکویر، جلد ۸، صفحہ ۱۹۳) کے حوالے سے واضح کیا گیا ہے کہ اس حدیث میں <strong>قیامت سے مراد اسلام کا دورِ تنزّل</strong> ہے، یعنی جب روحانی زوال کا زمانہ آئے گا تو یہ اخلاقی اور معاشرتی خرابیاں عام ہو جائیں گی۔</p>
+
+<p><strong>صحیح بخاری (۵۵۷۷) میں بیان کردہ علامات:</strong> حضرت انس بن مالک رضی اللہ عنہ روایت کرتے ہیں کہ میں نے رسول اللہ صلی اللہ علیہ وسلم سے ایک ایسی حدیث سنی جو تمہیں میرے سوا کوئی نہیں بتائے گا۔ آپؐ نے فرمایا:</p>
+<blockquote><span class="inline-ar">مِنْ أَشْرَاطِ السَّاعَةِ أَنْ يَظْهَرَ الْجَهْلُ وَيَقِلَّ الْعِلْمُ وَيَظْهَرَ الزِّنَا وَتُشْرَبَ الْخَمْرُ وَيَقِلَّ الرِّجَالُ وَيَكْثُرَ النِّسَاءُ حَتَّى يَكُونَ لِخَمْسِينَ امْرَأَةً قَيِّمُهُنَّ رَجُلٌ وَاحِدٌ</span></blockquote>
+<p>اس حدیث میں چھ علامتیں بیان ہوئی ہیں، جن میں سے کوئی بھی <strong>تین نمایاں علامتیں</strong> درج ذیل ہیں:</p>
+<ol>
+  <li><strong>جہالت کا پھیل جانا اور علم کا کم ہونا:</strong> دینی و روحانی علم اٹھ جائے گا اور ہر طرف جہالت کا غلبہ ہو جائے گا۔</li>
+  <li><strong>زنا کا کھلم کھلا عام ہونا:</strong> بے حیائی اور بدکاری علی الاعلان کی جائے گی۔ تشریح میں ہے کہ کنچنیوں کا طریق رائج ہو جائے گا اور لوگ مجالس میں اپنی زنا کاریوں کا فخر سے ذکر کریں گے۔</li>
+  <li><strong>شراب نوشی کا عام ہونا:</strong> شراب کو دھڑلے سے پیا جائے گا حالانکہ اسلام نے اسے شیطانی اور ناپاک عمل قرار دے کر قطعی طور پر حرام کیا ہے۔</li>
+</ol>
+<p>ان تین کے علاوہ مزید علامتوں میں <strong>مردوں کی قلت</strong> اور <strong>عورتوں کی کثرت</strong> بھی مذکور ہے، یہاں تک کہ پچاس عورتوں کا ایک ہی مرد سرپرست (<span class="inline-ar">قَيِّم</span>) رہ جائے گا۔</p>
+
+<p><strong>تشریحی نکتہ:</strong> امام بخاریؒ نے یہ حدیث کتاب الاشربہ کے پہلے باب میں سورۃ المائدہ کی آیتِ حرمتِ خمر کے تحت نقل فرمائی ہے۔ تشریح میں بیان کیا گیا ہے کہ <span class="inline-ar">الْخَمْرُ</span> ہر اس نشہ آور چیز کو کہتے ہیں جو عقل کو ڈھانپ دے؛ اور جس زمانے میں تمام مذاہب اور طب شراب کے استعمال کو جائز یا مفید سمجھتی تھیں، اس وقت صرف اسلام ہی وہ دین تھا جس نے مدلل انداز میں شراب کو قطعی حرام قرار دیا اور اس برائی کے خاتمے میں بے مثال کامیابی حاصل کی۔</p></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Narrator of #5577:</strong> Hazrat Anas ibn Malik (ra) — “a hadith none other than me will narrate to you.”</li>
+  <li><strong>All 6 signs:</strong> (1) Ignorance prevails, (2) Knowledge decreases, (3) Zina becomes open, (4) Alcohol is drunk, (5) Men decrease, (6) Women increase (50 women : 1 male caretaker).</li>
+  <li><strong>Key Arabic term:</strong> <em>Ashrāṭ al-sāʿah</em> = signs of the Hour; <em>qayyim</em> = guardian/caretaker.</li>
+  <li><strong>Commentary meaning of “al-Sāʿah”:</strong> Decline of Islam (<em>Islām kā tanazzul</em>) — <em>Tafsir-e-Kabir</em>, Vol. 8, p. 193.</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Definition of <em>al-khamr</em> in commentary:</strong> Every intoxicant that clouds/covers the intellect (<em>Aqrab al-Mawārid</em>).</li>
+  <li><strong>Bab 1 Qur’anic verse:</strong> Surah al-Ma’idah 5:90 (intoxicants, gambling, idols, divining arrows).</li>
+  <li><strong>Related hadith cited in commentary:</strong> #5576 (Isra’ vision: Prophet ﷺ chose milk over wine — milk symbolizes divine knowledge &amp; guidance).</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-2">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 2</span>
+        <span class="q-ref-tag">(5578)</span>
+        <span class="pill pill-green">تشریح verified</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">2. کیا شرابی یا زانی مومن ہوتا ہے؟ تشریح کریں۔ (5578)</h3>
+      <div class="q-title-en">Is a drinker of alcohol or a fornicator a believer? Explain. (5578)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5578</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5578" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5578 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۱ : وَقَوْلُ اللَّهِ تَعَالَى: إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالأَنْصَابُ وَالأَزْلاَمُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ</span><br><span class="meta-en">1. Intoxicants, gambling, Al-Ansab and Al-Azlam are an abomination of Shaitan's handiwork...</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۱, حدیث نمبر ۵۵۷۸, جلد نمبر 13 صفحہ نمبر ۵۲۷</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ حَدَّثَنَا ابْنُ وَهْبٍ قَالَ أَخْبَرَنِي يُونُسُ عَنِ ابْنِ شِهَابٍ قَالَ سَمِعْتُ أَبَا سَلَمَةَ بْنَ عَبْدِ الرَّحْمَنِ وَابْنَ الْمُسَيَّبِ يَقُولاَنِ قَالَ أَبُو هُرَيْرَةَ ـ رضى الله عنه ـ إِنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ لاَ يَزْنِي الزَّانِي حِينَ يَزْنِي وَهْوَ مُؤْمِنٌ وَلاَ يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُهَا وَهْوَ مُؤْمِنٌ وَلاَ يَسْرِقُ السَّارِقُ حِينَ يَسْرِقُ وَهْوَ مُؤْمِنٌ . قَالَ ابْنُ شِهَابٍ وَأَخْبَرَنِي عَبْدُ الْمَلِكِ بْنُ أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ بْنِ هِشَامٍ أَنَّ أَبَا بَكْرٍ كَانَ يُحَدِّثُهُ عَنْ أَبِي هُرَيْرَةَ ثُمَّ يَقُولُ كَانَ أَبُو بَكْرٍ يُلْحِقُ مَعَهُنَّ وَلاَ يَنْتَهِبُ نُهْبَةً ذَاتَ شَرَفٍ يَرْفَعُ النَّاسُ إِلَيْهِ أَبْصَارَهُمْ فِيهَا حِينَ يَنْتَهِبُهَا وَهْوَ مُؤْمِنٌ .</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">احمد بن صالح (ابوجعفر) نے ہمیں بتایا کہ (عبداللہ) بن وہب نے ہم سے بیان کیا۔ انہوں نے کہا کہ مجھے یونس نے خبر دی۔ یونس نے ابن شہاب سے، ابن شہاب نے کہا: میں نے ابوسلمہ بن عبدالرحمٰن اور (سعید) بن مسیب سے سنا، وہ دونوں کہتے تھے: حضرت ابوہریرہ رضی اللہ عنہ نے کہا: نبی ﷺ نے فرمایا: آدمی جب زنا کرتا ہے تو ایسی حالت میں نہیں کرتا کہ وہ مؤمن ہو، جب شراب پیتا ہے تو ایسی حالت میں شراب نہیں پیتا کہ وہ مؤمن ہو اور چور جب چوری کرتا ہے تو ایسی حالت میں نہیں کرتا کہ وہ مؤمن ہو۔ ابن شہاب نے کہا اور مجھے عبدالملک بن ابی بکر بن عبدالرحمٰن بن حارث بن ہشام نے بتایا کہ ابوبکر ان کو یہ حدیث حضرت ابوہریرہؓ سے روایت کرتے ہوئے بتاتے تھے۔ پھر کہتے تھے کہ ابوبکر ان باتوں کے ساتھ اتنا اور بڑھاتے تھے اور آدمی جو بھی ڈاکہ ڈالتا ہے ایسا کہ لوگ اس میں اپنی نگاہیں اس کی طرف اٹھاتے ہوں تو یہ نہیں ہوتا کہ وہ مؤمن ہو جب وہ ایسا ڈاکہ ڈالتا ہے۔</div>
+    </div>
+    
+    <details class="sub-box comm-box">
+      <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) <span class="comm-ref">— صحیح البخاری، جلد نمبر ۱۳، صفحہ ۵۲۸ (مشترکہ تشریحِ باب ۱)</span></span></summary>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur"><p><em>(نوٹ: ریڈ حدیث پر حدیث نمبر ۵۵۷۸ کے تحت باب ۱ کی وہی مشترکہ تشریح درج ہے جو حدیث ۵۵۷۷ میں مکمل نقل کی جا چکی ہے: تحریمِ خمر، تفسیر کبیر جلد ۲ صفحہ ۴۸۰، اسراء کے دو پیالے جلد ۵ صفحہ ۳۷۱–۳۷۲، اور اشراط الساعہ جلد ۸ صفحہ ۱۹۳۔ یہاں <span class="inline-ar" dir="rtl" lang="ar">’’وَهُوَ مُؤْمِنٌ‘‘</span> کی فقہی/کلامی وضاحت براہِ راست حدیث کے متن اور جمہور اہلِ سنت کی مسلمہ شرح سے واضح طور پر الگ کر کے دی جاتی ہے۔)</em></p></div>
+    </details>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. Meaning of the Four Major Sins Listed</h5>
+<ul>
+  <li><strong>Zānī (<span class="inline-ar">الزَّانِي</span>):</strong> Fornicator/adulterer — “does not commit zina while being a believer.”</li>
+  <li><strong>Shārib al-Khamr (<span class="inline-ar">يَشْرَبُ الْخَمْرَ</span>):</strong> Alcohol drinker — “does not drink wine/intoxicants while being a believer.”</li>
+  <li><strong>Sāriq (<span class="inline-ar">السَّارِقُ</span>):</strong> Thief — “does not steal while being a believer.”</li>
+  <li><strong>Muntahib (<span class="inline-ar">يَنْتَهِبُ نُهْبَةً ذَاتَ شَرَفٍ</span>):</strong> Plunderer/robber seizing valuable property openly so that people raise their eyes toward him in shock/helplessness (added via Abu Bakr ibn ʿAbd al-Raḥmān from Abu Hurayrah).</li>
+</ul>
+
+<h5>2. Crucial Theological Explanation: Does He Become a Kāfir (Disbeliever)?</h5>
+<p><strong>NO</strong> — according to the consensus of mainstream Sunni scholarship (<em>Ahl al-Sunnah wal-Jamāʿah</em>), committing these major sins does <strong>not</strong> expel a Muslim from Islam (<em>kufr</em>/apostasy) as long as he does not declare them permissible (<em>istiḥlāl</em>). Notice carefully the temporal restriction repeated four times: <strong><span class="inline-ar">حِينَ يَزْنِي / حِينَ يَشْرَبُهَا / حِينَ يَسْرِقُ</span> (“at the very moment he commits it”)</strong>.</p>
+<p><strong>What is negated?</strong> Scholars explain that the negation applies to <strong><em>kamāl al-īmān</em> (perfection/completeness of faith)</strong>, active awareness of God (<em>taqwā</em> and <em>ḥayāʾ</em>), and the protective light of faith — NOT the basic root of Islam (<em>aṣl al-īmān</em>). During the act, the sinner’s lust or addiction temporarily eclipses his consciousness of God watching him; if true, complete, vibrant faith were dominating his heart at that second, it would restrain him from committing such heinous acts.</p>
+<p><em>Contrast with Khawarij &amp; Muʿtazilah:</em> The Khawarij took this literally to declare major sinners disbelievers (<em>kāfir</em>), and the Muʿtazilah placed them in an “intermediate station” between belief and disbelief. Both were refuted by mainstream Islamic scholarship using Qur’anic verses and mutawatir Prophetic teachings showing that major sinners who repent are forgiven and remain within the Ummah (e.g., <em>hadd</em> penalties exist rather than apostasy execution).</p>
+
+<h5>3. Commentary Transparency Note</h5>
+<p>On ReadHadith, Hadith #5578 carries the <strong>shared Bab 1 Urdu commentary</strong> (already copied verbatim under #5577 above), which explains the prohibition of <em>khamr</em>, its unique eradication by Islam, the Isra’ vision, and the signs of decline—it does <em>not</em> include a separate paragraph analyzing <em>wahuwa muʾmin</em>. Therefore, the distinction between <em>aṣl al-īmān</em> and <em>kamāl al-īmān</em> above is clearly marked as established scholarly theology (<em>ʿaqīdah</em>) explaining the verified Arabic text.</p>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>اصل حدیث کا مفہوم:</strong> صحیح بخاری (۵۵۷۸) میں حضرت ابوہریرہ رضی اللہ عنہ سے مروی ہے کہ نبی کریم صلی اللہ علیہ وسلم نے فرمایا:</p>
+<blockquote><span class="inline-ar">لَا يَزْنِي الزَّانِي حِينَ يَزْنِي وَهُوَ مُؤْمِنٌ، وَلَا يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُهَا وَهُوَ مُؤْمِنٌ، وَلَا يَسْرِقُ السَّارِقُ حِينَ يَسْرِقُ وَهُوَ مُؤْمِنٌ</span></blockquote>
+<p>اور ایک اضافی روایت میں چوتھی برائی یہ بیان ہوئی ہے کہ جب کوئی شخص کھلم کھلا کوئی قیمتی مال لوٹتا (ڈاکہ ڈالتا) ہے کہ لوگ حیرت سے اس کی طرف نگاہیں اٹھائیں تو اس وقت وہ مؤمن نہیں ہوتا۔</p>
+
+<p><strong>کیا شرابی یا زانی اسلام سے خارج ہو جاتا ہے؟</strong> اس کا دوٹوک جواب یہ ہے کہ <strong>نہیں!</strong> محض گناہِ کبیرہ (شراب نوشی، زنا، چوری یا ڈکیتی) کے ارتکاب سے مسلمان دائرۂ اسلام سے خارج ہو کر کافر نہیں ہوتا، بشرطیکہ وہ اس گناہ کو حلال نہ سمجھتا ہو۔ البتہ اس حدیث میں <strong><span class="inline-ar">حِينَ يَزْنِي</span> / <span class="inline-ar">حِينَ يَشْرَبُهَا</span></strong> (جس وقت وہ یہ کام کرتا ہے) کی قید انتہائی معنی خیز ہے۔</p>
+
+<p><strong>حدیث کی درست عقیدتی و علمی تشریح:</strong> جمہور اہلِ سنت و الجماعت کے مطابق یہاں ایمان کی نفی سے مراد <strong>’’اصلِ ایمان‘‘ (اسلام میں داخل ہونے کا بنیادی اقرار) کی نفی نہیں</strong>، بلکہ <strong>’’کمالِ ایمان‘‘ اور نورِ ایمان کی نفی</strong> ہے۔ اس کی مثال ایسی ہے جیسے ایک مسلمان جب زنا، شراب نوشی یا چوری میں مبتلا ہوتا ہے تو اس لمحے اس کے دل پر خوفِ خدا، شرم و حیا اور زندہ ایمان کی کیفیت مغلوب ہو جاتی ہے اور شہوت یا لت غالب آ جاتی ہے؛ کیونکہ اگر اس وقت اس کے دل میں اللہ کی عظمت اور کامل ایمان پوری آب و تاب کے ساتھ موجود ہوتا تو وہ ہرگز ایسا شنیع جرم نہ کر سکتا۔ تاہم خوارج نے اس حدیث کے ظاہری الفاظ سے غلط استدلال کر کے مرتکبِ کبیرہ کو کافر قرار دیا اور معتزلہ نے اسے ایمان و کفر کے درمیان قرار دیا، جو قرآن و سنت کی صریح تعلیمات کے خلاف ہے۔</p>
+
+<p><strong>سماجی و اخلاقی سبق اور حوالہ جاتی وضاحت:</strong> اس حدیث کا مقصد مسلمانوں کے دلوں میں کبیرہ گناہوں کی شدید شناعت بٹھانا اور انہیں یہ باور کرانا ہے کہ گناہِ کبیرہ انسان کو روحانی طور پر کھوکھلا کر دیتا ہے، لہٰذا مومن کو فوراً سچی توبہ کرنی چاہیے۔ (وضاحت: ریڈ حدیث پر حدیث ۵۵۷۸ کے تحت باب ۱ کی وہی مشترکہ تشریح درج ہے جو حدیث ۵۵۷۷ میں تحریمِ خمر اور اس کی حکمت کے متعلق نقل ہے، جبکہ کمالِ ایمان کی تشریح حدیث کے لفظ <span class="inline-ar">حِينَ</span> اور جمہور علماء کی مسلمہ شرح سے ماخوذ ہے۔)</p></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Four major sins in #5578:</strong> (1) Zina (fornication/adultery), (2) Drinking alcohol, (3) Theft, (4) Openly plundering valuable property (<em>nuhbatan dhāta sharaf</em>).</li>
+  <li><strong>Key Arabic qualifier:</strong> <strong><span class="inline-ar">حِينَ</span> (“at the moment he does it”)</strong> — temporal state.</li>
+  <li><strong>Core ruling:</strong> Negates <strong>perfection/completeness of faith (<em>kamāl al-īmān</em>)</strong>, NOT the root of Islam (<em>aṣl al-īmān</em>), unless the sinner considers the sin lawful (<em>istiḥlāl</em>).</li>
+  <li><strong>Incorrect views refuted:</strong> Khawarij (called sinner a <em>kāfir</em>); Muʿtazilah (intermediate station).</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Narrator chain:</strong> Abu Hurayrah (ra) → Abu Salamah &amp; Saʿid ibn al-Musayyib → Ibn Shihab al-Zuhri.</li>
+  <li><strong>4th sin narrator:</strong> Abu Bakr ibn ʿAbd al-Raḥmān (via ʿAbd al-Malik).</li>
+  <li><strong>Commentary note:</strong> ReadHadith displays the shared Bab 1 <em>tashrih</em> (prohibition of <em>khamr</em>, Isra’, decline of Islam), not a separate discussion of <em>wahuwa muʾmin</em>.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-3">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 3</span>
+        <span class="q-ref-tag">(5585)</span>
+        <span class="pill pill-slate">No تشریح on ReadHadith</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">3. کیا ہر شراب حرام ہے؟ واضح کریں اور حدیث بیان کریں۔ (5585)</h3>
+      <div class="q-title-en">Is every alcoholic/intoxicating drink unlawful (ḥarām)? Clarify and state the Hadith. (5585)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5585</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5585" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5585 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۴ : الْخَمْرُ مِنَ الْعَسَلِ وَهْوَ الْبِتْعُ</span> / <span dir="rtl" lang="ur">شہد کی شراب اور وہ بتع کہلاتی ہے</span><br><span class="meta-en">4. Alcoholic drinks prepared from honey</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۴, حدیث نمبر ۵۵۸۵, جلد نمبر 13 صفحہ نمبر ۵۳۶</span></div>
+      </div>
+    </div>
+    <div class="sub-box bab-comm-box">
+         <div class="sub-box-label">تشریح الباب (Chapter Heading Note) — ReadHadith</div>
+         <div class="arabic-text" dir="rtl" lang="ar">وَقَالَ مَعْنٌ سَأَلْتُ مَالِكَ بْنَ أَنَسٍ عَنِ الْفُقَاعِ فَقَالَ إِذَا لَمْ يُسْكِرْ فَلَا بَأْسَ بِهِ. وَقَالَ ابْنُ الدَّرَاوَرْدِي سَأَلْنَا عَنْهُ فَقَالُوْا لَا يُسْكِرُ لَا بَأْسَ بِهِ.</div>
+         <div class="urdu-text" dir="rtl" lang="ur">اور معن نے کہا: میں نے مالک بن انس سے فقاع (مقی کے شربت) کے متعلق پوچھا تو انہوں نے کہا: جب نشہ آور نہ ہو تو کوئی حرج نہیں۔ اور (عبد العزیز) بن (محمد) دراوردی نے کہا کہ ہم نے اس کے متعلق پوچھا تو علماء نے کہا: جو نشہ نہیں لاتا اس میں کوئی حرج نہیں۔</div>
+       </div>
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ أَخْبَرَنَا مَالِكٌ عَنِ ابْنِ شِهَابٍ عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ أَنَّ عَائِشَةَ قَالَتْ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنِ الْبِتْعِ فَقَالَ كُلُّ شَرَابٍ أَسْكَرَ فَهْوَ حَرَامٌ .</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">عبداللہ بن یوسف (تنیسی) نے ہم سے بیان کیا کہ مالک نے ہمیں بتایا۔ انہوں نے ابن شہاب سے، ابن شہاب نے ابوسلمہ بن عبدالرحمٰن سے روایت کی کہ حضرت عائشہؓ کہتی تھیں: رسول اللہ ﷺ سے شہد کی شراب کے متعلق پوچھا گیا۔ آپؐ نے فرمایا: ہر شراب جو نشہ لائے وہ حرام ہے۔</div>
+    </div>
+    
+    <div class="sub-box comm-note">
+      <div class="sub-box-label">Commentary Status on ReadHadith</div>
+      <p><strong>No Urdu commentary (<code>تشریح</code>) is available on ReadHadith for Sahih al-Bukhari 5585.</strong> No commentary has been fabricated; explanations below are clearly separated as text-based analysis and supplementary scholarly notes.</p>
+    </div>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. Meaning of Important Arabic Terms</h5>
+<ul>
+  <li><strong><span class="inline-ar">الْبِتْعُ</span> (<em>al-bitʿ</em>):</strong> A fermented intoxicating beverage made from honey (mead), commonly consumed by the people of Yemen.</li>
+  <li><strong><span class="inline-ar">الْفُقَّاعُ</span> (<em>al-fuqqāʿ</em>):</strong> Mentioned in Imam al-Bukhari’s chapter heading (<em>taʿlīq</em>) — a mild fizzy barley/grain beverage (in ReadHadith’s Urdu: <span class="inline-ur">مقی کا شربت</span>). Scholars ruled it permissible <em>only if it does not intoxicate</em>.</li>
+  <li><strong><span class="inline-ar">كُلُّ شَرَابٍ أَسْكَرَ فَهْوَ حَرَامٌ</span>:</strong> “Every drink that intoxicates is <em>ḥarām</em>.” A universal, principle-based legal maxim (<em>qāʿidah kulliyyah</em>).</li>
+</ul>
+
+<h5>2. The Core Principle: Intoxication (<span class="inline-ar">إِسْكَار</span>) Is the Legal Criterion</h5>
+<p>When asked about <em>al-bitʿ</em> (honey wine), the Prophet ﷺ did not merely say “yes, <em>al-bitʿ</em> is forbidden.” Instead, with prophetic eloquence and comprehensiveness (<em>jawāmiʿ al-kalim</em>), he established a timeless universal rule that closes every loophole for all eras and cultures: <strong>regardless of the source ingredient</strong>—grapes, dates, honey, barley, wheat, corn, rice, or modern synthetic alcohol—<strong>if a drink intoxicates, it is strictly <em>ḥarām</em>!</strong></p>
+<p>Conversely, as beautifully highlighted by the chapter heading’s quotes from <strong>Imam Malik ibn Anas</strong> and <strong>ʿAbd al-ʿAzīz ibn Muḥammad al-Darāwardī</strong> regarding <em>fuqqāʿ</em>: a beverage that does <strong>not</strong> intoxicate has no harm in it (<em>idhā lam yuskir falā baʾsa bihi</em>). Notice the exact precision of the question: “Is every drink/<em>sharāb</em> forbidden?” — In Arabic, <em>sharāb</em> means any drink; in Urdu, <em>sharāb</em> specifically means alcoholic liquor. So <strong>every intoxicating drink is categorically <em>ḥarām</em></strong>, while non-intoxicating beverages (juices, unfermented honey drinks, fresh <em>nabīdh</em>, etc.) are completely lawful!</p>
+
+<h5>3. Note on Small vs. Large Quantities &amp; Commentary Status</h5>
+<p><em>Commentary status:</em> ReadHadith has no separate <span class="inline-ur">تشریح</span> block under #5585 (only the <span class="inline-ur">تشریح الباب</span> above quoting Imam Malik and al-Darāwardī). As a supplementary scholarly principle well known in Hadith studies, a substance that intoxicates in large amounts is forbidden even in small amounts (<span class="inline-ar">مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ</span> — narrated in Sunan collections like Abu Dawud/Tirmidhi, cited strictly as supplementary explanation and not part of Bukhari #5585).</p>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>واضح شرعی اصول:</strong> اسلام میں ہر وہ پینے والی چیز جو <strong>نشہ آور</strong> ہو قطعی طور پر <strong>حرام</strong> ہے، خواہ وہ کسی بھی شے (انگور، کھجور، شہد، جو، گندم یا کسی اور چیز) سے بنائی گئی ہو اور اس کا نام کچھ بھی رکھا جائے۔ اس کے برعکس جو مشروب نشہ نہ لائے وہ حلال اور جائز ہے۔</p>
+
+<p><strong>صحیح بخاری (۵۵۸۵) کی دلیل اور جامع نبوی اصول:</strong> کتاب الاشربہ کے باب نمبر ۴ (<span class="inline-ar">الْخَمْرُ مِنَ الْعَسَلِ وَهْوَ الْبِتْعُ</span> — شہد کی شراب) میں حضرت عائشہ رضی اللہ عنہا سے روایت ہے:</p>
+<blockquote><span class="inline-ar">سُئِلَ رَسُولُ اللَّهِ ﷺ عَنِ الْبِتْعِ فَقَالَ: كُلُّ شَرَابٍ أَسْكَرَ فَهْوَ حَرَامٌ</span><br>ترجمہ: رسول اللہ صلی اللہ علیہ وسلم سے شہد کی شراب (بِتْع) کے متعلق پوچھا گیا تو آپؐ نے فرمایا: <strong>’’ہر شراب (مشروب) جو نشہ لائے وہ حرام ہے۔‘‘</strong></blockquote>
+
+<p><strong>جامعیت اور حکمت:</strong> اس سوال میں اصل استفسار صرف شہد سے بننے والی شراب (<span class="inline-ar">بِتْع</span>) کے بارے میں تھا، مگر آنحضرت صلی اللہ علیہ وسلم نے جوامع الکلم کے تحت ایک ہمہ گیر اور ابدی اصول بیان فرما دیا کہ حرمت کا اصل مدار کسی خاص پھل، اناج یا نام پر نہیں بلکہ <strong>’’نشہ آوری‘‘ (اِسکار)</strong> پر ہے۔ چنانچہ ہر زمانے میں بننے والے تمام نشہ آور مشروبات بلا استثناء حرام ہیں۔</p>
+
+<p><strong>غیر نشہ آور مشروبات کا حکم (تشریح الباب کی روشنی میں):</strong> امام بخاریؒ نے اس باب کے عنوان میں امام مالک بن انس اور ابن دراوردی کا قول درج فرمایا ہے کہ جب ان سے <span class="inline-ar">فُقَّاع</span> (ایک خاص شربت) کے متعلق پوچھا گیا تو انہوں نے فرمایا: <span class="inline-ar">إِذَا لَمْ يُسْكِرْ فَلَا بَأْسَ بِهِ</span> یعنی جب تک نشہ آور نہ ہو اس کے پینے میں کوئی حرج نہیں۔ پس واضح ہوا کہ ہر نشہ آور مشروب حرام اور ہر غیر نشہ آور پاک مشروب حلال ہے۔ (نوٹ: ریڈ حدیث پر حدیث ۵۵۸۵ کے تحت الگ اردو تشریح موجود نہیں، البتہ تشریح الباب میں فقاع سے متعلق امام مالکؒ اور علماء کا قول درج ہے۔)</p></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Universal rule (#5585):</strong> <strong><span class="inline-ar">كُلُّ شَرَابٍ أَسْكَرَ فَهْوَ حَرَامٌ</span></strong> — Every drink that intoxicates is <em>ḥarām</em>.</li>
+  <li><strong>Narrator:</strong> Hazrat ʿAʾishah (ra), via Abu Salamah → Ibn Shihab → Imam Malik → ʿAbdullāh ibn Yūsuf.</li>
+  <li><strong><em>Al-Bitʿ</em> (<span class="inline-ar">الْبِتْعُ</span>):</strong> Intoxicating drink made from <strong>honey</strong>.</li>
+  <li><strong>Legal criterion (<em>ʿillat</em>):</strong> <strong>Intoxication</strong>, NOT the base ingredient or name.</li>
+  <li><strong><em>Fuqqāʿ</em> (chapter heading):</strong> Imam Malik &amp; al-Darāwardī: permissible <em>only if it does not intoxicate</em>.</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Urdu vs. Arabic nuance:</strong> In Arabic, <em>sharāb</em> means any drink; in Urdu it denotes alcohol. State clearly: all intoxicating drinks are <em>ḥarām</em>, non-intoxicating drinks are <em>ḥalāl</em>.</li>
+  <li><strong>ReadHadith commentary status:</strong> Bab heading <em>taʿlīq</em> present; no separate <em>tashrih</em> body on #5585.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-4">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 4</span>
+        <span class="q-ref-tag">(5593)</span>
+        <span class="pill pill-green">تشریح verified</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">4. رسول اللہ صلی اللہ علیہ وسلم نے بعض برتنوں کو کیوں منع فرمایا؟ (5593)</h3>
+      <div class="q-title-en">Why did the Messenger of Allah ﷺ prohibit certain vessels/containers? (5593)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5593</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5593" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5593 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۸ : تَرْخِيصِ النَّبِيِّ صلى الله عليه وسلم فِي الأَوْعِيَةِ وَالظُّرُوفِ بَعْدَ النَّهْىِ</span> / <span dir="rtl" lang="ur">منع کرنے کے بعد نبی صلی اللہ علیہ وسلم کا ان برتنوں اور ظروف میں (نبیذ بنانے) کی اجازت دینا</span><br><span class="meta-en">8. The Prophet (saws) re-allowed the use of forbidden bowls and containers</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۸, حدیث نمبر ۵۵۹۳, جلد نمبر 13 صفحہ نمبر ۵۴۲</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ حَدَّثَنَا سُفْيَانُ عَنْ سُلَيْمَانَ بْنِ أَبِي مُسْلِمٍ الأَحْوَلِ عَنْ مُجَاهِدٍ عَنْ أَبِي عِيَاضٍ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رضى الله عنهما ـ قَالَ لَمَّا نَهَى النَّبِيُّ صلى الله عليه وسلم عَنِ الأَسْقِيَةِ قِيلَ لِلنَّبِيِّ صلى الله عليه وسلم لَيْسَ كُلُّ النَّاسِ يَجِدُ سِقَاءً فَرَخَّصَ لَهُمْ فِي الْجَرِّ غَيْرِ الْمُزَفَّتِ.</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">علی بن عبداللہ (مدینی) نے ہم سے بیان کیا کہ سفیان (بن عیینہ) نے ہمیں بتایا۔ انہوں نے سلیمان بن ابی مسلم احوَل سے، سلیمان نے مجاہد سے، مجاہد نے ابوعیاض سے، ابوعیاض نے حضرت عبداللہ بن عمرو رضی اللہ عنہما سے روایت کی۔ انہوں نے کہا: جب نبی ﷺ نے پینے کے چند برتنوں (میں نبیذ بنانے) سے منع فرمایا تو نبی ﷺ سے کہا گیا کہ لوگوں میں سے ہر ایک ایسا نہیں کہ اس کو مشک مل جائے تو آپؐ نے ان کو اس گھڑے (میں نبیذ بنانے) کی اجازت دی جو رال سے روغن شدہ نہ ہو۔</div>
+    </div>
+    
+    <details class="sub-box comm-box">
+      <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) <span class="comm-ref">— صحیح البخاری، جلد نمبر ۱۳، صفحہ ۵۴۲</span></span></summary>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur"><p><strong><span class="inline-ar" dir="rtl" lang="ar">تَرْخِيْصُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْأَوْعِيَةِ</span> …:</strong> منع کرنے کے بعد نبی صلی اللہ علیہ وسلم کا ان برتنوں اور ظروف میں نبیذ بنانے کی اجازت دینا۔ حضرت مصلح موعود رضی اللہ عنہ فرماتے ہیں:</p>
+<blockquote>’’حدیثوں میں آتا ہے کہ رسول کریم صلی اللہ علیہ وسلم کے پاس عبدالقیس کا جو ربیعہ قبیلہ کا ایک حصہ تھا ایک وفد آیا اور اُنہوں نے اسلام قبول کیا اور آپ سے چلتے وقت کچھ نصائح کی درخواست کی۔ اِس پر آپ نے اُن کو جہاں بعض اور نصیحتیں کیں وہاں یہ بھی فرمایا کہ تم سبز روغن کئے ہوئے برتن اور سوکھے کدّو کے بنے ہوئے پیالے اور لکڑی کے کھود کر بنائے ہوئے برتن اور وہ برتن جن پر لُک لگایا گیا ہو استعمال نہ کیا کرو۔<br>اِس کی وجہ درحقیقت یہ تھی کہ وہ لوگ اِن چار برتنوں میں شراب بناتے تھے۔ آپ نے اُن کی شراب کی عادت کا اندازہ لگا کر یہ فیصلہ فرمایا کہ اگر یہ برتن ان کے سامنے آتے رہے تو پھر شراب بنانے لگ جائیں گے اور شراب پینے لگ جائیں گے اس لئے بہتر ہے کہ اِس سے ان کو <span class="inline-ar" dir="rtl" lang="ar">کُلّی</span> طور پر روک دوں۔ جب کچھ عرصہ بعد ان کی وہ عادت دُور ہوگئی تو آپ نے اِس حکم کو بدل دیا۔ چنانچہ اب سارے مسلمان ان برتنوں کو استعمال کرتے ہیں کیا حنفی اور کیا وہابی اور کیا شافعی اور کوئی بھی ان سے منع نہیں کرتا۔ اور علمائے حدیث اور فقہ یہی لکھتے ہیں کہ ان لوگوں کی شراب کی عادت چھڑوانے کے لئے رسول کریم صلی اللہ علیہ وسلم نے <span class="inline-ar" dir="rtl" lang="ar">کُلّی</span> مناہی کا حکم دے دیا تھا جو بعد میں آپ نے منسوخ فرما دیا۔‘‘ <span class="comm-ref">(اسلام اور ملکیت زمین، انوار العلوم جلد ۲۱ صفحہ ۴۶۷، ۴۶۸)</span></blockquote></div>
+    </details>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. The Four Prohibited Vessels (Definitions)</h5>
+<p>In the Hadith of the <strong>Delegation of ʿAbd al-Qays</strong> (Bukhari #53, cited in ReadHadith’s commentary on #5593) and parallel Bab 8 narrations (#5594, #5595), four vessels used for preparing <em>nabīdh</em> (steeped fruit water) were initially forbidden:</p>
+<table class="study-table">
+  <thead><tr><th>Arabic Name</th><th>Urdu Description</th><th>English Explanation</th></tr></thead>
+  <tbody>
+    <tr><td><span class="inline-ar">الدُّبَّاءُ</span> (<em>al-Dubbāʾ</em>)</td><td dir="rtl">کدو کے تونبے</td><td>Hollowed-out dried gourd/squash shells.</td></tr>
+    <tr><td><span class="inline-ar">الْحَنْتَمُ</span> (<em>al-Ḥantam</em>)</td><td dir="rtl">سبز لاکھی مرتبان</td><td>Green glazed earthenware/ceramic jars.</td></tr>
+    <tr><td><span class="inline-ar">النَّقِيرُ</span> (<em>al-Naqīr</em>)</td><td dir="rtl">کُریدی ہوئی لکڑی کے برتن</td><td>Vessels hollowed out from palm tree trunks.</td></tr>
+    <tr><td><span class="inline-ar">الْمُزَفَّتُ / الْمُقَيَّرُ</span> (<em>al-Muzaffat</em>)</td><td dir="rtl">رال/لُک سے روغن شدہ برتن</td><td>Containers coated inside with pitch, tar, or resin.</td></tr>
+  </tbody>
+</table>
+
+<h5>2. Why Did the Prophet ﷺ Prohibit Them? (Wisdom &amp; Commentary)</h5>
+<p>ReadHadith’s commentary quotes <strong>Hazrat Musleh Mauʿud (ra)</strong> (<em>Anwār al-ʿUlūm</em>, Vol. 21, pp. 467–468):</p>
+<ul>
+  <li><strong>Breaking an entrenched habit (<em>sadd al-dharāʾiʿ</em> — blocking the means to sin):</strong> These tribespeople (ʿAbd al-Qays, a branch of Rabiʿah) traditionally used these four exact containers to brew alcohol. The Prophet ﷺ wisely judged that as long as these vessels remained in front of them, old memories and habits would tempt them back into brewing and drinking alcohol. So he issued a <strong>temporary blanket prohibition</strong> on using them.</li>
+  <li><strong>Additional practical/scientific reason (classic fiqh explanation):</strong> Dense, sealed, glazed, or pitch-coated containers accelerated hidden fermentation (<em>ikhtimār</em>) without showing obvious signs, turning innocent date/raisin water into intoxicants much faster than porous leather waterskins (<em>siqāʾ</em>).</li>
+</ul>
+
+<h5>3. Gradual Relaxation &amp; Abrogation (Final Ruling)</h5>
+<p>Look at <strong>Bukhari #5593 itself</strong>: when companions explained that not everyone could afford or find a leather waterskin (<em>siqāʾ</em>), the Prophet ﷺ immediately granted ease and permitted unpitched earthen jars (<span class="inline-ar">الْجَرِّ غَيْرِ الْمُزَفَّتِ</span>). And once the habit of alcohol was completely eradicated from the early community, <strong>the Prophet ﷺ lifted/abrogated the vessel ban altogether</strong>. As the commentary notes, all Muslim schools of jurisprudence (Hanafi, Shafiʿi, etc.) agree that these vessels themselves are completely lawful today — what remains permanently <em>ḥarām</em> is any <strong>intoxicating drink</strong> prepared inside them.</p>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>برتنوں کی ممانعت کی اصل وجہ اور حکمت:</strong> رسول اللہ صلی اللہ علیہ وسلم نے ابتدا میں بعض مخصوص برتنوں (<span class="inline-ar">أَوْعِيَة وَظُرُوف</span>) میں نبیذ بنانے اور ان کے استعمال سے منع فرمایا تھا، جس کی اصل وجہ ان برتنوں کا بذاتِ خود ناپاک ہونا نہیں بلکہ <strong>شراب نوشی کی پُرانی عادت کو جڑ سے ختم کرنا (سدِ ذرائع)</strong> تھا۔</p>
+
+<p><strong>واقعہ اور صحیح بخاری (۵۵۹۳) کی اردو تشریح:</strong> اس حدیث کی تشریح میں حضرت مصلح موعود رضی اللہ عنہ (انوار العلوم جلد ۲۱، صفحہ ۴۶۷، ۴۶۸) نے وفدِ عبدالقیس کا مشہور واقعہ (صحیح بخاری حدیث ۵۳) بیان فرمایا ہے کہ قبیلہ ربیعہ کی شاخ عبدالقیس کا ایک وفد مسلمان ہو کر خدمتِ نبویؐ میں حاضر ہوا اور چلتے وقت نصائح کی درخواست کی۔ آپؐ نے دیگر ارشادات کے ساتھ چار برتنوں کے استعمال سے منع فرمایا:</p>
+<ol>
+  <li><strong>الحَنْتَم:</strong> سبز روغن کیے ہوئے مرتبان۔</li>
+  <li><strong>الدُّبَّاء:</strong> سوکھے کدو کے تونبے/پیالے۔</li>
+  <li><strong>النَّقِیر:</strong> لکڑی (کھجور کے تنے) کو کرید کر بنائے ہوئے برتن۔</li>
+  <li><strong>المُزَفَّت (یا المُقَیَّر):</strong> وہ برتن جن پر اندر سے رال، لُک یا تارکول لگایا گیا ہو۔</li>
+</ol>
+<p>حضرت مصلح موعودؓ فرماتے ہیں کہ اس ممانعت کی اصل وجہ یہ تھی کہ یہ لوگ انہی چار برتنوں میں شراب بنایا کرتے تھے۔ آپؐ نے ان کی شراب کی پرانی عادت کے پیش نظر فیصلہ فرمایا کہ اگر یہ برتن ان کی نظروں کے سامنے رہے تو ان سے دوبارہ شراب بنانے اور پینے کا خطرہ باقی رہے گا، لہٰذا بہتر ہے کہ ابتدا میں کلی طور پر ان سے روک دیا جائے۔ (فقہاء ایک ضمنی وجہ یہ بھی بیان کرتے ہیں کہ چکنے اور روغنی برتنوں میں نبیذ جلد مخمّر ہو کر نشہ آور بن جاتا تھا۔)</p>
+
+<p><strong>ممانعت میں نرمی اور منسوخ ہونا (حدیث ۵۵۹۳ کا متن):</strong> حضرت عبداللہ بن عمرو رضی اللہ عنہما بیان کرتے ہیں کہ جب نبی کریم صلی اللہ علیہ وسلم نے پینے کے چند برتنوں سے منع فرمایا تو عرض کیا گیا کہ ہر آدمی کو مشک (<span class="inline-ar">سِقَاء</span>) میسر نہیں آتی۔ اس پر آپؐ نے ان کو ایسے گھڑے (<span class="inline-ar">الْجَرِّ غَيْرِ الْمُزَفَّتِ</span>) کے استعمال کی اجازت دے دی جو رال سے روغن شدہ نہ ہو۔ بعد ازاں جب صحابہؓ اور عرب معاشرے سے شراب کی عادت مکمل طور پر ختم ہو گئی تو آنحضرت صلی اللہ علیہ وسلم نے یہ پابندی منسوخ فرما دی اور ان برتنوں کا استعمال سب کے لیے جائز قرار دے دیا، البتہ نشہ آور مشروب کی حرمت دائمی ہے۔ آج تمام مکاتبِ فکر کے علماء ان برتنوں کے استعمال کے جواز پر متفق ہیں۔</p></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Four prohibited vessels (Bukhari #53, cited in #5593 <em>tashrih</em>):</strong>
+    <em>al-Ḥantam</em> (green glazed jar), <em>al-Dubbāʾ</em> (dried gourd), <em>al-Naqīr</em> (hollowed wood), <em>al-Muzaffat / al-Muqayyar</em> (pitch/resin-coated vessel).</li>
+  <li><strong>Primary reason (ReadHadith <em>tashrih</em>):</strong> Breaking the tribe’s deep-rooted habit of brewing alcohol (<em>sadd al-dharāʾiʿ</em> — closing the door to sin).</li>
+  <li><strong>Relaxation in #5593:</strong> People lacked leather waterskins (<em>siqāʾ</em>), so Prophet ﷺ allowed <strong>unpitched earthen jars</strong> (<em>al-jarr ghayr al-muzaffat</em>).</li>
+  <li><strong>Final ruling:</strong> Vessel ban was <strong>abrogated</strong> once alcohol habits vanished; vessels are completely <em>ḥalāl</em> today (consensus of Hanafi, Shafiʿi, etc.).</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Tribe:</strong> Delegation of <strong>ʿAbd al-Qays</strong> (branch of <strong>Rabiʿah</strong>).</li>
+  <li><strong>Parallel Bab 8 narrations:</strong> #5594 (Ali ra) and #5595 (ʿAʾishah ra).</li>
+  <li><strong>Commentary source:</strong> Hazrat Musleh Mauʿud (ra), <em>Islām aur Milkiyyat-e-Zamīn, Anwār al-ʿUlūm</em>, Vol. 21, pp. 467–468.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-5">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 5</span>
+        <span class="q-ref-tag">(5616)</span>
+        <span class="pill pill-slate">No تشریح on ReadHadith</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">5. کیا کھڑے ہو کر پانی پینا جائز ہے؟ دلیل دیں۔ نیز سنت نبوی کی تعریف پر نوٹ لکھیں۔ (5616)</h3>
+      <div class="q-title-en">Is it permissible to drink water while standing? Give evidence. Also write a note on the definition of Sunnah of the Prophet ﷺ. (5616)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5616</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5616" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5616 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۱۶ : الشُّرْبِ قَائِمًا</span> / <span dir="rtl" lang="ur">کھڑے کھڑے پانی پینا</span><br><span class="meta-en">16. To drink while standing</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۱۶, حدیث نمبر ۵۶۱۶, جلد نمبر 13 صفحہ نمبر ۵۵۶</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا آدَمُ حَدَّثَنَا شُعْبَةُ حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مَيْسَرَةَ سَمِعْتُ النَّزَّالَ بْنَ سَبْرَةَ يُحَدِّثُ عَنْ عَلِيٍّ ـ رضى الله عنه ـ أَنَّهُ صَلَّى الظُّهْرَ ثُمَّ قَعَدَ فِي حَوَائِجِ النَّاسِ فِي رَحَبَةِ الْكُوفَةِ حَتَّى حَضَرَتْ صَلاَةُ الْعَصْرِ ثُمَّ أُتِيَ بِمَاءٍ فَشَرِبَ وَغَسَلَ وَجْهَهُ وَيَدَيْهِ وَذَكَرَ رَأْسَهُ وَرِجْلَيْهِ ثُمَّ قَامَ فَشَرِبَ فَضْلَهُ وَهْوَ قَائِمٌ ثُمَّ قَالَ إِنَّ نَاسًا يَكْرَهُونَ الشُّرْبَ قَائِمًا وَإِنَّ النَّبِيَّ صلى الله عليه وسلم صَنَعَ مِثْلَ مَا صَنَعْتُ.</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">آدم (بن ابی ایاس) نے ہم سے بیان کیا کہ شعبہ نے ہمیں بتایا کہ عبدالملک بن میسرہ نے ہم سے بیان کیا کہ میں نے نزال بن سبرہ سے سنا۔ وہ حضرت علی رضی اللہ عنہ سے روایت کرتے ہیں کہ انہوں نے ظہر کی نماز پڑھی پھر کوفہ کی مسجد کے صحن میں لوگوں کی ضرورتوں کو پورا کرنے کے لئے بیٹھ گئے یہاں تک کہ عصر کی نماز کا وقت آگیا۔ پھر ان کے پاس پانی لایا گیا اور انہوں نے پیا اور اپنے منہ اور ہاتھوں کو دھویا اور راوی نے یہ بھی ذکر کیا کہ اپنے سر اور اپنے پاؤں کو دھویا۔ پھر کھڑے ہوگئے اور اپنے وضو سے بچا ہوا پانی پیا اور وہ کھڑے ہی تھے۔ پھر کہنے لگے: کچھ لوگ ایسے ہیں جو کھڑے ہو کر پانی پینے کو مکروہ سمجھتے ہیں، حالانکہ نبی ﷺ نے بھی ایسا ہی کیا تھا جیسے میں نے کیا۔</div>
+    </div>
+    
+    <div class="sub-box comm-note">
+      <div class="sub-box-label">Commentary Status on ReadHadith</div>
+      <p><strong>No Urdu commentary (<code>تشریح</code>) is available on ReadHadith for Sahih al-Bukhari 5616.</strong> No commentary has been fabricated; explanations below are clearly separated as text-based analysis and supplementary scholarly notes.</p>
+    </div>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>Part 1: Drinking Water While Standing (Bukhari #5616)</h5>
+<ul>
+  <li><strong>Key background &amp; incident:</strong> In Kufa, <strong>Hazrat ʿAlī (ra)</strong> offered the Zuhr prayer and sat in the courtyard (<em>raḥabah</em>) attending to people’s needs until Asr arrived. Water was brought to him; he drank, performed wudu (washing face, hands, wiping head, washing feet), then <strong>stood up and drank the leftover wudu water while standing</strong>. He deliberately taught those watching: <em>“Some people dislike (makrūh) drinking while standing, yet the Prophet ﷺ did just as I have done!”</em></li>
+  <li><strong>What this explicitly proves:</strong> Drinking while standing is <strong>permissible (<em>jāʾiz</em>)</strong> and <strong>not <em>ḥarām</em></strong>.</li>
+  <li><strong>Reconciling with narrations discouraging standing:</strong> Scholars reconcile narrations that praise sitting (and discourage standing) by explaining that <strong>sitting is better/preferable (<em>afḍal</em> / etiquette &amp; health)</strong>, while the Prophet ﷺ occasionally drank standing (as in Bukhari #5616, and also Zamzam water in other Sahih narrations) specifically to show <strong>permissibility (<em>bayān al-jawāz</em>)</strong> so people do not turn an etiquette into a sin!</li>
+  <li><strong>Note on commentary:</strong> ReadHadith has <strong>no Urdu commentary (<span class="inline-ur">تشریح</span>)</strong> on #5616; therefore, no notes on <em>Sunnat-e-Nabawī</em> appear on that page. Part 2 below is clearly provided as a standard, Jamia-level academic note on the definition of Sunnah.</li>
+</ul>
+
+<h5>Part 2: Definition of Sunnah of the Prophet ﷺ (<span class="inline-ur">سنتِ نبوی کی تعریف</span>)</h5>
+<ul>
+  <li><strong>Literal meaning:</strong> A way, path, or established practice (<span class="inline-ur">راستہ یا طریقہ</span>), as used consistently in Arabic lexicons, the Qur’an, and Hadith.</li>
+  <li><strong>Concluded definition of Sunnah:</strong> <strong>Sunnah</strong> is the <strong>continuous practical way (<span class="inline-ur">فعلی روش / عملی طریق</span>)</strong> of the Holy Prophet ﷺ—the deeds he regularly established, urged others to follow, and which reached us through the <strong>collective, uninterrupted living practice (<span class="inline-ur">اجماعی عملی تواتر</span>)</strong> of the Companions and subsequent generations, just as the Qur’an reached us through collective verbal transmission.</li>
+  <li><strong>Relationship with the Qur’an:</strong> The Qur’an is the <em>Word of Allah</em> (<span class="inline-ur">خدا تعالیٰ کا قول</span>), while the Sunnah is the <em>Action of the Messenger of Allah ﷺ</em> (<span class="inline-ur">رسول اللہ ﷺ کا فعل</span>). It stands second to the Qur’an in certainty and never contradicts it.</li>
+  <li><strong>Distinction from Hadith:</strong> Sunnah and Hadith are <strong>not synonymous</strong>. <strong>Hadith</strong> means transmitted verbal/written reports (<span class="inline-ur">زبانی روایت / خبرِ واحد</span>) compiled later through individual narrators, whereas <strong>Sunnah</strong> is the Prophet’s ﷺ living, continuously practiced example. Because Hadith comes as individual reports, it can be open to doubt or conflict with the Qur’an, whereas established Sunnah carries practical certainty.</li>
+</ul>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>حصہ اول — کھڑے ہو کر پانی پینے کا حکم اور دلیل (صحیح بخاری ۵۶۱۶):</strong> اسلام میں کھڑے ہو کر پانی پینا <strong>جائز</strong> ہے اور حرام نہیں؛ البتہ عام حالات میں بیٹھ کر پینا زیادہ بہتر اور ادب و صحت کے مطابق ہے۔</p>
+
+<p>صحیح بخاری (۵۶۱۶) میں کوفہ کا واقعہ حضرت علی رضی اللہ عنہ سے مروی ہے کہ انہوں نے ظہر کی نماز پڑھی اور کوفہ کی مسجد کے صحن میں لوگوں کی حاجات و ضروریات پوری کرنے بیٹھ گئے یہاں تک کہ عصر کا وقت ہو گیا۔ پھر ان کے پاس پانی لایا گیا، انہوں نے پانی پیا اور وضو کیا (منہ، ہاتھ، سر اور پاؤں)۔ پھر <strong>کھڑے ہو گئے اور اپنے وضو سے بچا ہوا پانی کھڑے ہو کر پیا</strong> اور حاضرین کو تعلیم دینے کے لیے فرمایا:</p>
+<blockquote><span class="inline-ar">إِنَّ نَاسًا يَكْرَهُونَ الشُّرْبَ قَائِمًا، وَإِنَّ النَّبِيَّ ﷺ صَنَعَ مِثْلَ مَا صَنَعْتُ</span><br>ترجمہ: کچھ لوگ کھڑے ہو کر پانی پینے کو مکروہ سمجھتے ہیں، حالانکہ نبی کریم صلی اللہ علیہ وسلم نے بھی ویسا ہی کیا تھا جیسا میں نے کیا۔</blockquote>
+<p>محدثین اور فقہاء تمام احادیث میں یوں تطبیق دیتے ہیں کہ بیٹھ کر پانی پینا <strong>افضل اور اولیٰ</strong> ہے، جبکہ آنحضرت صلی اللہ علیہ وسلم نے بعض مواقع پر (جیسے اس حدیث میں) کھڑے ہو کر پانی پیا تا کہ <strong>بیانِ جواز</strong> ہو جائے اور امت اسے حرام یا ناجائز نہ سمجھ لے۔</p>
+
+<p><strong>حصہ دوم — سنتِ نبوی کی تعریف:</strong></p>
+<ul>
+  <li><strong>لغوی معنی:</strong> سنت کا مطلب <strong>راستہ یا طریقہ</strong> ہے، اور قرآن مجید، احادیث اور عربی لغات میں یہ ہمیشہ اسی معنی میں استعمال ہوا ہے۔</li>
+  <li><strong>حتمی تعریف:</strong> <strong>سنت</strong> سے مراد آنحضرت صلی اللہ علیہ وسلم کی وہ <strong>فعلی روش اور عملی طریق</strong> ہے جس پر آپؐ خود قائم ہوئے، دوسروں کو اس کی ترغیب دی، اور جو <strong>تواتر اور اجماعِ صحابہؓ</strong> کے ساتھ عملی طور پر امت میں جاری ہو کر ہم تک پہنچی ہے—بالکل اسی طرح جیسے قرآن مجید صحابہ کرامؓ کے اجماع اور قولی تواتر سے ہم تک پہنچا ہے۔</li>
+  <li><strong>قرآن اور سنت کا تعلق:</strong> قرآن مجید <strong>خدا تعالیٰ کا قول</strong> ہے اور سنتِ نبوی <strong>رسول اللہ صلی اللہ علیہ وسلم کا فعل</strong>۔ سنت یقینی مراتب میں قرآن مجید کے بعد دوسرے درجے پر ہے اور کبھی قرآن کریم کے خلاف نہیں ہوتی۔</li>
+  <li><strong>سنت اور حدیث میں فرق:</strong> سنت اور حدیث مترادف نہیں بلکہ دو الگ چیزیں ہیں۔ <strong>حدیث</strong> سے مراد وہ زبانی یا تحریری روایات (خبرِ واحد) ہیں جو مختلف راویوں کے ذریعے ہم تک پہنچیں، جن میں شبہ کی گنجائش ہو سکتی ہے؛ جبکہ <strong>سنت</strong> آپؐ کا وہ <strong>مشہود و متواتر عملی نمونہ</strong> ہے جو بلاواسطہ ہزاروں لاکھوں مسلمانوں کے عمل سے نسلاً بعد نسل منتقل ہوتا چلا آ رہا ہے۔</li>
+</ul></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Ruling (#5616):</strong> Drinking water while standing is <strong>permissible (<em>jāʾiz</em>)</strong>, though sitting is preferable (<em>afḍal</em>).</li>
+  <li><strong>Evidence:</strong> Hazrat ʿAlī (ra) in Kufa’s courtyard drank leftover wudu water <strong>standing</strong> and stated the Prophet ﷺ did the same.</li>
+  <li><strong>Legal purpose:</strong> <em>Bayān al-jawāz</em> (demonstrating permissibility).</li>
+  <li><strong>Sunnah (literal):</strong> Way or path (<span class="inline-ur">راستہ یا طریقہ</span>).</li>
+  <li><strong>Sunnah (concluded definition):</strong> The Prophet’s ﷺ <strong>continuous practical way</strong> transmitted by collective, uninterrupted practice (<em>ijmāʿī ʿamalī tawātur</em>)—second to the Qur’an and never opposing it.</li>
+  <li><strong>Sunnah vs. Hadith:</strong> <strong>Not synonymous.</strong> Qur’an = Word of Allah; Sunnah = Action of the Prophet ﷺ (living practice); Hadith = transmitted verbal report (<em>khabar wāḥid</em>).</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Narrator chain key figures:</strong> Hazrat ʿAlī (ra) → Nazzāl ibn Sabrah → ʿAbd al-Malik ibn Maysarah → Shuʿbah → Ādam.</li>
+  <li><strong>ReadHadith commentary status:</strong> No <em>tashrih</em> on #5616.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-6">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 6</span>
+        <span class="q-ref-tag">(5620)</span>
+        <span class="pill pill-green">تشریح verified</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"فَقَالَ الْغُلَامُ وَاللَّهِ يَا رَسُولَ اللَّهِ لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا"</span> کیا واقعہ ہے؟ (5620)</h3>
+      <div class="q-title-en">What is the incident behind: "So the boy said: By Allah, O Messenger of Allah, I will not give preference to anyone over my share from you"? (5620)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5620</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5620" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5620 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۱۹ : هَلْ يَسْتَأْذِنُ الرَّجُلُ مَنْ عَنْ يَمِينِهِ، فِي الشُّرْبِ لِيُعْطِيَ الأَكْبَرَ</span> / <span dir="rtl" lang="ur">آدمی پینے کے متعلق اس شخص سے اجازت مانگے جو اس کے دائیں طرف ہو تا کہ وہ بڑے کو دے دے</span><br><span class="meta-en">19. The permission of the one on right to give the drink to an elder person first</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۱۹, حدیث نمبر ۵۶۲۰, جلد نمبر 13 صفحہ نمبر ۵۵۹</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا إِسْمَاعِيلُ قَالَ حَدَّثَنِي مَالِكٌ عَنْ أَبِي حَازِمِ بْنِ دِينَارٍ عَنْ سَهْلِ بْنِ سَعْدٍ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أُتِيَ بِشَرَابٍ فَشَرِبَ مِنْهُ وَعَنْ يَمِينِهِ غُلاَمٌ وَعَنْ يَسَارِهِ الأَشْيَاخُ. فَقَالَ لِلْغُلاَمِ أَتَأْذَنُ لِي أَنْ أُعْطِيَ هَؤُلاَءِ . فَقَالَ الْغُلاَمُ وَاللَّهِ يَا رَسُولَ اللَّهِ لاَ أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا. قَالَ فَتَلَّهُ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي يَدِهِ.</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">اسماعیل (بن ابی اویس) نے ہم سے بیان کیا۔ انہوں نے کہا کہ مالک نے مجھے بتایا۔ انہوں نے ابو حازم بن دینار سے، ابو حازم نے حضرت سہل بن سعد رضی اللہ عنہ سے روایت کی کہ رسول اللہ ﷺ کے پاس پینے کی کوئی چیز لائی گئی اور آپؐ نے اس سے پیا۔ اس وقت آپؐ کے داہنی طرف ایک لڑکا تھا اور آپؐ کے بائیں طرف بزرگ تھے۔ آپؐ نے لڑکے سے فرمایا: کیا تم اجازت دیتے ہو کہ ان کو دوں۔ لڑکے نے کہا: اللہ کی قسم یا رسول اللہ! جو میرا حصہ ہے آپؐ سے، اس میں تو میں کسی کو مقدم کرنے کا نہیں۔ حضرت سہلؓ کہتے تھے: تو رسول اللہ ﷺ نے اس کے ہاتھ میں پیالہ رکھ دیا۔</div>
+    </div>
+    
+    <details class="sub-box comm-box">
+      <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) <span class="comm-ref">— صحیح البخاری، جلد نمبر ۱۳، صفحہ ۵۶۰</span></span></summary>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur"><p><strong><span class="inline-ar" dir="rtl" lang="ar">هَلْ يَسْتَأْذِنُ الرَّجُلُ مَنْ عَنْ يَمِيْنِهِ فِي الشُّرْبِ لِيُعْطِيَ الْأَكْبَرَ</span>:</strong> آدمی پینے کے متعلق اس شخص سے اجازت مانگے جو اس کے دائیں طرف ہو تاکہ وہ بڑے کو دے دے۔ حضرت مصلح موعود رضی اللہ عنہ فرماتے ہیں:</p>
+<blockquote>’’رسول کریم صلی اللہ علیہ وآلہٖ وسلم کو تو اس بات کا اتنا خیال تھا کہ ایک دفعہ آپ کی مجلس میں بہت سے صحابہؓ بیٹھے تھے کوئی شخص آپ کے لئے کچھ دودھ لے کر آیا اور کہا: یَا <span class="inline-ar" dir="rtl" lang="ar">رَسُوْلَ</span> اللّٰہ (صلی اللہ علیہ وسلم) یہ دودھ لے لیں۔ آپؐ نے اُس سے دودھ لے لیا اس میں سے تھوڑا سا پینے کے بعد آپ نے دائیں بائیں دیکھا، ممکن ہے کہ اس وقت تنگیِ رزق ہو یا آپ کو خیال آیا ہو کہ حضرت ابوبکرؓ کو کچھ تکلیف ہے کیونکہ اُن دنوں ان کی صحت کچھ کمزور تھی، آپ نے چاہا کہ وہ دودھ حضرت ابوبکرؓ کو دے دیا جائے مگر حضرت ابوبکرؓ آپ کے بائیں طرف بیٹھے تھے اور دائیں طرف ایک چھوٹا سا لڑکا بیٹھا تھا۔ رسول کریم صلی اللہ علیہ وسلم نے اُس لڑکے کو دیکھ کر فرمایا کہ حق تو دائیں طرف بیٹھنے کی وجہ سے تمہارا ہے مگر مَیں یہ دودھ حضرت ابوبکرؓ کو دینا چاہتا ہوں اور وہ بائیں بیٹھے ہیں اگر تم اجازت دو تو یہ دودھ مَیں حضرت ابوبکرؓ کو دے دوں۔ وہ لڑکا کہنے لگا اگر حق دائیں والے کا ہے تو مَیں یہ تبرک نہ دوں گا۔ یہ ایک عشقیہ رنگ ہے اُس وقت اس لڑکے کو دودھ نظر نہیں آتا تھا بلکہ رسول کریم صلی اللہ علیہ وسلم کا تبرک نظر آتا تھا جب اس لڑکے نے یہ کہا کہ میں یہ تبرک نہیں چھوڑتا تو آپ نے وہ دودھ اسی لڑکے کو دے دیا۔ عام طور پر اتنے چھوٹے لڑکوں کو مجلس میں دُور بٹھایا جاتا تھا مگر اُس دن وہ لڑکا اتفاقاً رسول کریم صلی اللہ علیہ وآلہٖ وسلم کے پاس بیٹھا تھا۔ اب دیکھ لو رسول کریم صلی اللہ علیہ وسلم کا دل چاہتا تھا کہ دودھ حضرت ابوبکرؓ کو دے دیں مگر آپ نے دائیں کو ملحوظ رکھا اور دودھ انہیں نہ دیا۔ اس سے معلوم ہوا کہ رسول کریم صلی اللہ علیہ وآلہٖ وسلم کو خاص طور پر دائیں کا خیال تھا۔‘‘ <span class="comm-ref">(دائیں کو بائیں پر فوقیت حاصل ہے، انوار العلوم جلد ۱۸ صفحہ ۴۹۰)</span></blockquote></div>
+    </details>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. Key Arabic Terms</h5>
+<ul>
+  <li><strong><span class="inline-ar">غُلَام</span> (<em>ghulām</em>):</strong> A young boy (historically identified in classic Hadith commentaries such as Fath al-Bari as the young <strong>ʿAbdullāh ibn ʿAbbās (ra)</strong>, though Bukhari #5620 simply says <em>ghulām</em>).</li>
+  <li><strong><span class="inline-ar">الأَشْيَاخ</span> (<em>al-ashyākh</em>):</strong> The elder companions (including Abu Bakr al-Siddiq (ra), as noted in ReadHadith’s commentary).</li>
+  <li><strong><span class="inline-ar">لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا</span>:</strong> “I will not prefer/give precedence to anyone over my share from you.”</li>
+  <li><strong><span class="inline-ar">فَتَلَّهُ فِي يَدِهِ</span> (<em>fatallahu fī yadihi</em>):</strong> “So he ﷺ placed/handed it firmly into his hand.”</li>
+</ul>
+
+<h5>2. Complete Chronological Incident</h5>
+<p>In a gathering of companions, a drink (noted as milk in ReadHadith’s commentary) was brought to the Prophet ﷺ. After drinking from it, he looked right and left. On his <strong>right side</strong> sat a young boy (<em>ghulām</em>), and on his <strong>left side</strong> sat senior companions (<em>al-ashyākh</em>—including Hazrat Abu Bakr (ra), whose health was somewhat weak at the time, per the commentary).</p>
+<p>By prophetic etiquette, the person sitting to the <strong>right</strong> holds the prior right when a cup is passed around. Out of respect for the elders—and desiring to honor/care for them—the Prophet ﷺ did <em>not</em> override the boy’s right. Instead, he graciously asked the boy’s <strong>permission</strong>: <em>“Do you permit me to give this to these (elders)?”</em></p>
+<p>The boy replied with deeply touching love and devotion: <strong>“By Allah, O Messenger of Allah! I will not give preference to anyone over my share of blessing from you!”</strong> ReadHadith’s commentary beautifully remarks that this was a state of pure spiritual love (<em>ʿishqiyyah rang</em>)—the boy did not see mere milk, he saw the <em>tabarruk</em> (blessed leftover) of the Prophet ﷺ. Respecting the boy’s right and honoring his love, the Prophet ﷺ immediately placed the cup directly into the boy’s hand!</p>
+
+<h5>3. Key Rulings &amp; Social Wisdom</h5>
+<ul>
+  <li><strong>Priority of the right side (<span class="inline-ur">دائیں کو بائیں پر فوقیت</span>):</strong> When passing drinks or items in a gathering, begin from the right.</li>
+  <li><strong>Respecting the rights of children:</strong> A child sitting on the right holds a real, enforceable right—even over distinguished elders like Abu Bakr (ra)—and cannot be bypassed without his voluntary consent.</li>
+  <li><strong>Asking permission to defer to elders:</strong> One may politely <em>ask permission</em> from the person on the right to pass first to an elder, but if he declines, his right stands.</li>
+  <li><strong>Devotion (<em>ḥubb al-Rasūl ﷺ</em>):</strong> True love of the Prophet ﷺ cherishes even the smallest blessing connected to him.</li>
+</ul>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>پورا واقعہ (صحیح بخاری ۵۶۲۰):</strong> یہ ایمان افروز واقعہ حضرت سہل بن سعد رضی اللہ عنہ سے مروی ہے کہ ایک مرتبہ رسول اللہ صلی اللہ علیہ وسلم کی مجلس میں آپؐ کے پاس پینے کی کوئی چیز (تشریح کے مطابق دودھ) لائی گئی۔ آپؐ نے اس میں سے کچھ نوش فرمایا۔ اس وقت آپؐ کے <strong>دائیں جانب ایک کم سن لڑکا</strong> (شُرّاح کے مطابق حضرت عبداللہ بن عباسؓ، تاہم متن میں لفظ <span class="inline-ar">غُلَام</span> آیا ہے) بیٹھا تھا اور <strong>بائیں جانب بزرگ صحابہؓ</strong> تشریف فرما تھے۔</p>
+
+<p>چونکہ پیالہ دائیں جانب سے گھمانے کی بنا پر اس لڑکے کا حق پہلے بنتا تھا، مگر دوسری طرف بزرگ صحابہؓ بائیں جانب بیٹھے تھے، اس لیے آنحضرت صلی اللہ علیہ وسلم نے بزرگوں کے ادب اور چھوٹے کے حق دونوں کو کمال حسن سے ملحوظ رکھتے ہوئے اس لڑکے سے اجازت طلب فرمائی: <span class="inline-ar">أَتَأْذَنُ لِي أَنْ أُعْطِيَ هَؤُلَاءِ</span> (کیا تم مجھے اجازت دیتے ہو کہ میں یہ پیالہ ان بزرگوں کو دے دوں؟)۔ اس پر لڑکے نے کمال محبت اور غیرتِ ایمانی کے ساتھ عرض کیا:</p>
+<blockquote><span class="inline-ar">وَاللَّهِ يَا رَسُولَ اللَّهِ! لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا</span><br>ترجمہ: اللہ کی قسم یا رسول اللہ! جو میرا حصہ (تبرک) آپؐ سے ہے، اس میں تو میں کسی کو اپنے اوپر مقدم نہیں کر سکتا۔</blockquote>
+<p>حضرت سہلؓ فرماتے ہیں کہ یہ جواب سن کر رسول اللہ صلی اللہ علیہ وسلم نے وہ پیالہ فوراً اسی لڑکے کے ہاتھ میں رکھ دیا (<span class="inline-ar">فَتَلَّهُ فِي يَدِهِ</span>)۔</p>
+
+<p><strong>اردو تشریح کے اہم نکات (انوار العلوم جلد ۱۸، صفحہ ۴۹۰):</strong> حضرت مصلح موعود رضی اللہ عنہ اس واقعہ کی تشریح میں فرماتے ہیں کہ ممکن ہے اس وقت تنگیِ رزق ہو یا آنحضرت صلی اللہ علیہ وسلم کو حضرت ابوبکرؓ کا خیال آیا ہو کہ ان کی صحت ان دنوں کچھ کمزور تھی اور وہ بائیں طرف بیٹھے تھے۔ آپؐ کا دل چاہتا تھا کہ دودھ حضرت ابوبکرؓ کو دے دیں مگر آپؐ نے دائیں بیٹھے ہوئے بچے کے حق کو ملحوظ رکھا۔ اس لڑکے کا جواب <strong>’’ایک عشقیہ رنگ‘‘</strong> تھا؛ اس وقت اسے دودھ نہیں بلکہ رسول کریم صلی اللہ علیہ وسلم کا تبرک نظر آ رہا تھا۔</p>
+
+<p><strong>اخلاقی و شرعی اسباق:</strong> (۱) مجالس میں کھانے پینے کی چیزیں <strong>دائیں طرف</strong> سے دینا سنتِ نبوی ہے۔ (۲) <strong>بچوں کے حقوق کا احترام:</strong> حتیٰ کہ عظیم بزرگوں کے مقابلے میں بھی چھوٹے بچے کا جائز حق اس کی اجازت کے بغیر پامال نہیں کیا جا سکتا۔ (۳) بزرگوں کی رعایت کے لیے دائیں بیٹھے شخص سے شائستگی سے <strong>اجازت</strong> طلب کی جا سکتی ہے، لیکن انکار کی صورت میں اسی کا حق مقدم رہے گا۔</p></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Narrator (#5620):</strong> Sahl ibn Saʿd (ra), Bab 19.</li>
+  <li><strong>Positions:</strong> Young boy (<em>ghulām</em>) on the <strong>right</strong>; elders (<em>al-ashyākh</em>) on the <strong>left</strong>.</li>
+  <li><strong>Boy’s quote:</strong> “By Allah, O Messenger of Allah, I will not prefer anyone over my share from you.”</li>
+  <li><strong>Prophet’s ﷺ response:</strong> Placed the cup directly into the boy’s hand (<em>fatallahu fī yadihi</em>).</li>
+  <li><strong>Core rulings:</strong> (1) Right takes precedence over left; (2) You may ask permission to pass to an elder first; (3) Respect a child’s right even over great elders.</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Commentary detail (<em>Anwār al-ʿUlūm</em>, Vol. 18, p. 490):</strong> Drink described as <strong>milk</strong>; elder noted as <strong>Hazrat Abu Bakr (ra)</strong> (weak health at the time); boy’s response described as <strong><em>ʿishqiyyah rang</em></strong> (devotional love for Prophet’s ﷺ <em>tabarruk</em>).</li>
+  <li><strong>Classic commentary identity of boy (outside #5620 text):</strong> Often identified as young ʿAbdullāh ibn ʿAbbās (ra).</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-7">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 7</span>
+        <span class="q-ref-tag">(5631)</span>
+        <span class="pill pill-green">تشریح verified</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">7. رسول اللہ صلی اللہ علیہ وسلم پانی پیتے وقت کتنی بار سانس لیتے تھے؟ (5631)</h3>
+      <div class="q-title-en">How many times would the Messenger of Allah ﷺ breathe while drinking water? (5631)</div>
+      
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5631</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5631" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5631 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۲۶ : الشُّرْبِ بِنَفَسَيْنِ أَوْ ثَلاَثَةٍ</span> / <span dir="rtl" lang="ur">دو یا تین سانسوں میں پینا</span><br><span class="meta-en">26. Breathing twice or thrice while drinking</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۲۶, حدیث نمبر ۵۶۳۱, جلد نمبر 13 صفحہ نمبر ۵۶۸</span></div>
+      </div>
+    </div>
+    
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا أَبُو عَاصِمٍ وَأَبُو نُعَيْمٍ قَالاَ حَدَّثَنَا عَزْرَةُ بْنُ ثَابِتٍ قَالَ أَخْبَرَنِي ثُمَامَةُ بْنُ عَبْدِ اللَّهِ قَالَ كَانَ أَنَسٌ يَتَنَفَّسُ فِي الإِنَاءِ مَرَّتَيْنِ أَوْ ثَلاَثًا وَزَعَمَ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَتَنَفَّسُ ثَلاَثًا.</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">ابو عاصم اور ابو نعیم نے ہم سے بیان کیا۔ ان دونوں نے کہا: ہمیں عزرہ بن ثابت نے بتایا۔ عزرہ نے کہا: مجھے ثمامہ بن عبداللہ نے بتایا۔ وہ کہتے تھے: حضرت انسؓ برتن سے دو یا تین سانس لے کر پانی پیا کرتے تھے اور ان کا خیال تھا کہ نبی ﷺ تین بار سانس لے کر پیا کرتے تھے۔</div>
+    </div>
+    
+    <details class="sub-box comm-box">
+      <summary class="sub-box-label comm-summary"><span>اردو تشریح (Verbatim Commentary from ReadHadith) <span class="comm-ref">— صحیح البخاری، جلد نمبر ۱۳، صفحہ ۵۶۸</span></span></summary>
+      <div class="urdu-text commentary-body" dir="rtl" lang="ur"><p><strong><span class="inline-ar" dir="rtl" lang="ar">اَلشُّرْبُ بِنَفَسَيْنِ أَوْ ثَلَاثَةٍ</span>:</strong> دو یا تین سانسوں میں پینا۔ حضرت صاحبزادہ مرزا طاہر احمد (خلیفۃ المسیح الرابعؒ) فرماتے ہیں:</p>
+<blockquote>’’یکلخت ایک ہی سانس میں پانی پی جانا بھی جہاں انسان کی بے صبری اور بے وقرے پن کو ظاہر کرتا ہے وہاں صحت کے لیے بھی مضر ثابت ہو سکتا ہے۔ چنانچہ آنحضور صلی اللہ علیہ وسلم نے اس بد عادت سے بھی بڑے لطیف انداز میں منع فرمایا۔ حضرت ابن عباسؓ سے روایت ہے کہ رسول کریم صلی اللہ علیہ وسلم نے فرمایا تم ایک دم اونٹ کی طرح پانی نہ پیو۔ بلکہ دو تین مرتبہ دم لے کر پیو اور بسم اللہ کہو۔ جب پانی پینا شروع کرو تو بسم اللہ اور جب دوبارہ برتن منہ سے لگاؤ تو الحمد للہ کہو۔‘‘ <span class="comm-ref">(روزنامہ الفضل ۲۴ جنوری ۲۰۰۸ء، صفحہ ۴)</span></blockquote></div>
+    </details>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. Direct Answer from Bukhari #5631</h5>
+<p><strong>Three times (<span class="inline-ar">ثَلَاثًا</span>).</strong> Thumāmah ibn ʿAbdullāh reports that Hazrat Anas ibn Mālik (ra) used to drink taking <strong>two or three breaths</strong>, and stated that the Prophet ﷺ used to breathe <strong>three times</strong> while drinking.</p>
+
+<h5>2. Etiquette Clarification: Breathing <em>Outside</em> the Vessel</h5>
+<p>Note a crucial Hadith etiquette nuance: the phrase <span class="inline-ar">يَتَنَفَّسُ فِي الإِنَاءِ</span> means breathing <em>during</em> drinking from a cup—not exhaling <em>directly into</em> the water! Other authentic narrations (e.g., inside the very next/preceding chapters of Bukhari on prohibiting breathing inside the vessel) clarify that one takes the cup away from the mouth, breathes outside, and then drinks again.</p>
+
+<h5>3. Moral &amp; Health Wisdom (from ReadHadith’s Urdu Commentary)</h5>
+<p>The commentary cites <strong>Hazrat Khalifatul Masih IV (rh)</strong> (<em>Al-Faḍl</em>, 24 Jan 2008, p. 4):</p>
+<ul>
+  <li><strong>Etiquette &amp; dignity:</strong> Gulping all the water in a single breath displays impatience and lack of grace (<span class="inline-ur">بے صبری اور بے وقرے پن</span>).</li>
+  <li><strong>Health benefit:</strong> Drinking rapidly in one gulp can be harmful to physical health, whereas pausing to breathe keeps the stomach, throat, and breathing regulated.</li>
+  <li><strong>Prophetic advice cited (Ibn ʿAbbās ra):</strong> “Do not drink in one gulp like a camel; rather drink in two or three pauses, say <em>Bismillāh</em> when you begin drinking, and say <em>Al-ḥamdulillāh</em> when you finish / pull the vessel away.”</li>
+</ul>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>مختصر و واضح جواب:</strong> آنحضرت صلی اللہ علیہ وسلم پانی پیتے وقت عموماً <strong>تین بار سانس</strong> لیا کرتے تھے (<span class="inline-ar">كَانَ يَتَنَفَّسُ ثَلَاثًا</span>)۔</p>
+
+<p><strong>صحیح بخاری (۵۶۳۱) کا حوالہ:</strong> کتاب الاشربہ کے باب ۲۶ (<span class="inline-ar">الشُّرْبِ بِنَفَسَيْنِ أَوْ ثَلَاثَةٍ</span> — دو یا تین سانسوں میں پینا) میں ثمامہ بن عبداللہ سے روایت ہے کہ حضرت انس بن مالک رضی اللہ عنہ برتن سے پانی پیتے وقت دو یا تین بار سانس لیا کرتے تھے اور وہ بیان فرماتے تھے کہ <strong>نبی کریم صلی اللہ علیہ وسلم تین بار سانس لے کر پیا کرتے تھے۔</strong> (واضح رہے کہ مراد برتن کو منہ سے ہٹا کر باہر سانس لینا ہے، کیونکہ پانی کے اندر پھونکنے یا سانس چھوڑنے سے دیگر احادیث میں منع فرمایا گیا ہے۔)</p>
+
+<p><strong>حکمت اور آداب (اردو تشریح کی روشنی میں):</strong> حضرت صاحبزادہ مرزا طاہر احمد خلیفۃ المسیح الرابعؒ (روزنامہ الفضل ۲۴ جنوری ۲۰۰۸ء، صفحہ ۴) اس کی حکمت بیان کرتے ہوئے فرماتے ہیں کہ:</p>
+<ul>
+  <li><strong>ادب و وقار:</strong> ایک ہی سانس میں یکلخت پانی پی جانا انسان کی بے صبری اور بے وقرے پن کو ظاہر کرتا ہے۔</li>
+  <li><strong>صحت کے فوائد:</strong> ایک دم سارا پانی پینا صحت کے لیے بھی مضر ثابت ہو سکتا ہے، جبکہ دو تین سانسوں میں ٹھہر ٹھہر کر پینا جسمانی صحت کے لیے مفید ہے۔</li>
+  <li><strong>ذکرِ الٰہی کی تعلیم:</strong> تشریح میں حضرت ابن عباسؓ کی روایت نقل ہے کہ حضورؐ نے فرمایا: اونٹ کی طرح ایک ہی سانس میں پانی نہ پیو بلکہ دو یا تین مرتبہ دم لے کر پیو؛ جب پینا شروع کرو تو <strong>بسم اللہ</strong> کہو اور جب ختم کر کے برتن ہٹاؤ تو <strong>الحمد للہ</strong> کہو۔</li>
+</ul></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Answer (#5631):</strong> The Prophet ﷺ breathed <strong>3 times</strong> (<span class="inline-ar">ثَلَاثًا</span>) while drinking.</li>
+  <li><strong>Hazrat Anas’s (ra) practice:</strong> 2 or 3 breaths (<span class="inline-ar">مَرَّتَيْنِ أَوْ ثَلَاثًا</span>).</li>
+  <li><strong>Important etiquette:</strong> Move the cup <em>away from the mouth</em> to breathe (do not exhale into the water).</li>
+  <li><strong>Wisdom (ReadHadith <em>tashrih</em>):</strong> Avoids impatience/indignity; protects health; reminds to say <em>Bismillāh</em> and <em>Al-ḥamdulillāh</em>.</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Transmitter:</strong> Thumāmah ibn ʿAbdullāh from Hazrat Anas (ra).</li>
+  <li><strong>Commentary source:</strong> Hazrat Khalifatul Masih IV (rh), <em>Al-Faḍl</em>, 24 Jan 2008, p. 4 (quoting Ibn ʿAbbās ra: “do not drink like a camel…”).</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+
+  <article class="question-block" id="ashriba-8">
+    <div class="q-header">
+      <div class="q-header-top">
+        <span class="q-book-tag" dir="rtl" lang="ur">کتاب الاشربہ • سوال 8</span>
+        <span class="q-ref-tag">(No Hadith # supplied)</span>
+        <span class="pill pill-slate">No تشریح on ReadHadith</span>
+      </div>
+      <h3 class="q-title-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ ﷺ فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا"</span> کس بارے میں بات ہو رہی ہے؟ تبرکات رکھنے کی اسلام میں کیا حقیقت ہے؟</h3>
+      <div class="q-title-en">What is being discussed in: "I gave the Messenger of Allah ﷺ to drink from this cup more than such-and-such times"? What is the reality/status of keeping relics (tabarrukāt) in Islam? (No Hadith number supplied)</div>
+      <div class="callout callout-amber">
+         <div class="callout-title">Source &amp; Numbering Verification Note</div>
+         <div><strong>Hadith Number Located &amp; Verified:</strong> No Hadith number was supplied in the question. Searching Sahih al-Bukhari locates this exact statement in <strong>Bukhari #5638</strong> (<em>Kitab al-Ashriba</em>, Bab 30, Vol. 13, p. 574). A parallel narration regarding the same repaired cup appears at <strong>Bukhari #3109</strong> (<em>Kitab Fard al-Khumus</em>, Bab 5). Both and #5637 (Sahl ibn Saʿd’s cup) were checked on ReadHadith; none carry a separate Urdu <code>تشریح</code> on ReadHadith.</div>
+       </div>
+    </div>
+    <section class="q-section section-b">
+      <h4 class="sec-heading"><span class="sec-letter">A</span> Relevant Hadith from Sahih al-Bukhari</h4>
+      
+  <div class="hadith-card">
+    <div class="hadith-meta">
+      <div class="meta-top">
+        <span class="badge badge-primary">Primary Narration</span>
+        <strong class="hadith-num">Sahih al-Bukhari #5638</strong>
+        <a class="source-link" href="https://readhadith.app/hadith/bukhari-5638" target="_blank" rel="noopener noreferrer">https://readhadith.app/hadith/bukhari-5638 ↗</a>
+      </div>
+      <div class="meta-grid">
+        <div><strong>Collection:</strong> Sahih al-Bukhari (صحیح البخاری)</div>
+        <div><strong>Kitab:</strong> <span dir="rtl" lang="ar">كتاب الأشربة</span> (Kitab-ul-Ashribah)</div>
+        <div class="meta-wide"><strong>Bab:</strong> <span dir="rtl" lang="ar">باب ۳۰ : الشُّرْبِ مِنْ قَدَحِ النَّبِيِّ صلى الله عليه وسلم وَآنِيَتِهِ</span> / <span dir="rtl" lang="ur">نبی صلی اللہ علیہ وسلم کے پیالے اور آپؐ کے برتن سے پینا</span><br><span class="meta-en">30. To drink in the drinking bowl of the Prophet (saws)</span></div>
+        <div class="meta-wide"><strong>ReadHadith Ref:</strong> <span dir="rtl" lang="ur">صحیح البخاری, كتاب الأشربة, باب نمبر ۳۰, حدیث نمبر ۵۶۳۸, جلد نمبر 13 صفحہ نمبر ۵۷۴</span></div>
+      </div>
+    </div>
+    <div class="sub-box bab-comm-box">
+         <div class="sub-box-label">تشریح الباب (Chapter Heading Note) — ReadHadith</div>
+         <div class="arabic-text" dir="rtl" lang="ar">وَقَالَ أَبُو بُرْدَةَ قَالَ لِي عَبْدُ اللهِ بْنُ سَلَامٍ أَلَا أَسْقِيْكَ فِي قَدَحٍ شَرِبَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِيْهِ.</div>
+         <div class="urdu-text" dir="rtl" lang="ur">اور ابو بردہ (عامر بن ابی موسیٰ اشعری) کہتے تھے کہ حضرت عبداللہ بن سلام نے مجھے کہا: کیا میں تمہیں ایسے پیالے میں پانی نہ پلاؤں جس میں نبی صلی اللہ علیہ وسلم نے پیا تھا۔</div>
+       </div>
+    <div class="sub-box arabic-box">
+      <div class="sub-box-label">Arabic Text (المتن العربي)</div>
+      <div class="arabic-text" dir="rtl" lang="ar">حَدَّثَنَا الْحَسَنُ بْنُ مُدْرِكٍ قَالَ حَدَّثَنِي يَحْيَى بْنُ حَمَّادٍ أَخْبَرَنَا أَبُو عَوَانَةَ عَنْ عَاصِمٍ الأَحْوَلِ قَالَ رَأَيْتُ قَدَحَ النَّبِيِّ صلى الله عليه وسلم عِنْدَ أَنَسِ بْنِ مَالِكٍ وَكَانَ قَدِ انْصَدَعَ فَسَلْسَلَهُ بِفِضَّةٍ قَالَ وَهْوَ قَدَحٌ جَيِّدٌ عَرِيضٌ مِنْ نُضَارٍ. قَالَ قَالَ أَنَسٌ لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا. قَالَ وَقَالَ ابْنُ سِيرِينَ إِنَّهُ كَانَ فِيهِ حَلْقَةٌ مِنْ حَدِيدٍ فَأَرَادَ أَنَسٌ أَنْ يَجْعَلَ مَكَانَهَا حَلْقَةً مِنْ ذَهَبٍ أَوْ فِضَّةٍ فَقَالَ لَهُ أَبُو طَلْحَةَ لاَ تُغَيِّرَنَّ شَيْئًا صَنَعَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم فَتَرَكَهُ.</div>
+    </div>
+    <div class="sub-box urdu-tr-box">
+      <div class="sub-box-label">Urdu Translation (اردو ترجمہ — ReadHadith)</div>
+      <div class="urdu-text" dir="rtl" lang="ur">حسن بن مدرک نے ہمیں بتایا۔ انہوں نے کہا کہ یحيٰ بن حماد نے مجھ سے بیان کیا۔ ابوعوانہ نے ہمیں خبر دی۔ انہوں نے عاصم اَحول سے روایت کی۔ انہوں نے کہا: میں نے حضرت انس بن مالکؓ کے پاس نبی ﷺ کا پیالہ دیکھا اور وہ تڑخ گیا تھا تو انہوں نے اس کو چاندی کی تار سے جوڑ لیا تھا۔ عاصم کہتے تھے اور وہ پیالہ اچھا چوڑا عمدہ لکڑی کا بنا ہوا تھا، کہتے تھے۔ حضرت انسؓ نے کہا: میں نے رسول اللہ ﷺ کو اس پیالے میں اتنی اتنی بار سے بھی زیادہ پلایا۔ عاصم کہتے تھے اور ابن سیرین نے کہا: اس میں لوہے کا کنڈا بھی تھا تو حضرت انسؓ نے چاہا کہ اس کی جگہ سونے یا چاندی کا کنڈا لگا دے مگر حضرت ابوطلحہؓ نے ان سے کہا کہ کوئی ایسی چیز ہرگز نہ بدلانا کہ رسول اللہ ﷺ نے بنائی تھی تب انہوں نے اسے رہنے دیا۔</div>
+    </div>
+    
+    <div class="sub-box comm-note">
+      <div class="sub-box-label">Commentary Status on ReadHadith</div>
+      <p><strong>No Urdu commentary (<code>تشریح</code>) is available on ReadHadith for Sahih al-Bukhari 5638.</strong> No commentary has been fabricated; explanations below are clearly separated as text-based analysis and supplementary scholarly notes.</p>
+    </div>
+  </div>
+    </section>
+    <section class="q-section section-c">
+      <h4 class="sec-heading"><span class="sec-letter">B</span> Detailed Explanation (English)</h4>
+      <div class="english-body">
+<h5>1. What Is Being Discussed in the Quote? (Bukhari #5638)</h5>
+<p>The quote is about <strong>the wooden drinking cup (<span class="inline-ar">قَدَح</span>) of the Holy Prophet ﷺ</strong>, lovingly preserved by his longtime attendant <strong>Hazrat Anas ibn Mālik (ra)</strong> and viewed by the Tabiʿī <strong>ʿĀṣim al-Aḥwal</strong>. Key details in the narration:</p>
+<ul>
+  <li>The cup was wide and made of fine wood (<strong><span class="inline-ar">نُضَار</span> — <em>nuḍār</em></strong>, a prized reddish-yellow tamarisk/hardwood).</li>
+  <li>When it cracked (<span class="inline-ar">انْصَدَعَ</span>), it was repaired/bound with a thin band/chain of <strong>silver</strong> (<span class="inline-ar">فَسَلْسَلَهُ بِفِضَّةٍ</span>). (Note: #5638 says Anas repaired it; #3109 states the Prophet ﷺ himself had it bound with silver.)</li>
+  <li>Hazrat Anas (ra) proudly remarked: <em>“I gave the Messenger of Allah ﷺ to drink from this cup more than such-and-such times!”</em> (In parallel narrations, mentioning water, <em>nabīdh</em>, honey, and milk.)</li>
+  <li><strong>Abu Ṭalḥah’s (ra) striking remark:</strong> Ibn Sīrīn narrates that the cup also had an <strong>iron ring</strong> (<span class="inline-ar">حَلْقَةٌ مِنْ حَدِيدٍ</span>). Anas wanted to replace it with gold or silver out of love and honor, but his stepfather <strong>Abu Ṭalḥah (ra)</strong> stopped him: <strong>“Do not alter anything that the Messenger of Allah ﷺ made!”</strong> — so Anas left it untouched.</li>
+</ul>
+<p>Also notice the companion evidence in the same chapter: <strong>ʿAbdullāh ibn Salām</strong> offering Abu Burda water from the Prophet’s cup (Bab 30 heading), and <strong>Sahl ibn Saʿd (ra)</strong> preserving another cup used by the Prophet ﷺ, which Caliph <strong>ʿUmar ibn ʿAbd al-ʿAzīz</strong> later requested as a gift (#5637).</p>
+
+<h5>2. The Reality &amp; Boundaries of Keeping Relics (<em>Tabarrukāt</em>) in Islam</h5>
+<p><em>(Clearly distinguished from #5638, which has no ReadHadith <code>تشریح</code>.)</em> Islamic scholarship balances two truths with crystal clarity:</p>
+<ol>
+  <li><strong>Genuine relics kept out of love &amp; remembrance are permissible and established by Sahabah practice:</strong> Imam al-Bukhari explicitly titles Bab 5 of <em>Kitab Fard al-Khumus</em> (#3109) mentioning the Prophet’s ﷺ armor, staff, sword, cup, ring, hair, shoes, and utensils <em>“from which his companions and others sought blessing after his death”</em> (<span class="inline-ar">مِمَّا يَتَبَرَّكُ أَصْحَابُهُ وَغَيْرُهُمْ بَعْدَ وَفَاتِهِ</span>). Preserving authentic relics honors love for the Prophet ﷺ and connects generations to history.</li>
+  <li><strong>Strict guardrails against <em>shirk</em> (associating partners with Allah) &amp; superstition:</strong>
+    <ul>
+      <li>An object possesses <strong>no independent power</strong> to heal, grant benefit, or avert harm—all blessing (<em>barakah</em>) and power come solely from <strong>Allah</strong>.</li>
+      <li>Relics must <strong>never</strong> be worshipped, prayed to, bowed before, or treated as magical talismans.</li>
+      <li>One must guard against <strong>exaggeration (<em>ghuluww</em>)</strong>, commercialization, and <strong>unverified/forged relics</strong>, which have historically caused superstition.</li>
+      <li><strong>Supreme blessing is obedience:</strong> The greatest and truest <em>tabarruk</em> of the Prophet ﷺ is following his <strong>Qur’anic teachings and living Sunnah</strong> — not merely displaying physical artifacts.</li>
+    </ul>
+  </li>
+</ol>
+</div>
+    </section>
+    <section class="q-section section-d">
+      <h4 class="sec-heading"><span class="sec-letter">C</span> Examination-Ready Answer (Urdu) — <span dir="rtl" lang="ur">امتحانی جواب</span></h4>
+      <div class="urdu-exam-box" dir="rtl" lang="ur"><p><strong>حدیث کا موضوع اور واقعہ (صحیح بخاری ۵۶۳۸):</strong> یہ عبارت <strong>رسول اللہ صلی اللہ علیہ وسلم کے لکڑی کے پیالے (<span class="inline-ar">قَدَح</span>)</strong> کے بارے میں ہے جسے آپؐ کے خادمِ خاص حضرت انس بن مالک رضی اللہ عنہ نے نہایت محبت اور احترام کے ساتھ محفوظ رکھا تھا۔ تابعی عاصم احول بیان کرتے ہیں کہ میں نے حضرت انسؓ کے پاس نبی کریم صلی اللہ علیہ وسلم کا پیالہ دیکھا جو ایک عمدہ اور چوڑی لکڑی (<span class="inline-ar">نُضَار</span>) کا بنا ہوا تھا۔ وہ پیالہ تڑخ (چٹخ) گیا تھا تو اسے چاندی کی تار سے جوڑ لیا گیا تھا۔ حضرت انسؓ نے بڑے فخر و محبت سے فرمایا: <span class="inline-ar">لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ ﷺ فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا</span> یعنی میں نے رسول اللہ صلی اللہ علیہ وسلم کو اس پیالے میں اتنی اتنی بار سے بھی زیادہ پلایا ہے۔</p>
+
+<p>مزید برآں، ابن سیرین سے مروی ہے کہ اس پیالے میں <strong>لوہے کا ایک کنڈا</strong> بھی تھا۔ حضرت انسؓ نے عقیدت کے باعث چاہا کہ اس کی جگہ سونے یا چاندی کا کنڈا لگا دیں، لیکن حضرت ابوطلحہؓ نے منع کرتے ہوئے فرمایا: <strong>’’کوئی ایسی چیز ہرگز نہ بدلنا جو رسول اللہ صلی اللہ علیہ وسلم نے بنائی تھی۔‘‘</strong> چنانچہ حضرت انسؓ نے اسے اپنی اصل حالت پر ہی رہنے دیا۔ اسی باب میں حضرت عبداللہ بن سلامؓ اور حضرت سہل بن سعدؓ (حدیث ۵۶۳۷) کے پیالوں کا بھی ذکر ہے جن سے بعد کے صحابہؓ اور حضرت عمر بن عبدالعزیزؒ نے بھی پانی پیا۔</p>
+
+<p><strong>اسلام میں تبرکات رکھنے کی حقیقت اور شرعی حدود:</strong> <em>(نوٹ: ریڈ حدیث پر حدیث ۵۶۳۸ کے تحت الگ اردو تشریح درج نہیں؛ یہ وضاحت براہِ راست احادیثِ بخاری اور مسلمہ اسلامی عقیدہ توحید کی روشنی میں ہے:)</em></p>
+<ul>
+  <li><strong>اصلی تبرکات کی حفاظت کا جواز:</strong> انبیاء کرامؑ اور آنحضرت صلی اللہ علیہ وسلم کے حقیقی آثار و تبرکات کو محبت، یادگار اور تعظیم کے طور پر محفوظ رکھنا اور ان سے اللہ کے اذن سے برکت کی امید رکھنا صحابہ کرامؓ کے عمل اور صحیح بخاری کے عناوین (مثلاً کتاب فرض الخمس، باب ۵، حدیث ۳۱۰۹: <span class="inline-ar">مِمَّا يَتَبَرَّكُ أَصْحَابُهُ وَغَيْرُهُمْ بَعْدَ وَفَاتِهِ</span>) سے ثابت ہے۔</li>
+  <li><strong>توحید کا بنیادی تقاضا (شرک سے تحفظ):</strong> اسلام کی رو سے کسی مادی چیز میں بذاتِ خود نفع یا نقصان کی طاقت نہیں ہوتی۔ برکت صرف اللہ تعالیٰ کی طرف سے ہوتی ہے۔ تبرکات کی عبادت کرنا، انہیں سجدہ کرنا، ان سے دعائیں مانگنا یا جادو/منتر کی طرح ان پر بھروسہ کرنا صریح شرک اور حرام ہے۔</li>
+  <li><strong>غلو اور جعلی آثار سے اجتناب:</strong> دین میں غلو، بدعات اور غیر مصدقہ/جعلی تبرکات کی خرید و فروخت سے سختی سے بچنا چاہیے۔</li>
+  <li><strong>سب سے بڑا تبرک:</strong> حقیقی اور اعلیٰ ترین تبرک آنحضرت صلی اللہ علیہ وسلم کی ظاہری یادگاروں سے بڑھ کر آپؐ کی <strong>تعلیمات، قرآن کریم اور سنتِ مبارکہ کی عملی پیروی</strong> ہے۔</li>
+</ul></div>
+    </section>
+    <section class="q-section section-e">
+      <h4 class="sec-heading"><span class="sec-letter">D</span> Important Points to Memorize</h4>
+      <div class="memorize-grid">
+        <div class="mem-card mem-essential">
+          <h5>Essential Examination Points</h5>
+          <ul>
+  <li><strong>Hadith # located:</strong> <strong>Bukhari #5638</strong> (<em>Kitab al-Ashriba</em>, Bab 30).</li>
+  <li><strong>Object:</strong> The Prophet’s ﷺ wide wooden cup (made of <em>nuḍār</em> wood), cracked and bound with <strong>silver</strong>.</li>
+  <li><strong>Key names:</strong> <strong>Anas ibn Mālik (ra)</strong> (keeper), <strong>ʿĀṣim al-Aḥwal</strong> (saw it), <strong>Ibn Sīrīn</strong> (transmitter), <strong>Abu Ṭalḥah (ra)</strong> (forbade changing the iron ring).</li>
+  <li><strong>Tabarrukāt balanced ruling:</strong> Keeping authentic relics out of love/remembrance is permissible (proven by Sahabah &amp; #3109); <strong>never</strong> worship them, attribute independent power to them, or indulge in exaggeration/forgeries.</li>
+</ul>
+        </div>
+        <div class="mem-card mem-supp">
+          <h5>Supplementary &amp; Context Notes</h5>
+          <ul>
+  <li><strong>Parallel narrations:</strong> #5637 (Sahl ibn Saʿd’s cup given to Caliph ʿUmar ibn ʿAbd al-ʿAzīz) &amp; #3109 (<em>Kitab Fard al-Khumus</em>, Bab 5).</li>
+  <li><strong>Bab 30 heading quote:</strong> ʿAbdullāh ibn Salām offering Abu Burda a drink from the Prophet’s ﷺ cup.</li>
+  <li><strong>ReadHadith commentary status:</strong> No <em>tashrih</em> on #5638, #5637, or #3109.</li>
+</ul>
+        </div>
+      </div>
+    </section>
+  </article>
+    <nav class="page-nav" aria-label="Book navigation">
+      <a href="kitab-al-adahi.html">← Kitab al-Adahi</a>
+      <a class="page-nav-home" href="index.html">⌂ Home (All 60 Questions)</a>
+      <a href="kitab-al-marda.html">Kitab al-Marda →</a>
+    </nav>
+    <footer class="footer">
+      Compiled exclusively from verified Sahih al-Bukhari narrations and available Urdu commentaries (تشریح) on
+      <a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a>.
+      Where a narration had no Urdu commentary on ReadHadith, that limitation is explicitly documented and never fabricated.
+    </footer>
+  </main>
+  <script>
+    let activePanelId = null;
+    function closeMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (m) m.classList.remove('open');
+      if (b) { b.classList.remove('active'); b.setAttribute('aria-expanded', 'false'); b.textContent = '☰ Menu'; }
+    }
+    function toggleMobileMenu() {
+      const m = document.getElementById('topbar-collapsible');
+      const b = document.getElementById('btn-mobile-menu');
+      if (!m || !b) return;
+      const open = !m.classList.contains('open');
+      m.classList.toggle('open', open);
+      b.classList.toggle('active', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? '✕ Close' : '☰ Menu';
+      if (!open) closePanels();
+    }
+    function closePanels(keepMobile) {
+      const drawer = document.getElementById('q-drawer');
+      drawer.classList.remove('open');
+      document.querySelectorAll('.kitab-panel').forEach(p => p.classList.remove('open'));
+      document.querySelectorAll('.btn-kitab').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-expanded', 'false');
+        b.textContent = b.textContent.replace('▴', '▾');
+      });
+      activePanelId = null;
+      if (!keepMobile) closeMobileMenu();
+    }
+    function togglePanel(panelId) {
+      if (activePanelId === panelId) {
+        closePanels(true);
+        return;
+      }
+      closePanels(true);
+      const drawer = document.getElementById('q-drawer');
+      const panel = document.getElementById(panelId);
+      const btn = document.querySelector('[data-panel="' + panelId + '"]');
+      if (panel && btn) {
+        drawer.classList.add('open');
+        panel.classList.add('open');
+        btn.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = btn.textContent.replace('▾', '▴');
+        activePanelId = panelId;
+      }
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanels(); });
+    document.addEventListener('click', e => {
+      const wrap = document.getElementById('sticky-header-wrap');
+      if (wrap && !wrap.contains(e.target)) closePanels();
+    });
+    function applyThemeButtons(dark) {
+      const btn = document.getElementById('btn-theme');
+      const mBtn = document.getElementById('btn-theme-mobile');
+      if (btn) { btn.textContent = dark ? '☀️ Light' : '🌙 Dark'; btn.classList.toggle('active', dark); }
+      if (mBtn) { mBtn.textContent = dark ? '☀️' : '🌙'; mBtn.classList.toggle('active', dark); }
+    }
+    function toggleTheme() {
+      const dark = document.body.classList.toggle('dark-mode');
+      applyThemeButtons(dark);
+      try { localStorage.setItem('bukhari-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    }
+    function setMode(mode) {
+      document.body.classList.remove('mode-urdu', 'mode-english');
+      ['btn-all', 'btn-ur', 'btn-en'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.remove('active');
+      });
+      if (mode === 'urdu') {
+        document.body.classList.add('mode-urdu');
+        const el = document.getElementById('btn-ur'); if (el) el.classList.add('active');
+      } else if (mode === 'english') {
+        document.body.classList.add('mode-english');
+        const el = document.getElementById('btn-en'); if (el) el.classList.add('active');
+      } else {
+        mode = 'all';
+        const el = document.getElementById('btn-all'); if (el) el.classList.add('active');
+      }
+      try { localStorage.setItem('bukhari-mode', mode); } catch (e) {}
+    }
+    (function initPrefs() {
+      try {
+        if (localStorage.getItem('bukhari-theme') === 'dark') {
+          document.body.classList.add('dark-mode');
+          applyThemeButtons(true);
+        }
+        const savedMode = localStorage.getItem('bukhari-mode');
+        if (savedMode === 'urdu' || savedMode === 'english') setMode(savedMode);
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

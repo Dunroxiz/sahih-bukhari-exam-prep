@@ -1714,13 +1714,211 @@
         color: #fde68a;
       }
     }
+
+    /* Multi-page Navigation & Home Quick Links */
+    .topbar-left a.current-page,
+    .btn-kitab.current-page {
+      background: rgba(253, 230, 138, 0.22);
+      border-color: rgba(253, 230, 138, 0.55);
+      color: #fde68a;
+      font-weight: 700;
+    }
+
+    .home-quick-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin: 0 0 22px;
+    }
+
+    .home-book-card {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 12px 14px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-right: 4px solid var(--emerald-700);
+      border-radius: 9px;
+      text-decoration: none;
+      color: var(--emerald-900);
+      box-shadow: var(--shadow);
+      transition: transform 0.14s, border-color 0.14s, background 0.14s;
+    }
+
+    .home-book-card:hover {
+      transform: translateY(-1px);
+      background: var(--emerald-50);
+      border-color: var(--emerald-700);
+    }
+
+    .home-book-card.home-rev-card {
+      border-right-color: var(--gold-600);
+      background: var(--gold-50);
+    }
+
+    .home-book-card.home-rev-card:hover {
+      background: var(--gold-100);
+      border-color: var(--gold-600);
+    }
+
+    .home-book-card-ur {
+      font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+      font-size: 1.38rem;
+      line-height: 1.85;
+      text-align: right;
+      direction: rtl;
+    }
+
+    .home-book-card-en {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--emerald-800);
+    }
+
+    .home-rev-card .home-book-card-en { color: var(--gold-700); }
+
+    .home-book-card-meta {
+      font-size: 0.76rem;
+      color: var(--slate-600);
+    }
+
+    .page-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 0 8px;
+      padding: 14px 16px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .page-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: var(--emerald-50);
+      color: var(--emerald-900);
+      border: 1px solid var(--emerald-100);
+      transition: all 0.14s;
+    }
+
+    .page-nav a:hover {
+      background: var(--emerald-800);
+      color: var(--white);
+      border-color: var(--emerald-800);
+    }
+
+    .page-nav a.page-nav-home {
+      background: var(--gold-50);
+      color: var(--gold-700);
+      border-color: #fde68a;
+    }
+
+    .page-nav a.page-nav-home:hover {
+      background: var(--gold-600);
+      color: var(--white);
+      border-color: var(--gold-600);
+    }
+
+    .book-page-divider {
+      margin-top: 8px;
+      break-before: auto;
+      page-break-before: auto;
+    }
+
+    .book-divider-meta {
+      font-size: 0.84rem;
+      color: #d1fae5;
+      margin-top: 2px;
+    }
+
+    body.dark-mode .home-book-card {
+      background: #12201b;
+      border-color: #243b33;
+      border-right-color: #10b981;
+      color: #a7f3d0;
+    }
+
+    body.dark-mode .home-book-card:hover {
+      background: #172b24;
+      border-color: #10b981;
+    }
+
+    body.dark-mode .home-book-card.home-rev-card {
+      background: #231d0f;
+      border-color: #6b4e16;
+      border-right-color: #f59e0b;
+      color: #fde68a;
+    }
+
+    body.dark-mode .home-book-card-en { color: #6ee7b7; }
+    body.dark-mode .home-rev-card .home-book-card-en { color: #fde68a; }
+    body.dark-mode .home-book-card-meta { color: #9fb4ab; }
+
+    body.dark-mode .page-nav {
+      background: #12201b;
+      border-color: #243b33;
+    }
+
+    body.dark-mode .page-nav a {
+      background: #172b24;
+      color: #a7f3d0;
+      border-color: #2b4e41;
+    }
+
+    body.dark-mode .page-nav a:hover {
+      background: #10b981;
+      color: #0b1411;
+      border-color: #10b981;
+    }
+
+    body.dark-mode .page-nav a.page-nav-home {
+      background: #33270d;
+      color: #fde68a;
+      border-color: #92671a;
+    }
+
+    body.dark-mode .page-nav a.page-nav-home:hover {
+      background: #d97706;
+      color: #0b1411;
+      border-color: #f59e0b;
+    }
+
+    @media (max-width: 680px) {
+      .home-quick-bar {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .home-book-card { padding: 10px 10px; }
+      .home-book-card-ur { font-size: 1.2rem; }
+      .home-book-card-en { font-size: 0.78rem; }
+      .page-nav {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .page-nav a { justify-content: center; }
+    }
+
+    @media print {
+      .page-nav { display: none !important; }
+    }
 </style>
 </head>
 <body>
   <div class="sticky-header-wrap" id="sticky-header-wrap">
     <div class="topbar">
       <div class="topbar-mobile-row">
-        <span class="topbar-brand">Sahih al-Bukhari</span>
+        <a class="topbar-brand" href="#toc" style="padding:0;background:none;">Sahih al-Bukhari</a>
         <div class="mobile-controls">
           <button class="btn" id="btn-theme-mobile" onclick="toggleTheme()" title="Toggle dark/light mode" style="padding:4px 8px;font-size:0.84rem;">🌙</button>
           <button class="btn-mobile-menu" id="btn-mobile-menu" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="topbar-collapsible">☰ Menu</button>
@@ -1728,7 +1926,7 @@
       </div>
       <div class="topbar-collapsible" id="topbar-collapsible">
         <div class="topbar-left">
-          <a href="#toc" onclick="closePanels();closeMobileMenu()">TOC</a>
+          <a href="#toc" class="current-page" onclick="closePanels();closeMobileMenu()">TOC</a>
           <button class="btn-kitab" data-panel="panel-kitab-al-adahi" onclick="togglePanel('panel-kitab-al-adahi')" aria-expanded="false">Adahi (4) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-ashriba" onclick="togglePanel('panel-kitab-al-ashriba')" aria-expanded="false">Ashriba (8) ▾</button>
         <button class="btn-kitab" data-panel="panel-kitab-al-marda" onclick="togglePanel('panel-kitab-al-marda')" aria-expanded="false">Marda (4) ▾</button>
@@ -1755,25 +1953,25 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#adahi-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">5545</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. اضاحی کا کیا مطلب ہے اور اس کی کیا حکمت ہے، نیز عید کے دن کب قربانی کی جاتی ہے؟ (5545)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5545</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. اضاحی کا کیا مطلب ہے اور اس کی کیا حکمت ہے، نیز عید کے دن کب قربانی کی جاتی ہے؟ (5545)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adahi-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. اسلام میں کون سی تین قسم کی مساجد ہیں؟</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. اسلام میں کون سی تین قسم کی مساجد ہیں؟</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adahi-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5548</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا اسلام میں جائز ہے کہ کسی دوسرے کی طرف سے قربانی کریں؟ دلیل دیں۔ (5548)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5548</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا اسلام میں جائز ہے کہ کسی دوسرے کی طرف سے قربانی کریں؟ دلیل دیں۔ (5548)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adahi-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5570</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. کب تک قربانی کا گوشت کھایا جا سکتا ہے اور اس کی کیا حکمت ہے؟ (5570)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5570</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. کب تک قربانی کا گوشت کھایا جا سکتا ہے اور اس کی کیا حکمت ہے؟ (5570)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-ashriba">
@@ -1783,45 +1981,45 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#ashriba-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">5577</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. تین اشراط الساعہ (قیامت کی نشانیاں) بیان کریں۔ (5577)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5577</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. تین اشراط الساعہ (قیامت کی نشانیاں) بیان کریں۔ (5577)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">5578</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا شرابی یا زانی مومن ہوتا ہے؟ تشریح کریں۔ (5578)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5578</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا شرابی یا زانی مومن ہوتا ہے؟ تشریح کریں۔ (5578)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5585</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا ہر شراب حرام ہے؟ واضح کریں اور حدیث بیان کریں۔ (5585)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5585</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. کیا ہر شراب حرام ہے؟ واضح کریں اور حدیث بیان کریں۔ (5585)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5593</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. رسول اللہ صلی اللہ علیہ وسلم نے بعض برتنوں کو کیوں منع فرمایا؟ (5593)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5593</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. رسول اللہ صلی اللہ علیہ وسلم نے بعض برتنوں کو کیوں منع فرمایا؟ (5593)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-5" onclick="closePanels()">
-      <span class="kitab-q-num">Q5</span>
-      <span class="kitab-q-ref">5616</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا کھڑے ہو کر پانی پینا جائز ہے؟ دلیل دیں۔ نیز سنت نبوی کی تعریف پر نوٹ لکھیں۔ (5616)</span>
-    </a></li>
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5616</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا کھڑے ہو کر پانی پینا جائز ہے؟ دلیل دیں۔ نیز سنت نبوی کی تعریف پر نوٹ لکھیں۔ (5616)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-6" onclick="closePanels()">
-      <span class="kitab-q-num">Q6</span>
-      <span class="kitab-q-ref">5620</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"فَقَالَ الْغُلَامُ وَاللَّهِ يَا رَسُولَ اللَّهِ لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا"</span> کیا واقعہ ہے؟ (5620)</span>
-    </a></li>
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5620</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"فَقَالَ الْغُلَامُ وَاللَّهِ يَا رَسُولَ اللَّهِ لَا أُوثِرُ بِنَصِيبِي مِنْكَ أَحَدًا"</span> کیا واقعہ ہے؟ (5620)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-7" onclick="closePanels()">
-      <span class="kitab-q-num">Q7</span>
-      <span class="kitab-q-ref">5631</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">7. رسول اللہ صلی اللہ علیہ وسلم پانی پیتے وقت کتنی بار سانس لیتے تھے؟ (5631)</span>
-    </a></li>
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">5631</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. رسول اللہ صلی اللہ علیہ وسلم پانی پیتے وقت کتنی بار سانس لیتے تھے؟ (5631)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#ashriba-8" onclick="closePanels()">
-      <span class="kitab-q-num">Q8</span>
-      
-      <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ ﷺ فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا"</span> کس بارے میں بات ہو رہی ہے؟ تبرکات رکھنے کی اسلام میں کیا حقیقت ہے؟</span>
-    </a></li>
+        <span class="kitab-q-num">Q8</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"لَقَدْ سَقَيْتُ رَسُولَ اللَّهِ ﷺ فِي هَذَا الْقَدَحِ أَكْثَرَ مِنْ كَذَا وَكَذَا"</span> کس بارے میں بات ہو رہی ہے؟ تبرکات رکھنے کی اسلام میں کیا حقیقت ہے؟</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-marda">
@@ -1831,25 +2029,25 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#marda-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"مَا مِنْ مُصِيبَةٍ تُصِيبُ الْمُسْلِمَ إِلَّا كَفَّرَ اللَّهُ بِهَا عَنْهُ، حَتَّى الشَّوْكَةِ يُشَاكُهَا"</span> تشریح کریں۔</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"مَا مِنْ مُصِيبَةٍ تُصِيبُ الْمُسْلِمَ إِلَّا كَفَّرَ اللَّهُ بِهَا عَنْهُ، حَتَّى الشَّوْكَةِ يُشَاكُهَا"</span> تشریح کریں۔</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#marda-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">5653</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا ابْتَلَيْتُ عَبْدِي بِحَبِيبَتَيْهِ"</span> دو پیاری چیزوں سے کیا مراد ہے؟ اور ان کے بدلے میں کیا ہے؟ (5653)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5653</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا ابْتَلَيْتُ عَبْدِي بِحَبِيبَتَيْهِ"</span> دو پیاری چیزوں سے کیا مراد ہے؟ اور ان کے بدلے میں کیا ہے؟ (5653)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#marda-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5662, 5675</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. عیادت کے وقت رسول اللہ صلی اللہ علیہ وسلم کیا دعا فرماتے تھے؟ کوئی ایک لکھیں۔ (5662, 5675)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5662, 5675</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. عیادت کے وقت رسول اللہ صلی اللہ علیہ وسلم کیا دعا فرماتے تھے؟ کوئی ایک لکھیں۔ (5662, 5675)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#marda-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5671</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. کیا مومن کو مصیبت کی وجہ سے موت کی تمنا کرنے کی اجازت ہے؟ اس کی بجائے اسے کیا دعا کرنی چاہیے؟ (5671)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5671</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. کیا مومن کو مصیبت کی وجہ سے موت کی تمنا کرنے کی اجازت ہے؟ اس کی بجائے اسے کیا دعا کرنی چاہیے؟ (5671)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-tibb">
@@ -1859,50 +2057,50 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#tibb-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">5723</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ"</span> کیا مطلب ہے؟ (5723)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5723</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ"</span> کیا مطلب ہے؟ (5723)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">5734</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا طاعون خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> کی طرف سے عذاب ہے یا طاعون سے مرنے والا شہید ہے؟ واضح کریں۔ (5734)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5734</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. کیا طاعون خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> کی طرف سے عذاب ہے یا طاعون سے مرنے والا شہید ہے؟ واضح کریں۔ (5734)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5740</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"الْعَيْنُ حَقٌّ"</span> نظر بد کیا ہوتی ہے؟ (5740)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5740</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"الْعَيْنُ حَقٌّ"</span> نظر بد کیا ہوتی ہے؟ (5740)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5736, 5748</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. رقیہ کیا ہوتا ہے اور اس کے کیا اثرات ہوتے ہیں؟ نیز رسول اللہ صلی اللہ علیہ وسلم رات سونے سے پہلے کیا رقیہ کرتے تھے؟ (5736, 5748)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5736, 5748</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. رقیہ کیا ہوتا ہے اور اس کے کیا اثرات ہوتے ہیں؟ نیز رسول اللہ صلی اللہ علیہ وسلم رات سونے سے پہلے کیا رقیہ کرتے تھے؟ (5736, 5748)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-5" onclick="closePanels()">
-      <span class="kitab-q-num">Q5</span>
-      <span class="kitab-q-ref">5747</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"الرُّؤْيَا مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ"</span> کیا مطلب ہے؟ اگر برا خواب دیکھیں تو کیا کرنا چاہیے؟ (5747)</span>
-    </a></li>
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5747</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"الرُّؤْيَا مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ"</span> کیا مطلب ہے؟ اگر برا خواب دیکھیں تو کیا کرنا چاہیے؟ (5747)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-6" onclick="closePanels()">
-      <span class="kitab-q-num">Q6</span>
-      <span class="kitab-q-ref">5753</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"الشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ، وَالدَّارِ، وَالدَّابَّةِ"</span> اس حدیث سے کیا غلط مطلب نکالا جاتا ہے اور اس کا کیا رد ہے؟ (5753)</span>
-    </a></li>
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5753</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"الشُّؤْمُ فِي ثَلَاثٍ: فِي الْمَرْأَةِ، وَالدَّارِ، وَالدَّابَّةِ"</span> اس حدیث سے کیا غلط مطلب نکالا جاتا ہے اور اس کا کیا رد ہے؟ (5753)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-7" onclick="closePanels()">
-      <span class="kitab-q-num">Q7</span>
-      
-      <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا طب نبوی کوئی چیز ہے؟ واضح کریں۔</span>
-    </a></li>
+        <span class="kitab-q-num">Q7</span>
+        
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا طب نبوی کوئی چیز ہے؟ واضح کریں۔</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-8" onclick="closePanels()">
-      <span class="kitab-q-num">Q8</span>
-      <span class="kitab-q-ref">5767</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"إِنَّ مِنَ الْبَيَانِ لَسِحْرًا"</span> کیا مطلب ہے؟ (5767)</span>
-    </a></li>
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">5767</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"إِنَّ مِنَ الْبَيَانِ لَسِحْرًا"</span> کیا مطلب ہے؟ (5767)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#tibb-9" onclick="closePanels()">
-      <span class="kitab-q-num">Q9</span>
-      <span class="kitab-q-ref">5782</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">9. اگر کسی برتن میں مکھی گر جاتی ہے تو کیا کرنا چاہیے؟ (5782)</span>
-    </a></li>
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">5782</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. اگر کسی برتن میں مکھی گر جاتی ہے تو کیا کرنا چاہیے؟ (5782)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-libas">
@@ -1912,60 +2110,60 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#libas-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">5783</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. کیا لمبے کپڑے پہننا تکبر کی علامت ہے؟ وضاحت کریں۔ (5783)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5783</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. کیا لمبے کپڑے پہننا تکبر کی علامت ہے؟ وضاحت کریں۔ (5783)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">5796</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. آیت <span class="inline-ar" dir="rtl" lang="ar">"وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا"</span> (9:84) کس کے بارے میں نازل ہوئی؟ تفصیل سے لکھیں۔ (5796)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5796</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. آیت <span class="inline-ar" dir="rtl" lang="ar">"وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا"</span> (9:84) کس کے بارے میں نازل ہوئی؟ تفصیل سے لکھیں۔ (5796)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5801</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"لَا يَنْبَغِي هَذَا لِلْمُتَّقِينَ"</span> کیا واقعہ ہے؟ (5801)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5801</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"لَا يَنْبَغِي هَذَا لِلْمُتَّقِينَ"</span> کیا واقعہ ہے؟ (5801)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5810</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"وَاللَّهِ مَا سَأَلْتُهَا إِلَّا لِتَكُونَ كَفَنِي يَوْمَ أَمُوتُ"</span> کیا واقعہ ہے؟ کیا سبق ہے؟ (5810)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5810</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"وَاللَّهِ مَا سَأَلْتُهَا إِلَّا لِتَكُونَ كَفَنِي يَوْمَ أَمُوتُ"</span> کیا واقعہ ہے؟ کیا سبق ہے؟ (5810)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-5" onclick="closePanels()">
-      <span class="kitab-q-num">Q5</span>
-      <span class="kitab-q-ref">5811</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"سَبَقَكَ عُكَّاشَةُ"</span> کیا واقعہ ہے؟ کیا نتیجہ ہے؟ (5811)</span>
-    </a></li>
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">5811</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. <span class="inline-ar" dir="rtl" lang="ar">"سَبَقَكَ عُكَّاشَةُ"</span> کیا واقعہ ہے؟ کیا نتیجہ ہے؟ (5811)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-6" onclick="closePanels()">
-      <span class="kitab-q-num">Q6</span>
-      <span class="kitab-q-ref">5827</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"وَإِنْ زَنَى وَإِنْ سَرَقَ"</span> کیا واقعہ ہے؟ نیز اللہ کی وسیع رحمت اور مغفرت پر نوٹ لکھیں۔ (5827)</span>
-    </a></li>
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">5827</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"وَإِنْ زَنَى وَإِنْ سَرَقَ"</span> کیا واقعہ ہے؟ نیز اللہ کی وسیع رحمت اور مغفرت پر نوٹ لکھیں۔ (5827)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-7" onclick="closePanels()">
-      <span class="kitab-q-num">Q7</span>
-      <span class="kitab-q-ref">5839</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا مرد ریشم پہن سکتے ہیں؟ نیز کوئی استثنا ہے؟ نوٹ لکھیں۔ (5839)</span>
-    </a></li>
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">5839</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. کیا مرد ریشم پہن سکتے ہیں؟ نیز کوئی استثنا ہے؟ نوٹ لکھیں۔ (5839)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-8" onclick="closePanels()">
-      <span class="kitab-q-num">Q8</span>
-      <span class="kitab-q-ref">5844</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ يُوقِظُ صَوَاحِبَ الْحُجُرَاتِ"</span> کیا واقعہ ہے؟ (5844)</span>
-    </a></li>
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">5844</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ يُوقِظُ صَوَاحِبَ الْحُجُرَاتِ"</span> کیا واقعہ ہے؟ (5844)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-9" onclick="closePanels()">
-      <span class="kitab-q-num">Q9</span>
-      <span class="kitab-q-ref">5854</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">9. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ النَّبِيُّ ﷺ يُحِبُّ التَّيَمُّنَ فِي طُهُورِهِ وَتَرَجُّلِهِ وَتَنَعُّلِهِ"</span> کیا مطلب ہے؟ (5854)</span>
-    </a></li>
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">5854</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ النَّبِيُّ ﷺ يُحِبُّ التَّيَمُّنَ فِي طُهُورِهِ وَتَرَجُّلِهِ وَتَنَعُّلِهِ"</span> کیا مطلب ہے؟ (5854)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-10" onclick="closePanels()">
-      <span class="kitab-q-num">Q10</span>
-      <span class="kitab-q-ref">5872</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">10. رسول اللہ صلی اللہ علیہ وسلم نے انگوٹھی کیوں بنوائی؟ اس میں کیا سبق ہے؟ (5872)</span>
-    </a></li>
+        <span class="kitab-q-num">Q10</span>
+        <span class="kitab-q-ref">5872</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">10. رسول اللہ صلی اللہ علیہ وسلم نے انگوٹھی کیوں بنوائی؟ اس میں کیا سبق ہے؟ (5872)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#libas-11" onclick="closePanels()">
-      <span class="kitab-q-num">Q11</span>
-      <span class="kitab-q-ref">5891</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">11. <span class="inline-ar" dir="rtl" lang="ar">"الْفِطْرَةُ خَمْسٌ"</span> کیا چیزیں ہیں؟ (5891)</span>
-    </a></li>
+        <span class="kitab-q-num">Q11</span>
+        <span class="kitab-q-ref">5891</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">11. <span class="inline-ar" dir="rtl" lang="ar">"الْفِطْرَةُ خَمْسٌ"</span> کیا چیزیں ہیں؟ (5891)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-adab">
@@ -1975,100 +2173,100 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#adab-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">5970</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"أَيُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ"</span> کیا واقعہ ہے اور کون سے اعمال ہیں؟ (5970)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">5970</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"أَيُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ"</span> کیا واقعہ ہے اور کون سے اعمال ہیں؟ (5970)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">5973</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ"</span> ایک شخص اپنے والدین کو کیسے گالیاں دیتا ہے؟ (5973)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">5973</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ"</span> ایک شخص اپنے والدین کو کیسے گالیاں دیتا ہے؟ (5973)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">5975</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> نے کون سی تین چیزیں حرام قرار دی ہیں نیز کون سی تین چیزوں کو ناپسند فرمایا ہے؟ (5975)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">5975</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. خدا <span class="inline-ar" dir="rtl" lang="ar">تعالیٰ</span> نے کون سی تین چیزیں حرام قرار دی ہیں نیز کون سی تین چیزوں کو ناپسند فرمایا ہے؟ (5975)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">5997</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ لَا يَرْحَمُ لَا يُرْحَمُ"</span> کیا واقعہ ہے اور کیوں فرمایا؟ (5997)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">5997</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"مَنْ لَا يَرْحَمُ لَا يُرْحَمُ"</span> کیا واقعہ ہے اور کیوں فرمایا؟ (5997)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-5" onclick="closePanels()">
-      <span class="kitab-q-num">Q5</span>
-      <span class="kitab-q-ref">6009</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا جانور سے نیک سلوک کرنے کا بھی کوئی اجر ہے؟ (6009)</span>
-    </a></li>
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">6009</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. کیا جانور سے نیک سلوک کرنے کا بھی کوئی اجر ہے؟ (6009)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-6" onclick="closePanels()">
-      <span class="kitab-q-num">Q6</span>
-      <span class="kitab-q-ref">6039</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ فِي مِهْنَةِ أَهْلِهِ"</span> پوری حدیث کیا ہے اور اس سے کیا سبق ملتا ہے؟ (6039)</span>
-    </a></li>
+        <span class="kitab-q-num">Q6</span>
+        <span class="kitab-q-ref">6039</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">6. <span class="inline-ar" dir="rtl" lang="ar">"كَانَ فِي مِهْنَةِ أَهْلِهِ"</span> پوری حدیث کیا ہے اور اس سے کیا سبق ملتا ہے؟ (6039)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-7" onclick="closePanels()">
-      <span class="kitab-q-num">Q7</span>
-      <span class="kitab-q-ref">6051</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">7. <span class="inline-ar" dir="rtl" lang="ar">"ذُو الْيَدَيْنِ"</span> کون تھے، پورا واقعہ لکھیں اور تشریح کریں۔ (6051)</span>
-    </a></li>
+        <span class="kitab-q-num">Q7</span>
+        <span class="kitab-q-ref">6051</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">7. <span class="inline-ar" dir="rtl" lang="ar">"ذُو الْيَدَيْنِ"</span> کون تھے، پورا واقعہ لکھیں اور تشریح کریں۔ (6051)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-8" onclick="closePanels()">
-      <span class="kitab-q-num">Q8</span>
-      <span class="kitab-q-ref">6054</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"شَرَّ النَّاسِ"</span> کون ہے اور کیوں؟ (6054)</span>
-    </a></li>
+        <span class="kitab-q-num">Q8</span>
+        <span class="kitab-q-ref">6054</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">8. <span class="inline-ar" dir="rtl" lang="ar">"شَرَّ النَّاسِ"</span> کون ہے اور کیوں؟ (6054)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-9" onclick="closePanels()">
-      <span class="kitab-q-num">Q9</span>
-      <span class="kitab-q-ref">6058</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">9. آپ نے ذوالوجہین (two-faced) کے بارے میں کیا فرمایا ہے اور کیوں؟ (6058)</span>
-    </a></li>
+        <span class="kitab-q-num">Q9</span>
+        <span class="kitab-q-ref">6058</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">9. آپ نے ذوالوجہین (two-faced) کے بارے میں کیا فرمایا ہے اور کیوں؟ (6058)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-10" onclick="closePanels()">
-      <span class="kitab-q-num">Q10</span>
-      <span class="kitab-q-ref">6061</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">10. تعریف کے متعلق کیا ارشاد ہے؟ تعریف کرنے کا کیا طریقہ ہے؟ (6061)</span>
-    </a></li>
+        <span class="kitab-q-num">Q10</span>
+        <span class="kitab-q-ref">6061</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">10. تعریف کے متعلق کیا ارشاد ہے؟ تعریف کرنے کا کیا طریقہ ہے؟ (6061)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-11" onclick="closePanels()">
-      <span class="kitab-q-num">Q11</span>
-      <span class="kitab-q-ref">6077</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">11. ایک مسلمان اپنے بھائی سے کتنی دیر کے لیے ناراض رہ سکتا ہے، اس کی کیا حکمت ہے؟ (6077)</span>
-    </a></li>
+        <span class="kitab-q-num">Q11</span>
+        <span class="kitab-q-ref">6077</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">11. ایک مسلمان اپنے بھائی سے کتنی دیر کے لیے ناراض رہ سکتا ہے، اس کی کیا حکمت ہے؟ (6077)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-12" onclick="closePanels()">
-      <span class="kitab-q-num">Q12</span>
-      <span class="kitab-q-ref">6069</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">12. رسول کریم ﷺ نے <span class="inline-ar" dir="rtl" lang="ar">الْمُجَاهِرِينَ</span> کے بارے میں کیا فرمایا ہے؟ (6069)</span>
-    </a></li>
+        <span class="kitab-q-num">Q12</span>
+        <span class="kitab-q-ref">6069</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">12. رسول کریم ﷺ نے <span class="inline-ar" dir="rtl" lang="ar">الْمُجَاهِرِينَ</span> کے بارے میں کیا فرمایا ہے؟ (6069)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-13" onclick="closePanels()">
-      <span class="kitab-q-num">Q13</span>
-      <span class="kitab-q-ref">6090</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">13. <span class="inline-ar" dir="rtl" lang="ar">"اللَّهُمَّ ثَبِّتْهُ وَاجْعَلْهُ هَادِيًا مَهْدِيًّا"</span> کیا واقعہ ہے اور اس سے کیا ثابت ہوتا ہے؟ (6090)</span>
-    </a></li>
+        <span class="kitab-q-num">Q13</span>
+        <span class="kitab-q-ref">6090</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">13. <span class="inline-ar" dir="rtl" lang="ar">"اللَّهُمَّ ثَبِّتْهُ وَاجْعَلْهُ هَادِيًا مَهْدِيًّا"</span> کیا واقعہ ہے اور اس سے کیا ثابت ہوتا ہے؟ (6090)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-14" onclick="closePanels()">
-      <span class="kitab-q-num">Q14</span>
-      <span class="kitab-q-ref">6115</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">14. رسول کریم ﷺ نے غصہ کو کم کرنے کا کیا طریقہ سکھایا ہے؟ (6115)</span>
-    </a></li>
+        <span class="kitab-q-num">Q14</span>
+        <span class="kitab-q-ref">6115</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">14. رسول کریم ﷺ نے غصہ کو کم کرنے کا کیا طریقہ سکھایا ہے؟ (6115)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-15" onclick="closePanels()">
-      <span class="kitab-q-num">Q15</span>
-      <span class="kitab-q-ref">6133</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">15. <span class="inline-ar" dir="rtl" lang="ar">"لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ"</span> ترجمہ اور تشریح کریں۔ (6133)</span>
-    </a></li>
+        <span class="kitab-q-num">Q15</span>
+        <span class="kitab-q-ref">6133</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">15. <span class="inline-ar" dir="rtl" lang="ar">"لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ"</span> ترجمہ اور تشریح کریں۔ (6133)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-16" onclick="closePanels()">
-      <span class="kitab-q-num">Q16</span>
-      <span class="kitab-q-ref">6135</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">16. مہمان کے کیا حقوق ہیں؟ کیا زبردستی مہمان نوازی کرائی جا سکتی ہے؟ (6135)</span>
-    </a></li>
+        <span class="kitab-q-num">Q16</span>
+        <span class="kitab-q-ref">6135</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">16. مہمان کے کیا حقوق ہیں؟ کیا زبردستی مہمان نوازی کرائی جا سکتی ہے؟ (6135)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-17" onclick="closePanels()">
-      <span class="kitab-q-num">Q17</span>
-      <span class="kitab-q-ref">6201</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">17. کیا حضرت عائشہ رضی اللہ عنہا نے حضرت جبرائیل علیہ السلام کو دیکھا تھا؟ (6201)</span>
-    </a></li>
+        <span class="kitab-q-num">Q17</span>
+        <span class="kitab-q-ref">6201</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">17. کیا حضرت عائشہ رضی اللہ عنہا نے حضرت جبرائیل علیہ السلام کو دیکھا تھا؟ (6201)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-18" onclick="closePanels()">
-      <span class="kitab-q-num">Q18</span>
-      <span class="kitab-q-ref">6204</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">18. ابو تراب کون تھے؟ اس سے ہمیں کیا پتا چلتا ہے؟ (6204)</span>
-    </a></li>
+        <span class="kitab-q-num">Q18</span>
+        <span class="kitab-q-ref">6204</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">18. ابو تراب کون تھے؟ اس سے ہمیں کیا پتا چلتا ہے؟ (6204)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#adab-19" onclick="closePanels()">
-      <span class="kitab-q-num">Q19</span>
-      <span class="kitab-q-ref">6216</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">19. <span class="inline-ar" dir="rtl" lang="ar">"افْتَحْ وَبَشِّرْهُ بِالْجَنَّةِ، عَلَى بَلْوَى تُصِيبُهُ"</span> کس کے بارے میں ہے اور کیا واقعہ ہے؟ (6216)</span>
-    </a></li>
+        <span class="kitab-q-num">Q19</span>
+        <span class="kitab-q-ref">6216</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">19. <span class="inline-ar" dir="rtl" lang="ar">"افْتَحْ وَبَشِّرْهُ بِالْجَنَّةِ، عَلَى بَلْوَى تُصِيبُهُ"</span> کس کے بارے میں ہے اور کیا واقعہ ہے؟ (6216)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-kitab-al-istidhan">
@@ -2078,30 +2276,30 @@
       </div>
       <ul class="kitab-q-list">
         <li><a class="kitab-q-item" href="#istidhan-1" onclick="closePanels()">
-      <span class="kitab-q-num">Q1</span>
-      <span class="kitab-q-ref">6239</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"لَا تَدْخُلُوا بُيُوتَ النَّبِيِّ"</span> والی آیت کب نازل ہوئی اور کیا واقعہ ہے؟ (6239)</span>
-    </a></li>
+        <span class="kitab-q-num">Q1</span>
+        <span class="kitab-q-ref">6239</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">1. <span class="inline-ar" dir="rtl" lang="ar">"لَا تَدْخُلُوا بُيُوتَ النَّبِيِّ"</span> والی آیت کب نازل ہوئی اور کیا واقعہ ہے؟ (6239)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#istidhan-2" onclick="closePanels()">
-      <span class="kitab-q-num">Q2</span>
-      <span class="kitab-q-ref">6241</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"لَطَعَنْتُ بِهِ فِي عَيْنِكَ"</span> کون سا واقعہ ہے اور اس سے کیا پتا چلتا ہے؟ (6241)</span>
-    </a></li>
+        <span class="kitab-q-num">Q2</span>
+        <span class="kitab-q-ref">6241</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">2. <span class="inline-ar" dir="rtl" lang="ar">"لَطَعَنْتُ بِهِ فِي عَيْنِكَ"</span> کون سا واقعہ ہے اور اس سے کیا پتا چلتا ہے؟ (6241)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#istidhan-3" onclick="closePanels()">
-      <span class="kitab-q-num">Q3</span>
-      <span class="kitab-q-ref">6245</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلَاثًا فَلَمْ يُؤْذَنْ لَهُ، فَلْيَرْجِعْ"</span> کا ترجمہ کریں اور حکمت تحریر کریں۔ (6245)</span>
-    </a></li>
+        <span class="kitab-q-num">Q3</span>
+        <span class="kitab-q-ref">6245</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">3. <span class="inline-ar" dir="rtl" lang="ar">"إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلَاثًا فَلَمْ يُؤْذَنْ لَهُ، فَلْيَرْجِعْ"</span> کا ترجمہ کریں اور حکمت تحریر کریں۔ (6245)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#istidhan-4" onclick="closePanels()">
-      <span class="kitab-q-num">Q4</span>
-      <span class="kitab-q-ref">6250</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"أَنَا أَنَا"</span> <span class="inline-ar" dir="rtl" lang="ar">كَأَنَّهُ كَرِهَهَا</span> اس حدیث سے ہمیں کیا پتا چلتا ہے؟ (6250)</span>
-    </a></li>
+        <span class="kitab-q-num">Q4</span>
+        <span class="kitab-q-ref">6250</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">4. <span class="inline-ar" dir="rtl" lang="ar">"أَنَا أَنَا"</span> <span class="inline-ar" dir="rtl" lang="ar">كَأَنَّهُ كَرِهَهَا</span> اس حدیث سے ہمیں کیا پتا چلتا ہے؟ (6250)</span>
+      </a></li>
         <li><a class="kitab-q-item" href="#istidhan-5" onclick="closePanels()">
-      <span class="kitab-q-num">Q5</span>
-      <span class="kitab-q-ref">6263/6264</span>
-      <span class="kitab-q-ur" dir="rtl" lang="ur">5. مصافحہ اور معانقہ کرنے کے متعلق احادیث سے کیا ثابت ہے؟ (6263/6264)</span>
-    </a></li>
+        <span class="kitab-q-num">Q5</span>
+        <span class="kitab-q-ref">6263/6264</span>
+        <span class="kitab-q-ur" dir="rtl" lang="ur">5. مصافحہ اور معانقہ کرنے کے متعلق احادیث سے کیا ثابت ہے؟ (6263/6264)</span>
+      </a></li>
       </ul>
     </div>
       <div class="kitab-panel" id="panel-revision">
@@ -2117,7 +2315,6 @@
     </div>
     </nav>
   </div>
-
   <main class="container">
     <header class="cover">
       <div class="cover-kicker">Jamia-Level Hadith Examination Preparation</div>
@@ -2130,7 +2327,6 @@
         <div><strong>Prepared Date</strong>December 22, 2026</div>
       </div>
     </header>
-
     <nav class="toc-panel" id="toc">
     <h2>Table of Contents &amp; Source Verification Status</h2>
     <p class="toc-legend">
@@ -8429,14 +8625,12 @@
   </details>
 </section>
 
-
     <footer class="footer">
       Compiled exclusively from verified Sahih al-Bukhari narrations and available Urdu commentaries (تشریح) on
       <a href="https://readhadith.app/" target="_blank" rel="noopener noreferrer">readhadith.app</a>.
       Where a narration had no Urdu commentary on ReadHadith, that limitation is explicitly documented and never fabricated.
     </footer>
   </main>
-
   <script>
     let activePanelId = null;
     function closeMobileMenu() {
@@ -8502,27 +8696,34 @@
       applyThemeButtons(dark);
       try { localStorage.setItem('bukhari-theme', dark ? 'dark' : 'light'); } catch (e) {}
     }
-    (function initTheme() {
+    function setMode(mode) {
+      document.body.classList.remove('mode-urdu', 'mode-english');
+      ['btn-all', 'btn-ur', 'btn-en'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.remove('active');
+      });
+      if (mode === 'urdu') {
+        document.body.classList.add('mode-urdu');
+        const el = document.getElementById('btn-ur'); if (el) el.classList.add('active');
+      } else if (mode === 'english') {
+        document.body.classList.add('mode-english');
+        const el = document.getElementById('btn-en'); if (el) el.classList.add('active');
+      } else {
+        mode = 'all';
+        const el = document.getElementById('btn-all'); if (el) el.classList.add('active');
+      }
+      try { localStorage.setItem('bukhari-mode', mode); } catch (e) {}
+    }
+    (function initPrefs() {
       try {
         if (localStorage.getItem('bukhari-theme') === 'dark') {
           document.body.classList.add('dark-mode');
           applyThemeButtons(true);
         }
+        const savedMode = localStorage.getItem('bukhari-mode');
+        if (savedMode === 'urdu' || savedMode === 'english') setMode(savedMode);
       } catch (e) {}
     })();
-    function setMode(mode) {
-      document.body.classList.remove('mode-urdu', 'mode-english');
-      ['btn-all', 'btn-ur', 'btn-en'].forEach(id => document.getElementById(id).classList.remove('active'));
-      if (mode === 'urdu') {
-        document.body.classList.add('mode-urdu');
-        document.getElementById('btn-ur').classList.add('active');
-      } else if (mode === 'english') {
-        document.body.classList.add('mode-english');
-        document.getElementById('btn-en').classList.add('active');
-      } else {
-        document.getElementById('btn-all').classList.add('active');
-      }
-    }
   </script>
 </body>
 </html>
