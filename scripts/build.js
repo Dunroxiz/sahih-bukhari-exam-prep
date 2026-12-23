@@ -541,7 +541,6 @@ function buildTopbar({ activePage, multiPage }) {
           <button class="btn" id="btn-ur" onclick="setMode('urdu')">Urdu Focus</button>
           <button class="btn" id="btn-en" onclick="setMode('english')">English Focus</button>
           <button class="btn desktop-theme-btn" id="btn-theme" onclick="toggleTheme()" title="Toggle dark/light mode">🌙 Dark</button>
-          <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
         </div>
       </div>
     </div>
